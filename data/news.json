@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-05T20:42:27+09:00",
+    "last_updated": "2026-12-06T01:54:47+09:00",
     "update_session": "夕刊便（17:00配信）",
     "weather": {
         "location": "愛知県（西部・東部）",
@@ -9,8 +9,19 @@
         "temp_min": 12,
         "rain_prob": "50%"
     },
-    "total_count": 28,
+    "total_count": 27,
     "articles": [
+        {
+            "id": "toyohashi-city-472ca5c4acc9194619684540124b039b",
+            "title": "令和８年１２月の緊急医が変更になりました。",
+            "source": "豊橋市役所",
+            "published_at": "2026-12-06T00:00:00+09:00",
+            "category": "市政・くらし",
+            "area": "豊橋",
+            "summary": "豊橋市役所公式ホームページの新着情報・お知らせです。",
+            "url": "https://www.city.toyohashi.lg.jp/item/8839.htm#itemid8839",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
         {
             "id": "toyohashi-city-6af36d0fbddefaccc6a6f4c85349b811",
             "title": "豊橋市で発生した高病原性鳥インフルエンザへの対応について",
@@ -31,17 +42,6 @@
             "area": "豊橋",
             "summary": "豊橋市役所公式ホームページの新着情報・お知らせです。",
             "url": "https://www.city.toyohashi.lg.jp/item/126833.htm#itemid126833",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "toyohashi-city-04ae4d4413e1121f301bbfaf8c2f94ae",
-            "title": "コンビニ交付サービス停止のお知らせ",
-            "source": "豊橋市役所",
-            "published_at": "2026-11-30T09:00:00+09:00",
-            "category": "市政・くらし",
-            "area": "豊橋",
-            "summary": "豊橋市役所公式ホームページの新着情報・お知らせです。",
-            "url": "https://www.city.toyohashi.lg.jp/item/80851.htm#itemid80851",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
@@ -78,26 +78,26 @@
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-e65b6dcda104ab01dac10be7935100e9",
-            "title": "「VIVANT」第2シリーズ第11話、豊橋市民病院が「半田総合病院」に 映画でも豊橋でロケ",
-            "source": "東愛知新聞",
-            "published_at": "2026-12-05T20:28:51+09:00",
+            "id": "news-6e55db2fabdf68c512d096cbde0a69d7",
+            "title": "豊橋市好走及ばず３位",
+            "source": "東日新聞",
+            "published_at": "2026-12-06T00:05:30+09:00",
             "category": "市政・行政",
             "area": "豊橋",
-            "summary": "「VIVANT」第2シリーズ第11話、豊橋市民病院が「半田総合病院」に 映画でも豊橋でロケ  東愛知新聞",
-            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBXOTJBcXJSVW5VS0h5MW55NEVmektISnNEeHo1SURRVjdiWFFLTS1CUFlJUjRXZS00S2tZZEtVTngwQTQtMHdyT3g0ejJKSXdieDRjRlc4MlNUTWhW?oc=5",
+            "summary": "豊橋市好走及ばず３位  東日新聞",
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE41aUhNWHNEa3FxWTlud0ktMzRIUXhORVBpMENHWlJZcXVzMWY2dXItM0RONEY1bGFyZ2dwaXhtMzcyN2ROMEt4VEhDaHRIdUoyMVQwdjljTHQzWGZPbUE?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-ec564dfaaad98bd8136d91397149b407",
-            "title": "愛知県の雨雲レーダー(実況) / リアルタイムの雨雲",
-            "source": "tenki.jp",
-            "published_at": "2026-12-05T18:18:05+09:00",
-            "category": "市政・行政",
+            "id": "news-5d6799a8df30da536d444e845dbccf0a",
+            "title": "県外在住者が援農体験 豊橋の醸造所で次郎柿ワインづくり",
+            "source": "東愛知新聞",
+            "published_at": "2026-12-06T01:15:45+09:00",
+            "category": "一般ニュース",
             "area": "豊橋",
-            "summary": "愛知県の雨雲レーダー(実況) / リアルタイムの雨雲  tenki.jp",
-            "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5PYVJuejFxTG5sdURfd2JLWnU1QnhfWXhHZGd4QUppRXRfZVZKb1F0Q2VCS25JWGhJT0JZcFo0VTFydw?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+            "summary": "県外在住者が援農体験 豊橋の醸造所で次郎柿ワインづくり  東愛知新聞",
+            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ScjdzMFp3Vng1QUJqZERudEd3MFNCYkxXaU9XeWZQd1ZCVjV3RXdab3JiOEhJcldpMThtZGFCVWZwa3U0UEpuNVBERmpDT0p4Wk5YV0N2LVAyYXNN?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=400&auto=format&fit=crop&q=80"
         },
         {
             "id": "news-71c6b3c51718988bfb4c8abc803d71e4",
@@ -111,6 +111,17 @@
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
+            "id": "news-00907deab634ec7aa21e553a777ac076",
+            "title": "新着情報“５００ヴィンテージ”2016年式白入荷しました！",
+            "source": "中古車のガリバー",
+            "published_at": "2026-12-05T17:24:35+09:00",
+            "category": "一般ニュース",
+            "area": "豊橋",
+            "summary": "新着情報“５００ヴィンテージ”2016年式白入荷しました！  中古車のガリバー",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5dkluZVBlYlQwU2ZWU1V2X0NzWGlzQy1EbGJFRmtfWC1GbS1IclRCVTVLdEVrcE5fSVRVekVWMDhOMGJIS2syYS1tYV9xMWJzQ1ZBZG5Yd0dzRlhWcXVKVTBOcEwwSm5TVVQtYmFUZUV6MDBVcHhKdWZrN1haZk0?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=400&auto=format&fit=crop&q=80"
+        },
+        {
             "id": "news-59ef571539f765cf3f6101080332b2d8",
             "title": "愛知で今季初 豊橋市で死んだ野鳥スズガモから鳥インフル検出　市内では先月２カ所の家きん農場で感染確認",
             "source": "名古屋テレビ【メ～テレ】",
@@ -122,15 +133,26 @@
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-00907deab634ec7aa21e553a777ac076",
-            "title": "新着情報“５００ヴィンテージ”2016年式白入荷しました！",
-            "source": "中古車のガリバー",
-            "published_at": "2026-12-05T17:24:35+09:00",
-            "category": "一般ニュース",
+            "id": "news-967ab51e6d94405d2f64687fcda766fa",
+            "title": "【豊橋市】「ドラゴンズストア 豊橋」にブラックドアラが来店！先着250名の握手会も開催",
+            "source": "地域ニュースサイト号外NET",
+            "published_at": "2026-12-05T21:50:39+09:00",
+            "category": "観光・イベント",
             "area": "豊橋",
-            "summary": "新着情報“５００ヴィンテージ”2016年式白入荷しました！  中古車のガリバー",
-            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5dkluZVBlYlQwU2ZWU1V2X0NzWGlzQy1EbGJFRmtfWC1GbS1IclRCVTVLdEVrcE5fSVRVekVWMDhOMGJIS2syYS1tYV9xMWJzQ1ZBZG5Yd0dzRlhWcXVKVTBOcEwwSm5TVVQtYmFUZUV6MDBVcHhKdWZrN1haZk0?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=400&auto=format&fit=crop&q=80"
+            "summary": "【豊橋市】「ドラゴンズストア 豊橋」にブラックドアラが来店！先着250名の握手会も開催  地域ニュースサイト号外NET",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9oanZQZXJObHlJOEpyTmxLT3pYTGFMekt0aHNPV0Jhbmcwajc2LUFyU3loV01wWkJiZEp6bF92WFVNR0wzUDJQWGtuaFZIRlFlQk01MERwWFB0ZW9hcU5hMF9sa2NkcHBBUUp4MmdZZw?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1533105079780-92b9be482077?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-b83db7360e5f8236bfa1fff1d586aac2",
+            "title": "廃棄物処理法が変わります【豊橋市 廃プラ問題】",
+            "source": "選挙ドットコム",
+            "published_at": "2026-12-05T18:03:28+09:00",
+            "category": "市政・行政",
+            "area": "豊橋",
+            "summary": "廃棄物処理法が変わります【豊橋市 廃プラ問題】  選挙ドットコム",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBnTGFXOFM2bnBqQzJRc1RzNVFQT094QlRDWDNMWUt6SGhxbWppR1F4eGl0amxrNkwzWGN2QWVVcWZNczM3bHR2YjUzVWhYNjdkV2wxRUo5Y2pHOFA0Y0VV?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
             "id": "news-2f24f1789eaf553362d347557973f9c9",
@@ -155,25 +177,14 @@
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-a66aed8d14a341b819db0274c816ce63",
-            "title": "行政代執行ってなに？【豊橋市 廃プラ問題】",
-            "source": "選挙ドットコム",
-            "published_at": "2026-12-05T17:38:50+09:00",
-            "category": "市政・行政",
-            "area": "豊橋",
-            "summary": "行政代執行ってなに？【豊橋市 廃プラ問題】  選挙ドットコム",
-            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzTXNSWlBzWTdoNldESU1vekJfT0lUVUhpUW9jQUNyWGszcDF1X0xFMWk5T1NHN3MtUHBNdEdmRGFlU1ZQREZDTlUwU0RZeXVzckFZZHJoclJVeXRyNmlz?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-f684bcb3f1848faa98c44ec172cdf678",
-            "title": "愛知県の今日のアメダスの記録(12月05日)",
+            "id": "news-bbb7b8291f45d7019ffa8e41512a0a83",
+            "title": "名古屋(愛知県)の過去の天気(実況天気・2026年12月)",
             "source": "tenki.jp",
-            "published_at": "2026-12-05T12:06:01+09:00",
+            "published_at": "2026-12-05T18:31:25+09:00",
             "category": "市政・行政",
-            "area": "愛知",
-            "summary": "愛知県の今日のアメダスの記録(12月05日)  tenki.jp",
-            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAydElQeHdwWVdTYXpHdDg1SURoSEdfblVwTm5yN0hjcjI0eUYwc2o0dWdsalpfd3NCMXQ3NG50RGxWbE9JYU1TNEM1R3FHdw?oc=5",
+            "area": "名古屋",
+            "summary": "名古屋(愛知県)の過去の天気(実況天気・2026年12月)  tenki.jp",
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9XMjZ0cXcxOUpPYnFidWJJQ2oxdm5PM3ZQNUxOVWRCZ3JJRlVIc2JUdGVyNVktZURsSEJIaHd2YnNUSjB0Ymduc0FMUzZnMXZpSVBNMVplNzhlQTBSZGc?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
@@ -199,17 +210,6 @@
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-ada4f4fb4e3fcbae531fe7603e46ddbc",
-            "title": "スーパーみたいでスーパーじゃない「驚楽（きょうらく）の殿堂 ロビン・フッド」 愛知・岐阜に2、3号店同時オープン！ ～「豊川店」「笠松店」2026年5月29日（金）～",
-            "source": "Digital PR Platform",
-            "published_at": "2026-12-05T18:07:53+09:00",
-            "category": "観光・イベント",
-            "area": "三河",
-            "summary": "スーパーみたいでスーパーじゃない「驚楽（きょうらく）の殿堂 ロビン・フッド」 愛知・岐阜に2、3号店同時オープン！ ～「豊川店」「笠松店」2026年5月29日（金）～  Digit...",
-            "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1WYl9Ra1BXZ1d6M3F2MWw0SHRZckE4UU5KVDAzMDNHT0NlYllvU2c5emt5amRwZHVJOWVJNWVWR2JiYm8?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?w=400&auto=format&fit=crop&q=80"
-        },
-        {
             "id": "news-6f1745ebbeac1beebb76a0e420fd5ded",
             "title": "愛知県の大村知事が立候補表明 ５選目指し、来年２月７日投開票",
             "source": "山陽新聞",
@@ -219,6 +219,17 @@
             "summary": "愛知県の大村知事が立候補表明 ５選目指し、来年２月７日投開票  山陽新聞",
             "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB5VmgxbTVHMTF4bi1wemItNGV0ZU16Q251amV0OU9QVndSUFhIWEpucFA5a0VJbW5KeUkwY0NiYzRZRXMyX1lTVzI1ZFRlQnA1VFE?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-ada4f4fb4e3fcbae531fe7603e46ddbc",
+            "title": "スーパーみたいでスーパーじゃない「驚楽（きょうらく）の殿堂 ロビン・フッド」 愛知・岐阜に2、3号店同時オープン！ ～「豊川店」「笠松店」2026年5月29日（金）～",
+            "source": "Digital PR Platform",
+            "published_at": "2026-12-05T18:07:53+09:00",
+            "category": "観光・イベント",
+            "area": "三河",
+            "summary": "スーパーみたいでスーパーじゃない「驚楽（きょうらく）の殿堂 ロビン・フッド」 愛知・岐阜に2、3号店同時オープン！ ～「豊川店」「笠松店」2026年5月29日（金）～  Digit...",
+            "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1WYl9Ra1BXZ1d6M3F2MWw0SHRZckE4UU5KVDAzMDNHT0NlYllvU2c5emt5amRwZHVJOWVJNWVWR2JiYm8?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?w=400&auto=format&fit=crop&q=80"
         },
         {
             "id": "news-a90100bf61e11dec0bfe96af73513c74",
@@ -232,14 +243,25 @@
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-0b56a3f6e3f9313b5660641ed5e4e408",
-            "title": "根羽村でパラグライダー墜落 愛知県の男性がけが",
-            "source": "信濃毎日新聞デジタル",
-            "published_at": "2026-12-05T19:38:00+09:00",
+            "id": "news-e4b8d335ae9283f77c3d1c2a785e896c",
+            "title": "【大倉公園で紅葉が見頃です！】愛知県大府市",
+            "source": "選挙ドットコム",
+            "published_at": "2026-12-05T18:58:28+09:00",
             "category": "市政・行政",
-            "area": "愛知",
-            "summary": "根羽村でパラグライダー墜落 愛知県の男性がけが  信濃毎日新聞デジタル",
-            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1YMlZ5X2s5RTlwWUkwYTRLVmZ0VjdYeGN5LXhTZ1daM2Z1dE5rbE5ObnlHRFdCanFLQlY3Q3Zhc0REeWl1XzV6dDA5ejBPajViWF9OZC16UFFsMVE0Q3ozQVRYaVNXajFjdGlNeS1QaEc?oc=5",
+            "area": "尾張",
+            "summary": "【大倉公園で紅葉が見頃です！】愛知県大府市  選挙ドットコム",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04cExJdzFuaG1GNm15Y2tUYVoxU0VyZUtWYmw3bWtqUkhpeXdsbGdQdlFjeVRvckc1T1E5ckJmczB1YXF2aDl0Xzh6UWJNVnRzMjZkMjFhYlJWOW5KSXBn?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-3615d582f1b1659bd033f0614817f13e",
+            "title": "豊橋でスズガモの死骸から鳥インフル 愛知県内で野鳥から検出は2年ぶり",
+            "source": "中日新聞Web",
+            "published_at": "2026-12-05T22:27:26+09:00",
+            "category": "市政・行政",
+            "area": "豊橋",
+            "summary": "豊橋でスズガモの死骸から鳥インフル 愛知県内で野鳥から検出は2年ぶり  中日新聞Web",
+            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB1dDhLNFN4eTE4UG8tUkpSQzBiM19UOE55Ti15bnJXT2tONVNLbTNZamRzei1EdW1xWmNkd0JEQnZMbldid0hsNTVBcTFlNE9TQlNkSg?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
@@ -254,70 +276,37 @@
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-28fe1af2a62e5c6ab017871dd6d9b36e",
-            "title": "中部・東海の除夜の鐘人気スポットまとめ（2026-2027）自分でつく体験も！",
-            "source": "るるぶWeb",
-            "published_at": "2026-12-05T19:34:53+09:00",
-            "category": "一般ニュース",
-            "area": "愛知",
-            "summary": "中部・東海の除夜の鐘人気スポットまとめ（2026-2027）自分でつく体験も！  るるぶWeb",
-            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9xZm5zOEhOU2lSUTl6bmIxVGZQSVZvd251bmJOM0hMVXJxUlNNMXB0UXMxR1VJNmpPRzdJaGs1cUlkTF9tN3lRNXBWNG4xU00?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-b96ee4e921c0897e5eccee6e48a9cf7c",
-            "title": "山林にパラグライダーが不時着　負傷した愛知県の男性を救助　豊田市の施設に着陸予定もルートを外れて県境を越えたか【長野・根羽村】",
-            "source": "ｄメニューニュース",
-            "published_at": "2026-12-05T17:25:00+09:00",
-            "category": "市政・行政",
-            "area": "三河",
-            "summary": "山林にパラグライダーが不時着　負傷した愛知県の男性を救助　豊田市の施設に着陸予定もルートを外れて県境を越えたか【長野・根羽村】　  ｄメニューニュース",
-            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ZY3pNTU1OYW5qSzdEZzRPeHY2Z2kybzUtN0FBWWRJaXMyVEwxQnJOQTRBUEp6T2FCdDg3a3NGd2VpYzBUQnlrMXVqUUpfMkYwN2FyRWd4dVVBQ3pJWkh4czFsRDJqUXNQV29RSkM2TDA4UdIBckFVX3lxTE9ZY3pNTU1OYW5qSzdEZzRPeHY2Z2kybzUtN0FBWWRJaXMyVEwxQnJOQTRBUEp6T2FCdDg3a3NGd2VpYzBUQnlrMXVqUUpfMkYwN2FyRWd4dVVBQ3pJWkh4czFsRDJqUXNQV29RSkM2TDA4UQ?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-b9be5b6fbad556f812364ff2f8047182",
-            "title": "キャスティングで狙う 青物ブレードジギング ～愛知県 伊良湖沖～",
-            "source": "Locipo(ロキポ)",
-            "published_at": "2026-12-05T10:44:12+09:00",
-            "category": "市政・行政",
-            "area": "愛知",
-            "summary": "キャスティングで狙う 青物ブレードジギング ～愛知県 伊良湖沖～  Locipo(ロキポ)",
-            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6czUzWThpZm5Mc1hiamR0NnlBNk81Tm8zVWZnNU1aS1ZvTU1mVFlja2FuemNKZjVqMmxJenJYZnNpc3NRRDVnRkNmYnRfb3JzMF9ETHZiYUtKM0IzTzBoZWx5X0hGUVRqQ09rTUE1Zm4?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-2f0ef471accc0d0db4e1ab89c79bc061",
-            "title": "愛知県内を飛び立ったパラグライダーが墜落 男性（56）がけが 長野県根羽村の山林（ＳＢＣ信越放送）",
-            "source": "Yahoo!ニュース",
-            "published_at": "2026-12-05T17:55:25+09:00",
-            "category": "市政・行政",
-            "area": "愛知",
-            "summary": "愛知県内を飛び立ったパラグライダーが墜落 男性（56）がけが 長野県根羽村の山林（ＳＢＣ信越放送）  Yahoo!ニュース",
-            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WRzdsMUxOcTBrQ3RaSGt1SHo1bXZqR1pHZ2NxMi1DYi16Sk0wWWhFSXFQeEl6cUJ2eGozWk9NcGoyVUNEak4tTzdjZzFpa3daM25DNVc4SkIxcXJkd2plc08xRE9pVURxMWdkOE1WNW91R3c5aHNYY3ZJZFVKV28?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-cebb1a54924a3e95d95a2b8201a2049c",
-            "title": "愛知県の過去の雨雲レーダー(2026年12月04日)",
+            "id": "news-f684bcb3f1848faa98c44ec172cdf678",
+            "title": "愛知県の今日のアメダスの記録(12月05日)",
             "source": "tenki.jp",
-            "published_at": "2026-12-05T03:22:03+09:00",
+            "published_at": "2026-12-05T12:06:01+09:00",
             "category": "市政・行政",
             "area": "愛知",
-            "summary": "愛知県の過去の雨雲レーダー(2026年12月04日)  tenki.jp",
-            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9LSU92emMzeG5CNmpOMk82ckZ5UWJveXRudnJqWDRrZFFSblVVbDl4czhLNzkxNFZOZGcyNDlxdUprbmdaNE9BU1ZIaDlmQTZOQlh1T1JhNA?oc=5",
+            "summary": "愛知県の今日のアメダスの記録(12月05日)  tenki.jp",
+            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAydElQeHdwWVdTYXpHdDg1SURoSEdfblVwTm5yN0hjcjI0eUYwc2o0dWdsalpfd3NCMXQ3NG50RGxWbE9JYU1TNEM1R3FHdw?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-2df0f113a569e6b71f7b9373c4415383",
-            "title": "【結果】第19回愛知駅伝 市の部は岡崎市、町村の部は阿久比町が優勝（東海テレビ）",
+            "id": "news-94f6439cf0b5fdfd5a9153f27a30eed4",
+            "title": "県内54の市町村がNo.1競う「愛知駅伝」市の部で岡崎市 町村の部で阿久比町が優勝しそれぞれ大会5連覇達成（東海テレビ）",
             "source": "Yahoo!ニュース",
-            "published_at": "2026-12-05T11:00:00+09:00",
+            "published_at": "2026-12-05T18:19:35+09:00",
             "category": "一般ニュース",
             "area": "三河",
-            "summary": "【結果】第19回愛知駅伝 市の部は岡崎市、町村の部は阿久比町が優勝（東海テレビ）  Yahoo!ニュース",
-            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwLXNVVFdDUVpMLWE1QUNTNnRXYjNIVFBibXpMQWtNM0hGTFlPY1IyTjIwRmJybWd4b3EySzYxZEJXbWJWOVdoR2NGNUZqQnVtT1hJeHJiZkZPY2cyZEpOVy10Z2UxcDJNUTh0SGZYZ3JLWG5QNU04LWYxeDVIRXc?oc=5",
+            "summary": "県内54の市町村がNo.1競う「愛知駅伝」市の部で岡崎市 町村の部で阿久比町が優勝しそれぞれ大会5連覇達成（東海テレビ）  Yahoo!ニュース",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56SlRDMVpPZ0FSM0tNZDR5WWRIMjI3NTZrN250SEYweVBxWGV6N3QtZFhUTFB0RThPbGJyZmZ3ZXMzdm13TXBrVVJMNFNpd1IxTFFQazB5aFdPc2c2WkxfMUhtSHNQZ2pvRFlsR0dzT0dqV29LVVRDX2lETFR4UFE?oc=5",
             "image_url": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-90448a84abc4fb525f629ec33f937b7b",
+            "title": "愛知県内を飛び立ったパラグライダーが墜落 男性（５６）がけが 長野県根羽村の山林",
+            "source": "TBS NEWS DIG",
+            "published_at": "2026-12-05T17:48:00+09:00",
+            "category": "市政・行政",
+            "area": "愛知",
+            "summary": "愛知県内を飛び立ったパラグライダーが墜落 男性（５６）がけが 長野県根羽村の山林  TBS NEWS DIG",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1EQ1dwREZiUnR6U19ndXRHSGZLVk1Zc3l6WjJyMkhtbG9zMTRvUzI2VlRjLWxFSXpxU1V5SGtRR3J5VXo0NVNFbU1FdnJvVXVrMUo1d29rWmJxQQ?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         }
     ]
 }
