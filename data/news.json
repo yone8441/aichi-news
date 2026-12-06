@@ -1,15 +1,15 @@
 {
-    "last_updated": "2026-12-06T12:06:31+09:00",
-    "update_session": "昼刊便（12:00配信）",
+    "last_updated": "2026-12-06T20:39:34+09:00",
+    "update_session": "夕刊便（17:00配信）",
     "weather": {
         "location": "愛知県（西部・東部）",
-        "condition": "雨　夕方　から　夜のはじめ頃　くもり　所により　夕方　まで　雷　を伴う",
+        "condition": "くもり　夜遅く　雨",
         "icon": "🌧️",
-        "temp_max": 17,
-        "temp_min": 17,
+        "temp_max": 18,
+        "temp_min": 14,
         "rain_prob": "70%"
     },
-    "total_count": 29,
+    "total_count": 28,
     "articles": [
         {
             "id": "toyohashi-city-472ca5c4acc9194619684540124b039b",
@@ -78,6 +78,17 @@
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
+            "id": "news-9486f67e3df8e1797ffef19282b6b0c0",
+            "title": "【愛知県市町村駅伝】豊橋市3位、序盤から上位争い 6区下山田さんが区間2位の快走",
+            "source": "東愛知新聞社",
+            "published_at": "2026-12-06T19:37:40+09:00",
+            "category": "市政・行政",
+            "area": "豊橋",
+            "summary": "【愛知県市町村駅伝】豊橋市3位、序盤から上位争い 6区下山田さんが区間2位の快走  東愛知新聞社",
+            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1GNmJZQzIyTzAxalZVS1ZvMm14WDRPc3hsMTRtakdzOHNzQU53eWtOUTJiV0tZZ1lxOHJ5WnZ6NDFXRmN3elFGdTMzbmZqRlVkUDR4N0Fsc2Q4am9C?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
             "id": "news-6e55db2fabdf68c512d096cbde0a69d7",
             "title": "豊橋市好走及ばず３位 – 東日新聞",
             "source": "東日新聞",
@@ -89,15 +100,48 @@
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-66011b38aabd74736aacbc77ccb44fa8",
-            "title": "三遠ネオフェニックス、北海道とのホーム開幕戦白星 大野HC「ファイトした」と津屋一球を評価",
-            "source": "東愛知新聞",
-            "published_at": "2026-12-06T09:05:40+09:00",
-            "category": "スポーツ",
+            "id": "news-20d5717718a39861ef72e8e75bc9df49",
+            "title": "愛知県豊橋市佐藤町の天気予報(1時間・今日明日・週間)",
+            "source": "ウェザーニュース",
+            "published_at": "2026-12-06T03:04:17+09:00",
+            "category": "市政・行政",
             "area": "豊橋",
-            "summary": "三遠ネオフェニックス、北海道とのホーム開幕戦白星 大野HC「ファイトした」と津屋一球を評価  東愛知新聞",
-            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Cb1BqdVZ3MzN3ZThpN0xTRUZSaGdtSTBXX2JIZy01T2RPX01qd2dFYlVDcE9FMHZ2bmFMYktGdk14d0FmQk5NNjFiX1Z2Qmg3a3ZHOS1VUHVNVVhs?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1508098682722-e99c43a406b2?w=400&auto=format&fit=crop&q=80"
+            "summary": "愛知県豊橋市佐藤町の天気予報(1時間・今日明日・週間)  ウェザーニュース",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90SDdnRFpiRDZOZTA1eU9kLWtZQTM2Sk5BWXpfczZncExBWGhaVmFLNEUyZjFmeUQ4aWN6MkdHcHNEMGNYT2d6b3VNVDlqUzFWVkdubjgxMnVQVms?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-b79e1ce6e9fd344f4e8e99ab7ec42ba7",
+            "title": "【豊橋市 廃プラ問題】",
+            "source": "選挙ドットコム",
+            "published_at": "2026-12-06T17:39:38+09:00",
+            "category": "市政・行政",
+            "area": "豊橋",
+            "summary": "【豊橋市 廃プラ問題】  選挙ドットコム",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Pb25aWlNmMkNxY21hMzhQOGEyWWRUcjlIakszODBqWmRhZjRkZ2VBTUk3YmVXMnU0YS1acmlEdkNLeUNCbmVMTTFFR3NMaHJwc3pFOFVjdlZtSnBfUVRz?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-1a55156cb693d7cccc19fb27ccd2ce77",
+            "title": "新着情報“ムーヴキャンバスストライプスG eco IDLE非装着車”2023年式シャイニングホワイトパール/ファイアークォーツレッドメタリック入荷しました！",
+            "source": "中古車のガリバー",
+            "published_at": "2026-12-06T17:24:39+09:00",
+            "category": "一般ニュース",
+            "area": "豊橋",
+            "summary": "新着情報“ムーヴキャンバスストライプスG eco IDLE非装着車”2023年式シャイニングホワイトパール/ファイアークォーツレッドメタリック入荷しました！  中古車のガリバー",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDcEJuQldtLUZMdi1YVWFXdnRMQVdSYVJYaG5aSXMxaUxYUUtiWng4Y1FCMml1UnFCSU1wVDZpSVBiUXloZGxoOGVKOEw3VnpBWk1NMTVyYUxkLThycEgzS0FkbFp2MUxNU05EWG51MEwwRUtHR05pQ21QcjBOTWc?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-71c6b3c51718988bfb4c8abc803d71e4",
+            "title": "愛知・豊橋市で野鳥の死骸から「高病原性鳥インフルエンザ」陽性 今季県内初確認（CBCテレビ）",
+            "source": "Yahoo!ニュース",
+            "published_at": "2026-12-05T06:02:14+09:00",
+            "category": "市政・行政",
+            "area": "豊橋",
+            "summary": "愛知・豊橋市で野鳥の死骸から「高病原性鳥インフルエンザ」陽性 今季県内初確認（CBCテレビ）  Yahoo!ニュース",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB6and0bTR6UEctcjlfOVpSdXJNN1ZnRzIwX3BPTmUwUXJHZWFSTEJVZ0pyQ21jOS1LNnVTcHJNUnRJM2w1UnFQYmNERkkyN3dROUZuQzJfQ2hKSTdCNXltNFVJOHRzZ0c1NVYtZ1IxNlE5NDR6dzJyOUZqN0NraDQ?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
             "id": "news-584897feba4af57bcab50b28eedadf56",
@@ -122,39 +166,6 @@
             "image_url": "https://images.unsplash.com/photo-1533105079780-92b9be482077?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-71c6b3c51718988bfb4c8abc803d71e4",
-            "title": "愛知・豊橋市で野鳥の死骸から「高病原性鳥インフルエンザ」陽性 今季県内初確認（CBCテレビ）",
-            "source": "Yahoo!ニュース",
-            "published_at": "2026-12-05T06:02:14+09:00",
-            "category": "市政・行政",
-            "area": "豊橋",
-            "summary": "愛知・豊橋市で野鳥の死骸から「高病原性鳥インフルエンザ」陽性 今季県内初確認（CBCテレビ）  Yahoo!ニュース",
-            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB6and0bTR6UEctcjlfOVpSdXJNN1ZnRzIwX3BPTmUwUXJHZWFSTEJVZ0pyQ21jOS1LNnVTcHJNUnRJM2w1UnFQYmNERkkyN3dROUZuQzJfQ2hKSTdCNXltNFVJOHRzZ0c1NVYtZ1IxNlE5NDR6dzJyOUZqN0NraDQ?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-53069d715d109db1a3b0f6d28508e082",
-            "title": "画像20 / 29＞「ブラックサンダー」史上初の工場見学施設が愛知県豊橋市に誕生！大人気菓子の魅力が詰まった有楽製菓の工場見学を体験してきた",
-            "source": "ウォーカープラス",
-            "published_at": "2026-12-06T01:42:40+09:00",
-            "category": "ビジネス",
-            "area": "豊橋",
-            "summary": "画像20 / 29＞「ブラックサンダー」史上初の工場見学施設が愛知県豊橋市に誕生！大人気菓子の魅力が詰まった有楽製菓の工場見学を体験してきた  ウォーカープラス",
-            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9HbmFBMjZVWTdXMENUUVM5X083Y3QySXVoeHdjWlhpaEhId1l0STRZdG1GLVZkbXpjcmVqYlRSSl9HMWtKMnNKTXRIQnROTXNRd0p0M1AwQW1CUnhWcWZ0dWZQcklBdlhmM2ZvUGFn?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-00907deab634ec7aa21e553a777ac076",
-            "title": "新着情報“５００ヴィンテージ”2016年式白入荷しました！",
-            "source": "中古車のガリバー",
-            "published_at": "2026-12-05T17:24:35+09:00",
-            "category": "一般ニュース",
-            "area": "豊橋",
-            "summary": "新着情報“５００ヴィンテージ”2016年式白入荷しました！  中古車のガリバー",
-            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5dkluZVBlYlQwU2ZWU1V2X0NzWGlzQy1EbGJFRmtfWC1GbS1IclRCVTVLdEVrcE5fSVRVekVWMDhOMGJIS2syYS1tYV9xMWJzQ1ZBZG5Yd0dzRlhWcXVKVTBOcEwwSm5TVVQtYmFUZUV6MDBVcHhKdWZrN1haZk0?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=400&auto=format&fit=crop&q=80"
-        },
-        {
             "id": "news-59ef571539f765cf3f6101080332b2d8",
             "title": "愛知で今季初 豊橋市で死んだ野鳥スズガモから鳥インフル検出　市内では先月２カ所の家きん農場で感染確認",
             "source": "名古屋テレビ【メ～テレ】",
@@ -166,15 +177,81 @@
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-383c6a19b4ba8c3f8f602be1844691ea",
-            "title": "伝統工芸 瓶細工を知って 豊橋で廣田さんが8年ぶりの個展",
-            "source": "東愛知新聞",
-            "published_at": "2026-12-06T11:22:04+09:00",
-            "category": "一般ニュース",
-            "area": "豊橋",
-            "summary": "伝統工芸 瓶細工を知って 豊橋で廣田さんが8年ぶりの個展  東愛知新聞",
-            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB5Y0Vwa1RzaExuSHl5WGZfZWFic08xR09nVDhhUGwyUC1BaXlrMnY3eFVFbjZTZWJ0NlNTcG5GeHlxVVF6bXVOMDh4R3dJQ0F5SW9BRlo4cnhNeFk5?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=400&auto=format&fit=crop&q=80"
+            "id": "news-f684bcb3f1848faa98c44ec172cdf678",
+            "title": "愛知県の今日のアメダスの記録(12月06日)",
+            "source": "tenki.jp",
+            "published_at": "2026-12-06T14:19:28+09:00",
+            "category": "市政・行政",
+            "area": "愛知",
+            "summary": "愛知県の今日のアメダスの記録(12月06日)  tenki.jp",
+            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAydElQeHdwWVdTYXpHdDg1SURoSEdfblVwTm5yN0hjcjI0eUYwc2o0dWdsalpfd3NCMXQ3NG50RGxWbE9JYU1TNEM1R3FHdw?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-582b4f728ccb9590b4ed5c158b52057a",
+            "title": "【地震】岐阜県、愛知県内で震度1 長野県南部を震源とする最大震度2の地震が発生 津波の心配なし（メ〜テレ（名古屋テレビ））",
+            "source": "Yahoo!ニュース",
+            "published_at": "2026-12-06T14:45:01+09:00",
+            "category": "市政・行政",
+            "area": "名古屋",
+            "summary": "【地震】岐阜県、愛知県内で震度1 長野県南部を震源とする最大震度2の地震が発生 津波の心配なし（メ〜テレ（名古屋テレビ））  Yahoo!ニュース",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82SVNJLU5nUTFkaG1rckMtakJUVHpwVTRQenFrMVRaeEpzWklheVZ0b0dsVS1TRVpoMG9iMEJUZF9KWHc4aDlvNDN2X05jb1QyV3MzZDdaMGZRYkJxLVNLTHQxamg0YnhkVGxDazBkaUx6Uy1QbWpydjdlQnE4ajA?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-b20f4728271a24e5225f0f69241882eb",
+            "title": "【全日本相撲選手権】愛知県一宮市出身の日体大・杉本弘樹が3位入賞！高校から相撲始め大舞台へ 卒業後は高校教員志望「愛知県に帰って教えられたら。愛知県が好きなので」",
+            "source": "中日新聞Web",
+            "published_at": "2026-12-06T18:41:55+09:00",
+            "category": "市政・行政",
+            "area": "尾張",
+            "summary": "【全日本相撲選手権】愛知県一宮市出身の日体大・杉本弘樹が3位入賞！高校から相撲始め大舞台へ 卒業後は高校教員志望「愛知県に帰って教えられたら。愛知県が好きなので」  中日新聞Web",
+            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0walpFZGRHbnRBVVQ0YVRKRDVxT1ZKWHpudGZnUnhaTUdoWDRFS3c5eEhJX2NIMVI2MWlQWlN5QkpEQ1lieGVHQ2ZOcGthZEwtLUhJZA?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-1ca14e9b01222244dec1ec9b988ab53a",
+            "title": "東京で「愛知県産業立地セミナー」を開催 ～ 産業集積とGXで挑む次世代の拠点形成 ～",
+            "source": "東京商工リサーチ",
+            "published_at": "2026-12-06T07:02:20+09:00",
+            "category": "観光・イベント",
+            "area": "愛知",
+            "summary": "東京で「愛知県産業立地セミナー」を開催 ～ 産業集積とGXで挑む次世代の拠点形成 ～  東京商工リサーチ",
+            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB2U3ZqZldUem5ra05raHh6WDk0VE04VzlYelN5SHpLYnN3UFZ4Z2J3Qi1WXzd1bE9KMkMyV1ZJdXVPbFNYTEZxeF9YRFhJUDJsdW5ranZ5el8xOGZaZ2hlcXF5ZDl2Zw?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-6f1745ebbeac1beebb76a0e420fd5ded",
+            "title": "愛知県の大村知事が立候補表明 ５選目指し、来年２月７日投開票",
+            "source": "山陽新聞",
+            "published_at": "2026-12-06T16:11:09+09:00",
+            "category": "市政・行政",
+            "area": "愛知",
+            "summary": "愛知県の大村知事が立候補表明 ５選目指し、来年２月７日投開票  山陽新聞",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB5VmgxbTVHMTF4bi1wemItNGV0ZU16Q251amV0OU9QVndSUFhIWEpucFA5a0VJbW5KeUkwY0NiYzRZRXMyX1lTVzI1ZFRlQnA1VFE?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-657a54bddfb6084766b7a9caa3ef4fd8",
+            "title": "愛知県 職員の人事異動【局長･部長･課長級】4月1日付 2026年度･令和8年度",
+            "source": "TBS NEWS DIG",
+            "published_at": "2026-12-06T10:15:37+09:00",
+            "category": "市政・行政",
+            "area": "愛知",
+            "summary": "愛知県 職員の人事異動【局長･部長･課長級】4月1日付 2026年度･令和8年度  TBS NEWS DIG",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBLR2k3Q0kxSmFFM3lxcDBWUllvODJkVkFTMDVEY0E2dHpkYlJDWDRTQ3l4d21KT0d2OHRPQ29XekdvTnFxRUtwZzJ1X19NVkJvMHZRYjlRSlozcmJfT3FF?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-db3994bbd93cc02a483579851e3fd0df",
+            "title": "【愛知県】12/7の天気予報（FNNプライムオンライン（フジテレビ系））",
+            "source": "Yahoo!ニュース",
+            "published_at": "2026-12-06T19:30:49+09:00",
+            "category": "市政・行政",
+            "area": "愛知",
+            "summary": "【愛知県】12/7の天気予報（FNNプライムオンライン（フジテレビ系））  Yahoo!ニュース",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPNGZRYl9pQTBFcVRpZmtyb1hBalhKNFlhQzM2UzJkd2JnOTBkR2RnYUhFbGZBTEV0cnZmaURwZjZVSEtxcVBRcjZ0eWpVMmkxTkpnRFdSbHlSX3pGM3c5VE5Gem1ONVhZSEZLcmljMXd0TDFiaWNMNm9uTDlMRGs?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
             "id": "news-bbb7b8291f45d7019ffa8e41512a0a83",
@@ -189,25 +266,14 @@
         },
         {
             "id": "news-9b13c52d8e08b4cf9cd2f53f686cebca",
-            "title": "愛知県豊田市の路上に高齢女性遺体、頭に傷 新聞配達中の男性から110番",
+            "title": "愛知県豊田市の路上に67歳女性遺体、頭に傷 新聞配達中の男性から110番",
             "source": "中日新聞Web",
             "published_at": "2026-12-06T10:46:36+09:00",
             "category": "市政・行政",
             "area": "三河",
-            "summary": "愛知県豊田市の路上に高齢女性遺体、頭に傷 新聞配達中の男性から110番  中日新聞Web",
+            "summary": "愛知県豊田市の路上に67歳女性遺体、頭に傷 新聞配達中の男性から110番  中日新聞Web",
             "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ib2hhNUdGYWxrSm9BTk1yVnhoTm16X01Dc2tvclF4VVZfREJNNEtfUW83VUJ4ZUpRTEFhQVdQeTNsSzkyampBbFh2N3hIV3dDczBoQw?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-2f3ca10cf91dacdb13e136e7996a7741",
-            "title": "鹿児島県・和泊町瀬名に絞り染め・藍染め工房オープン 愛知県出身の市川さん、島の新しい文化に（奄美新聞）",
-            "source": "Yahoo!ニュース",
-            "published_at": "2026-12-06T11:40:40+09:00",
-            "category": "観光・イベント",
-            "area": "愛知",
-            "summary": "鹿児島県・和泊町瀬名に絞り染め・藍染め工房オープン 愛知県出身の市川さん、島の新しい文化に（奄美新聞）  Yahoo!ニュース",
-            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12UkRvVFIwQzBoYlgwTEtqWnJ5dnRWSEEtWkxNZWlkZ09IZWQzampuUkxxWVNSU0pjNjkyNDlIdEMtN3NFYnJrb0RORHlCZmZOSk1JLWJERlpkRy1FbEQtR0xiMzFMZk9HcmZkazBIZERYdTVra20yWlY2NDkwTlk?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?w=400&auto=format&fit=crop&q=80"
         },
         {
             "id": "news-9c50ca94f7b6f4fe563d5ae0298549e6",
@@ -221,92 +287,15 @@
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-0af77e976723edc9e4b27a11ce8cc0cd",
-            "title": "愛知県に着陸予定が隣の長野県の山林内へ…パラグライダー墜落で56歳男性けが 搬送時に意識あり【長野】",
-            "source": "日テレNEWS NNN",
-            "published_at": "2026-12-05T18:19:00+09:00",
-            "category": "市政・行政",
-            "area": "愛知",
-            "summary": "愛知県に着陸予定が隣の長野県の山林内へ…パラグライダー墜落で56歳男性けが 搬送時に意識あり【長野】  日テレNEWS NNN",
-            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTWVoSi1WNW56eThGREotUHpxTVgtTkZnNkhOTDVGN0ZfVm9VUWo1Skx2NGhiRFgzT2ltUVo1SHYxQ3B4OTkzSVlWU1FGNUZYZnZ1SHg2cHVEMTg4NEJCWVZIRWVqMWpWbVF0dy1VaERlbC1tUXZCYm81M0FkeTlySUViZnNCMUk?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-034787f071fa34a18f9370113842a2fd",
-            "title": "画像26 / 61＞ボイメン本田や大村愛知県知事が登場！名古屋から全国に元気を届ける「ご当地怪獣プロジェクト」始動",
-            "source": "ウォーカープラス",
-            "published_at": "2026-12-06T10:34:54+09:00",
-            "category": "市政・行政",
+            "id": "news-9c755f576eb8456540147963fd0591db",
+            "title": "「全身血だらけの高齢女性が息をしていない」…愛知・豊田市の路上で頭から血を流した女性が死亡（メ〜テレ（名古屋テレビ））",
+            "source": "Yahoo!ニュース",
+            "published_at": "2026-12-06T12:34:01+09:00",
+            "category": "一般ニュース",
             "area": "名古屋",
-            "summary": "画像26 / 61＞ボイメン本田や大村愛知県知事が登場！名古屋から全国に元気を届ける「ご当地怪獣プロジェクト」始動  ウォーカープラス",
-            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0wd1cwUGZERHlaNC1XQWtIRTgwU1l5MjVFQi1VaHN1ck1DazFpZGtUUEV0dDJqSXdGTWVBUzJrcnBVZHNrQnVIZmx6Y2pVUENta3Z4ZXpOVHp3OTVkZUFfeU4tTEQ5MzY1cWtBVWNB?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-09bbaafa5fcb5924d5ae2fcfddd38305",
-            "title": "【速報】愛知の路上に高齢女性遺体",
-            "source": "47NEWS",
-            "published_at": "2026-12-06T10:05:00+09:00",
-            "category": "一般ニュース",
-            "area": "愛知",
-            "summary": "【速報】愛知の路上に高齢女性遺体  47NEWS",
-            "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA5QzB5WkwwY2VUWjNQWXZ4YnRwV19uTkdpbFJvTlRFMzA0MWpjb2FvSWZ5dHNja3QweE9iS0YyaHY4dDF5MHJNQm5IUQ?oc=5",
+            "summary": "「全身血だらけの高齢女性が息をしていない」…愛知・豊田市の路上で頭から血を流した女性が死亡（メ〜テレ（名古屋テレビ））  Yahoo!ニュース",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SWl9EQkJfQXdpN2g0aHJGSjFKZHRway1KMmNBR1c2S21URTNKQV82aXA3MnNUX1FXVzNKNWtxQzFWZjQ3YWpZWnhMcXlxOHBfUFRHYUhudXlaa3RYckdlVGdCcjc0UGtWOVVfNkNINXVMZTdDY1J1Mjh2RWNfNTg?oc=5",
             "image_url": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-6f1745ebbeac1beebb76a0e420fd5ded",
-            "title": "愛知県の大村知事が立候補表明 ５選目指し、来年２月７日投開票",
-            "source": "山陽新聞",
-            "published_at": "2026-12-05T18:08:04+09:00",
-            "category": "市政・行政",
-            "area": "愛知",
-            "summary": "愛知県の大村知事が立候補表明 ５選目指し、来年２月７日投開票  山陽新聞",
-            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB5VmgxbTVHMTF4bi1wemItNGV0ZU16Q251amV0OU9QVndSUFhIWEpucFA5a0VJbW5KeUkwY0NiYzRZRXMyX1lTVzI1ZFRlQnA1VFE?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-e826ad40c65db5e2805416ca949288ee",
-            "title": "技能五輪全国大会 愛知・常滑市で開幕…障害者大会も ：地域ニュース",
-            "source": "読売新聞",
-            "published_at": "2026-12-06T09:20:00+09:00",
-            "category": "一般ニュース",
-            "area": "尾張",
-            "summary": "技能五輪全国大会 愛知・常滑市で開幕…障害者大会も ：地域ニュース  読売新聞",
-            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IYmpSQkNqbkxmdEl3OVdvcHA0WXF6bFhDNHh0aFpYQVpoVjBIa3lDVTlBak02Z3p5dlhtN2tycVRmQnJDTEFxa2hOdjhValRkN2JzUWlId01VX1RteTVXTmEyMGlLc3M4NFRhSmlGLXM?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-cd40662094cfad80c2df4371bbf6e043",
-            "title": "東京で「愛知県産業立地セミナー」を開催 ～ 産業集積とGXで挑む次世代の拠点形成 ～",
-            "source": "Excite エキサイト",
-            "published_at": "2026-12-06T07:00:00+09:00",
-            "category": "観光・イベント",
-            "area": "愛知",
-            "summary": "東京で「愛知県産業立地セミナー」を開催 ～ 産業集積とGXで挑む次世代の拠点形成 ～  Excite エキサイト",
-            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9VY0lna0VzbGRsb01VeUdCSTVVcGtNQUUxdW9DWjUwZm9QaFozTjJhVFpQMEw2bl9td3dPS2QtSnl3dGZRS3NmXzV0WGFmNkNqNDAyRDRSMi0wVDNTYnc?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-a78df20dbacf8c4939b22a80ae462d98",
-            "title": "「全身血だらけの高齢女性が息をしていない」愛知・豊田市の路上に遺体 60代から80代くらいでワンピース着用 身元わかる所持品なし【速報】",
-            "source": "TBS NEWS DIG",
-            "published_at": "2026-12-06T10:20:00+09:00",
-            "category": "一般ニュース",
-            "area": "三河",
-            "summary": "「全身血だらけの高齢女性が息をしていない」愛知・豊田市の路上に遺体 60代から80代くらいでワンピース着用 身元わかる所持品なし【速報】  TBS NEWS DIG",
-            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFByNnJRN1VuNWNGMHhxeGJHNUNqSExfT2N3dlR6Z0dEOXhlMVlFREF4SmV0dnN2VzJ5aGgyYWtLcV9EOTRhbXBvOFlsQ2NoNWx4LTJGZUp1WjR5VzFIamlrN19VdlY?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-8260bfa4d86b4eb13b9ec173f1170598",
-            "title": "愛知県、来夏に副首都申請方針 27年春に名古屋市と計画素案策定：ニュース",
-            "source": "中日BIZナビ",
-            "published_at": "2026-12-06T03:45:19+09:00",
-            "category": "市政・行政",
-            "area": "名古屋",
-            "summary": "愛知県、来夏に副首都申請方針 27年春に名古屋市と計画素案策定：ニュース  中日BIZナビ",
-            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5vbzl5MTZCd2F0dnRVeGF0WEtaSmJ1cFRFU0dlNzZrVFh3MWVvNC1PN1VUZ20yaHh6bXhVbnlNZml1dlg0b1IxUVc2V21RQjJqV05SZXhQZDBhWUtkZHJUVzhpWUI?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
             "id": "news-c9ad7a90c38d5fbfa161ad16e8092673",
@@ -320,15 +309,15 @@
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-3615d582f1b1659bd033f0614817f13e",
-            "title": "豊橋でスズガモの死骸から鳥インフル 愛知県内で野鳥から検出は2年ぶり",
-            "source": "中日新聞Web",
-            "published_at": "2026-12-05T22:27:26+09:00",
-            "category": "市政・行政",
-            "area": "豊橋",
-            "summary": "豊橋でスズガモの死骸から鳥インフル 愛知県内で野鳥から検出は2年ぶり  中日新聞Web",
-            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB1dDhLNFN4eTE4UG8tUkpSQzBiM19UOE55Ti15bnJXT2tONVNLbTNZamRzei1EdW1xWmNkd0JEQnZMbldid0hsNTVBcTFlNE9TQlNkSg?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+            "id": "news-2f3ca10cf91dacdb13e136e7996a7741",
+            "title": "鹿児島県・和泊町瀬名に絞り染め・藍染め工房オープン 愛知県出身の市川さん、島の新しい文化に（奄美新聞）",
+            "source": "Yahoo!ニュース",
+            "published_at": "2026-12-06T11:40:40+09:00",
+            "category": "観光・イベント",
+            "area": "愛知",
+            "summary": "鹿児島県・和泊町瀬名に絞り染め・藍染め工房オープン 愛知県出身の市川さん、島の新しい文化に（奄美新聞）  Yahoo!ニュース",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12UkRvVFIwQzBoYlgwTEtqWnJ5dnRWSEEtWkxNZWlkZ09IZWQzampuUkxxWVNSU0pjNjkyNDlIdEMtN3NFYnJrb0RORHlCZmZOSk1JLWJERlpkRy1FbEQtR0xiMzFMZk9HcmZkazBIZERYdTVra20yWlY2NDkwTlk?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?w=400&auto=format&fit=crop&q=80"
         }
     ]
 }
