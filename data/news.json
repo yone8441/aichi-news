@@ -1,16 +1,27 @@
 {
-    "last_updated": "2026-12-08T06:34:16+09:00",
-    "update_session": "朝刊便（07:00配信）",
+    "last_updated": "2026-12-08T16:29:27+09:00",
+    "update_session": "夕刊便（17:00配信）",
     "weather": {
         "location": "愛知県（西部・東部）",
-        "condition": "くもり　時々　晴れ　明け方　まで　雨　所により　朝　まで　雷　を伴う",
-        "icon": "🌧️",
-        "temp_max": 21,
-        "temp_min": 21,
+        "condition": "晴れ　夕方　から　くもり",
+        "icon": "☀️",
+        "temp_max": 22,
+        "temp_min": 22,
         "rain_prob": "20%"
     },
     "total_count": 30,
     "articles": [
+        {
+            "id": "toyohashi-city-7aa8c3ad59cc6c01abca78c6b3522a8c",
+            "title": "年末年始に海外へ渡航される方へ",
+            "source": "豊橋市役所",
+            "published_at": "2026-12-04T09:00:00+09:00",
+            "category": "市政・くらし",
+            "area": "豊橋",
+            "summary": "豊橋市役所公式ホームページの新着情報・お知らせです。",
+            "url": "https://www.city.toyohashi.lg.jp/item/123440.htm#itemid123440",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
         {
             "id": "toyohashi-city-6af36d0fbddefaccc6a6f4c85349b811",
             "title": "豊橋市で発生した高病原性鳥インフルエンザへの対応について",
@@ -67,47 +78,47 @@
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "toyohashi-city-44d0971e597030d7c966053001cfe959",
-            "title": "渥美半島駅伝競走大会のエントリー期間を延長しました！",
-            "source": "豊橋市役所",
-            "published_at": "2026-11-13T09:46:00+09:00",
-            "category": "市政・くらし",
-            "area": "豊橋",
-            "summary": "豊橋市役所公式ホームページの新着情報・お知らせです。",
-            "url": "https://www.city.toyohashi.lg.jp/item/126632.htm#itemid126632",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
-        },
-        {
             "id": "news-85287b18af0a03d13101a775cc923d78",
-            "title": "豊橋市が自治体職員や国際交流協会職員ら対象に災害時の外国人支援活動講座 「Wellbe Design」の篠原さん講演",
+            "title": "豊橋市、災害時の外国人支援講座 「Wellbe Design」篠原さんが自治体職員らに講演",
             "source": "東愛知新聞",
-            "published_at": "2026-12-08T06:00:52+09:00",
+            "published_at": "2026-12-08T12:00:52+09:00",
             "category": "市政・行政",
             "area": "豊橋",
-            "summary": "豊橋市が自治体職員や国際交流協会職員ら対象に災害時の外国人支援活動講座 「Wellbe Design」の篠原さん講演  東愛知新聞",
+            "summary": "豊橋市、災害時の外国人支援講座 「Wellbe Design」篠原さんが自治体職員らに講演  東愛知新聞",
             "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBHa3pHM2FCU3hWU1l1cThvczVMdWs5VWxIakIyZWpUbHphazl5Ym9Bc2t5T01NaVhiakJtVVVocjdyV1RCQ1dSandfZFBFRVlxMFNGNXc0QWZxQXdZ?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
             "id": "news-6fc71d04523cb0a39445cc789e3e0775",
-            "title": "「多文化防災」の視点から学ぶ",
+            "title": "「多文化防災」の視点から学ぶ – 東日新聞",
             "source": "東日新聞",
             "published_at": "2026-12-08T00:04:52+09:00",
             "category": "一般ニュース",
             "area": "豊橋",
-            "summary": "「多文化防災」の視点から学ぶ  東日新聞",
+            "summary": "「多文化防災」の視点から学ぶ – 東日新聞  東日新聞",
             "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1LdkxReVc4V29rWEZiXzdXQWVpYU55Q0NUYTdBdjdqMGhiZUlaWW9NMi1qOFZkNHVHM010c1pDTHdvNk1CNWJFWTZrM0FobHNienpLTjNtMlhpQS11R2c?oc=5",
             "image_url": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-f165b9daf20474bb394351f241fd6e32",
+            "id": "news-8e0cf54dabe21ee865bb57903f342980",
             "title": "豊鉄ファン、非日常にワクワク 豊橋市・赤岩口車庫や田原市・三河田原駅で運転など体験",
-            "source": "47NEWS",
-            "published_at": "2026-12-07T16:46:22+09:00",
+            "source": "中日新聞Web",
+            "published_at": "2026-12-07T05:05:00+09:00",
             "category": "市政・行政",
             "area": "豊橋",
-            "summary": "豊鉄ファン、非日常にワクワク 豊橋市・赤岩口車庫や田原市・三河田原駅で運転など体験  47NEWS",
-            "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBEa2lPdGNINWs0OGtISEJxMnFlbWU1clNoNnhWeXQzYXJCbHpYdjcxcFlCaWJSVmlWQ0xvT3ZvcXRjYnp5Zm05ZWI1UQ?oc=5",
+            "summary": "豊鉄ファン、非日常にワクワク 豊橋市・赤岩口車庫や田原市・三河田原駅で運転など体験  中日新聞Web",
+            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA1bkYwbFdCQkJzajdDeEtOTlVwYmpCVndtQ2RmLVN1VFVYRHkyYzBsbGJiR3FCU2l0SGhMcjV0R3RFZjVvMTZzWVFVN3hoSmFGblJGMw?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-b705d948e382d2a329a0f1d314bc7e4f",
+            "title": "豊橋駅でビラ配りを行いました",
+            "source": "選挙ドットコム",
+            "published_at": "2026-12-08T14:02:20+09:00",
+            "category": "市政・行政",
+            "area": "豊橋",
+            "summary": "豊橋駅でビラ配りを行いました  選挙ドットコム",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2TXBEcUlxajVZWjRSQ0JMSUp4and3eDh6V2t4NGUxTkhYM3FqcXVwYW85WUdBdnlndHpnRy11cWFmWG1KWXFPQlJyQTBfUVNZYTVTN3J1ZHpCc0h1ZVRv?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
@@ -122,6 +133,39 @@
             "image_url": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=400&auto=format&fit=crop&q=80"
         },
         {
+            "id": "news-ec564dfaaad98bd8136d91397149b407",
+            "title": "愛知県の雨雲レーダー(実況) / リアルタイムの雨雲",
+            "source": "tenki.jp",
+            "published_at": "2026-12-07T13:36:28+09:00",
+            "category": "市政・行政",
+            "area": "豊橋",
+            "summary": "愛知県の雨雲レーダー(実況) / リアルタイムの雨雲  tenki.jp",
+            "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5PYVJuejFxTG5sdURfd2JLWnU1QnhfWXhHZGd4QUppRXRfZVZKb1F0Q2VCS25JWGhJT0JZcFo0VTFydw?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-e7d6aa7539d299f7576627e23c052f7a",
+            "title": "＜画像6 / 11＞ご当地グルメの応援隊!? 東海エリアの“ゆるキャラ”大集合",
+            "source": "ウォーカープラス",
+            "published_at": "2026-12-08T07:53:00+09:00",
+            "category": "暮らし・交通",
+            "area": "豊橋",
+            "summary": "＜画像6 / 11＞ご当地グルメの応援隊!? 東海エリアの“ゆるキャラ”大集合  ウォーカープラス",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAySTJacTBLQlI0WnMtTlNOT0JQSVRIc01panJ3U1B3TDJtMkNTNGNGWFdUaC0xU2o3emZ0S2NaMFJ3ZkVXU1MzTERkZkhVUXV0UlBabG96Q0pxTnh2cEVBWE9veVVaMjQ?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1517649763962-0c623266ddc0?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-a196aa62df310c884ffcc65323833884",
+            "title": "12/19 vs名古屋D戦 追加座席販売のお知らせ",
+            "source": "三遠ネオフェニックス",
+            "published_at": "2026-12-07T12:38:12+09:00",
+            "category": "スポーツ",
+            "area": "豊橋",
+            "summary": "12/19 vs名古屋D戦 追加座席販売のお知らせ  三遠ネオフェニックス",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoc1VnSjdJdW4zdmVTSkdENVBtb2NhZjF2YWhVMGhWcG1pMUlvYWJOMjVYVDVXcXFEUmt1YW1WZllCeldKU2ZrRlM2SHltNXgyTGt0UnNfd3hPQQ?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1508098682722-e99c43a406b2?w=400&auto=format&fit=crop&q=80"
+        },
+        {
             "id": "news-1959c3b447343283c149f37f331d569e",
             "title": "愛知県豊橋市のWeb制作会社が、廃棄ドラム缶を店舗や企業のロゴ入りベンチに再生する工房「CAN STUDIO」を本格始動！",
             "source": "STRAIGHT PRESS",
@@ -131,28 +175,6 @@
             "summary": "愛知県豊橋市のWeb制作会社が、廃棄ドラム缶を店舗や企業のロゴ入りベンチに再生する工房「CAN STUDIO」を本格始動！  STRAIGHT PRESS",
             "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1xeDBUalVVdjMwdmFaQkc0UGxuWUdKTUZTWGkzSTF1RGo4MUplbnVxc0hfdzhDa0VOQ0RERzVBcTAwVWFCMVhYeWwwMVkyNmtGZDlB?oc=5",
             "image_url": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-53069d715d109db1a3b0f6d28508e082",
-            "title": "画像20 / 29＞「ブラックサンダー」史上初の工場見学施設が愛知県豊橋市に誕生！大人気菓子の魅力が詰まった有楽製菓の工場見学を体験してきた",
-            "source": "ウォーカープラス",
-            "published_at": "2026-12-07T14:45:16+09:00",
-            "category": "ビジネス",
-            "area": "豊橋",
-            "summary": "画像20 / 29＞「ブラックサンダー」史上初の工場見学施設が愛知県豊橋市に誕生！大人気菓子の魅力が詰まった有楽製菓の工場見学を体験してきた  ウォーカープラス",
-            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9HbmFBMjZVWTdXMENUUVM5X083Y3QySXVoeHdjWlhpaEhId1l0STRZdG1GLVZkbXpjcmVqYlRSSl9HMWtKMnNKTXRIQnROTXNRd0p0M1AwQW1CUnhWcWZ0dWZQcklBdlhmM2ZvUGFn?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-e85631bc0521958a7868a482f3406acf",
-            "title": "【豊橋市】秋の交通安全運動の街頭活動に参加しました",
-            "source": "選挙ドットコム",
-            "published_at": "2026-12-07T13:58:29+09:00",
-            "category": "市政・行政",
-            "area": "豊橋",
-            "summary": "【豊橋市】秋の交通安全運動の街頭活動に参加しました  選挙ドットコム",
-            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5FY3BYS1J0MXAyNUxpSDkxZllRUkVVMkVqcldHX04zZWNnUEQxemJmaVJwWE9lSm9GY051LVFlWEZoVnh5SkNZZUc3bnpOSGdYNWxzN2RSdVl1d0Nfbk5j?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
             "id": "news-9486f67e3df8e1797ffef19282b6b0c0",
@@ -166,36 +188,102 @@
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-3ee8ada49be73fd2229d6ad33f988278",
-            "title": "12/19 vs名古屋D戦 追加座席販売のお知らせ",
-            "source": "三遠ネオフェニックス",
-            "published_at": "2026-12-07T16:10:52+09:00",
-            "category": "スポーツ",
-            "area": "豊橋",
-            "summary": "12/19 vs名古屋D戦 追加座席販売のお知らせ  三遠ネオフェニックス",
-            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBQd0N0aTItQmNmeWV6VHBja20wNEtDcHJqd0IxQzFyY0JVRFFKZTlBdzZQS0hRcGhVR1hXVlZ6U3lZV2pLV21hdnB6TkYtRGdYTUE?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1508098682722-e99c43a406b2?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-8b2be72e37fde505c8b46b03520f3ff6",
-            "title": "【豊橋市】八剱神社の秋葉山祭礼に、自治会長として参列しました",
-            "source": "選挙ドットコム",
-            "published_at": "2026-12-07T08:53:29+09:00",
+            "id": "news-bbb7b8291f45d7019ffa8e41512a0a83",
+            "title": "名古屋(愛知県)の過去の天気(実況天気・2026年12月)",
+            "source": "tenki.jp",
+            "published_at": "2026-12-08T09:31:25+09:00",
             "category": "市政・行政",
-            "area": "豊橋",
-            "summary": "【豊橋市】八剱神社の秋葉山祭礼に、自治会長として参列しました  選挙ドットコム",
-            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oeTRvd1RMYnpfNGpiZFU3c0N6MmZMQUpVQlU3c2F1OWdtLVRpRUFZVUhVeDdSM3hBUzdmNnh2eVhmalF3QXp2T0cyTjFGSi1UckZaZGJCTlFRMFZfR3Vn?oc=5",
+            "area": "名古屋",
+            "summary": "名古屋(愛知県)の過去の天気(実況天気・2026年12月)  tenki.jp",
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9XMjZ0cXcxOUpPYnFidWJJQ2oxdm5PM3ZQNUxOVWRCZ3JJRlVIc2JUdGVyNVktZURsSEJIaHd2YnNUSjB0Ymduc0FMUzZnMXZpSVBNMVplNzhlQTBSZGc?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-f684bcb3f1848faa98c44ec172cdf678",
-            "title": "愛知県の今日のアメダスの記録(12月07日)",
-            "source": "tenki.jp",
-            "published_at": "2026-12-07T21:37:48+09:00",
+            "id": "news-56ec08b0d49dc23973b02b0f0d4225ac",
+            "title": "愛知県警察本部長特別講演「治安情勢と警察の取組」を開催しました｜イベント",
+            "source": "愛知学院大学",
+            "published_at": "2026-12-08T13:21:11+09:00",
+            "category": "観光・イベント",
+            "area": "愛知",
+            "summary": "愛知県警察本部長特別講演「治安情勢と警察の取組」を開催しました｜イベント  愛知学院大学",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DVXBwQjE4OUdPUXRUWnNLMmc5UWRET054QkQ1akFMZFZraEFXMnBGTnJIbnY2Z3ljZzhONk13RW9IV0ppT3JnY2dlLVAtYVM4ZnNmWTBkN2ctMVZsY1Jz?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-b903a7d5b2987d31327e2d374377531b",
+            "title": "【強盗事件】帰宅途中の女子大学生が首を絞められ気絶 財布奪った男が逃走中 愛知・春日井市（中京テレビＮＥＷＳ）",
+            "source": "Yahoo!ニュース",
+            "published_at": "2026-12-08T11:57:00+09:00",
+            "category": "社会",
+            "area": "尾張",
+            "summary": "【強盗事件】帰宅途中の女子大学生が首を絞められ気絶 財布奪った男が逃走中 愛知・春日井市（中京テレビＮＥＷＳ）  Yahoo!ニュース",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9lUmpwUDloUXd5LXZ2Zi1tT0RmdnE3Z2Q2Q2k4QUUtbG5ZT3ZMamk3V1ZrdExqRW5GVG1wQ2VfanBLb2V6VFVJTWVfbFd0bjYwVmFMTFNMRVdDdVJ2eUJGMlhZZWdXWUlkeV9TNEs4Y0x4bjFIMmdRRzQzaU9BcHM?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-6510ed34dfc6dc56d3a3b7134ae475fc",
+            "title": "愛知県で震度5強 あす1か月 “南海トラフ”津波に備える",
+            "source": "CBCテレビ",
+            "published_at": "2026-12-08T10:25:53+09:00",
             "category": "市政・行政",
             "area": "愛知",
-            "summary": "愛知県の今日のアメダスの記録(12月07日)  tenki.jp",
-            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAydElQeHdwWVdTYXpHdDg1SURoSEdfblVwTm5yN0hjcjI0eUYwc2o0dWdsalpfd3NCMXQ3NG50RGxWbE9JYU1TNEM1R3FHdw?oc=5",
+            "summary": "愛知県で震度5強 あす1か月 “南海トラフ”津波に備える  CBCテレビ",
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE14UDFlNnJ1bWpFRDhBRGRZajk5N2dCeEh5dXlUeDJRRll1SzZ2MzEyR0VqLTJ3WGNmaG13THI4Mm13dFdDVEcxMWJWbWNwSDE5aU8ydE44VHgxZVFxTzhiWTl2bUxUU0Z0NzRUMDRKNVJHRlBxS0E?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-b5fd89d11cd1f3c952070ca4402c4684",
+            "title": "エアロネクストなど4者、愛知県新城市でドローン医薬品配送の実証実施",
+            "source": "ドローンジャーナル",
+            "published_at": "2026-12-08T12:00:00+09:00",
+            "category": "市政・行政",
+            "area": "三河",
+            "summary": "エアロネクストなど4者、愛知県新城市でドローン医薬品配送の実証実施  ドローンジャーナル",
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1uQU9RNEdBSi0xS2JmMjlWODBFT2JYeE5oSHVpMVYzUGRzb2RtMnNoZ0FGLTdacnhOdHhxTW94R2VFRzZrLVU2T2lJN05FQzJSTmxyT194VnVLMFNIYjlLc3owZkFlZnRzbUE?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-63cf80e10f4a2027bea96584c557a699",
+            "title": "セカイノコトワリ――私たちの時代の美術 愛知県美術館で2027年1月29日-4月4日に開催",
+            "source": "OutermostNAGOYA 名古屋×アート,美術(展覧会),舞台,映像",
+            "published_at": "2026-12-08T13:26:26+09:00",
+            "category": "観光・イベント",
+            "area": "名古屋",
+            "summary": "セカイノコトワリ――私たちの時代の美術 愛知県美術館で2027年1月29日-4月4日に開催  OutermostNAGOYA 名古屋×アート,美術(展覧会),舞台,映像",
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE94STliRXI1RnJPcHBSY25EQXptOU03QTQzZVctLWhfYngwQnlGWld0MmxkMDZTYnNiVE91SE0wSVdIRm8tYmpUNWdRTW1TajM0MGlnd2ZSOFNDTEVFb1E?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-ce5f0fb0348cd68d7ac3f6bd146bcf32",
+            "title": "愛知県知事選挙 どうなる構図と争点",
+            "source": "NHKニュース",
+            "published_at": "2026-12-08T14:33:06+09:00",
+            "category": "市政・行政",
+            "area": "愛知",
+            "summary": "愛知県知事選挙 どうなる構図と争点  NHKニュース",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BZjdTR19MNGlLVXViUk5rMTF1aHlfdXpJU3lGTURDbjBWbDVwaW9RNG15aUFmQ1c2X0ZHUDVDMVZ4VXgwQWxaOG9wQWpmWlhMZVVxQnNWdXJoWFBLaHpV?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-ebd5d815ed792b94fa58383ab244fa1a",
+            "title": "中京大生×愛知県警察 あいちパトロールピーポー（APP）昭和区防災・減災祭りでのボランティア活動等に参加！！",
+            "source": "中京大学",
+            "published_at": "2026-12-08T09:44:27+09:00",
+            "category": "観光・イベント",
+            "area": "愛知",
+            "summary": "中京大生×愛知県警察 あいちパトロールピーポー（APP）昭和区防災・減災祭りでのボランティア活動等に参加！！  中京大学",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ONGpXem9xMDNhejNMSGR5dVZ1aGFqUVZVNV94XzBGQlFPeXdpeU5WY2xKdjJfclFmM3NlSGFKemlXZWNSaEQ3WjZIc3YwdnBGeXZFNnM0bWpGSnMwVzBVYQ?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-bea12c1fb7445d66ada4be3983b18f0e",
+            "title": "三河港の港湾計画改訂へ 愛知県 物流機能強化、脱炭素に対応：ニュース",
+            "source": "中日BIZナビ",
+            "published_at": "2026-12-08T11:45:09+09:00",
+            "category": "市政・行政",
+            "area": "三河",
+            "summary": "三河港の港湾計画改訂へ 愛知県 物流機能強化、脱炭素に対応：ニュース  中日BIZナビ",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5rb0U2aFVXQTZMNDBPdjRqbDdMZ3NELVJIXzNlVVMzYWwzLTYxelRlZ0FRYXYtX3o4Mm1RbVpVM1dwU0o4OHhEeWg5RjFrZm5iMlY5ajZ6NzhJUEFaenNz?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
@@ -210,21 +298,21 @@
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-48dee43b66401180b888e5c45d9d7eed",
-            "title": "【愛知県】12/8の天気予報（FNNプライムオンライン（フジテレビ系））",
-            "source": "Yahoo!ニュース",
-            "published_at": "2026-12-07T19:30:39+09:00",
-            "category": "市政・行政",
+            "id": "news-29b870f0fe03adfeeaba96e20dac1fc1",
+            "title": "【第64回技能五輪全国大会】全42職種のメダル獲得者が決定！ 自動車整備で地方専門校が大金星、トヨタの板金塗装2冠、さらにIT・建築・介護まで次世代の頂点総まとめ",
+            "source": "MSRweb",
+            "published_at": "2026-12-08T16:05:11+09:00",
+            "category": "一般ニュース",
             "area": "愛知",
-            "summary": "【愛知県】12/8の天気予報（FNNプライムオンライン（フジテレビ系））  Yahoo!ニュース",
-            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9razNSMlpOaE1QN0l4TTdQTURhX1BaS2VuWXdUR0V5ejh6bkt5Qk1Va1lFVDlOSUNRakRrSmkydlRDQmwxZUpqZnR5eVE4cmhWOEZ2R0lDQklwRjZ4RkdZRUJ4SDdhQl92QUFFcGFDNjRnWHdBWjQzRm95VHNTaTg?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+            "summary": "【第64回技能五輪全国大会】全42職種のメダル獲得者が決定！ 自動車整備で地方専門校が大金星、トヨタの板金塗装2冠、さらにIT・建築・介護まで次世代の頂点総まとめ  MSRweb",
+            "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5YUk9wei10MlpydDJqVjRTSzNaQnBGR29oN0ZsdmlBeUdaa2hfd2JQUGF6dVNGbVJGUG9NTy1DWW52RUIyejJB?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=400&auto=format&fit=crop&q=80"
         },
         {
             "id": "news-28790e337fc790a972f131227db9d7d5",
             "title": "まるっと！×犬山市ウイーク！12月7日(月)～11日(金)",
             "source": "NHK",
-            "published_at": "2026-12-08T04:14:57+09:00",
+            "published_at": "2026-12-08T09:31:03+09:00",
             "category": "一般ニュース",
             "area": "尾張",
             "summary": "まるっと！×犬山市ウイーク！12月7日(月)～11日(金)  NHK",
@@ -232,113 +320,25 @@
             "image_url": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-c791c9e2a37d1d7b82f380303cb50f0d",
-            "title": "愛知県の夜間中学で外国人生徒が日本で働くためのルールを学びました",
-            "source": "やさしい朝日新聞",
-            "published_at": "2026-12-07T19:38:37+09:00",
-            "category": "市政・行政",
+            "id": "news-7073aca7a743f52ee1a87974da9bac8f",
+            "title": "【交通事故死者2026】愛知県で下期計49件50人に［12/7］上期より27日遅く",
+            "source": "千葉テレビ放送",
+            "published_at": "2026-12-08T15:01:15+09:00",
+            "category": "社会",
             "area": "愛知",
-            "summary": "愛知県の夜間中学で外国人生徒が日本で働くためのルールを学びました  やさしい朝日新聞",
-            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tQWZ6enA1ZlppclVqVmxBaVNmcHE5NEIxYjdhVzdRcDlfUzMxQUgwOGx6UDlmdkktbFhiNmQzRnJ4N1ZuTWMzZjNmeDI5cDZWSjdNXzBTZlhScVMtRDVHOE02M0ZCNWM?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+            "summary": "【交通事故死者2026】愛知県で下期計49件50人に［12/7］上期より27日遅く  千葉テレビ放送",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzcjBlMmgxbVlqeUxNcEgweUt3RWxoV3dWOXp6SzdGQTVCa1NZTUxWcUxzcVlKcmd0Q05FNnI3Nl9Sb0NFWkRIcm4xWWdVaEJodTBfWWdXc0Z4QjVpNmNB?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-c3e7e0fc7658aebbd285ee38fc30ac69",
-            "title": "【愛知県】12/8の天気予報",
-            "source": "FNNプライムオンライン",
-            "published_at": "2026-12-08T05:10:00+09:00",
-            "category": "市政・行政",
-            "area": "愛知",
-            "summary": "【愛知県】12/8の天気予報  FNNプライムオンライン",
-            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9PM2NIQ0VNMW1RRnV2dmliSURTc1hDZXBSai1VcTRGc09KRXAxZmc1RTFoazByZi1JX0tWaWdjRTBlckd0cEpyUGp6c0hWdw?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-61cd692b5d8b316051fc67c8f7f6ac10",
-            "title": "愛知県の佐久島・日間賀島・篠島を巡る、三河湾の島旅写真集プロジェクト",
-            "source": "CAMPFIRE (キャンプファイヤー)",
-            "published_at": "2026-12-07T22:05:13+09:00",
-            "category": "市政・行政",
-            "area": "三河",
-            "summary": "愛知県の佐久島・日間賀島・篠島を巡る、三河湾の島旅写真集プロジェクト  CAMPFIRE (キャンプファイヤー)",
-            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORmRMMVc3RW5YaVMxbWRpbmEzOUdDdVFKOFZ0YWdDTW5TTkh3NHZGVGFSWmVEU2F2My1SRWZTcHdQVGZEVDJNRTFrYzVBcTNJR214TmM3WG91YndlVHB3RnZQcFNyTEVFVmtrNnJ6dVJPYW85eVphZ201VzNfdzJLYXZBcjRadjFyVW9LdXhfRTNPdw?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-5ae0423c0955fe0fcd8bb7c3fa8c3669",
-            "title": "愛知県産ノリの初競り 九州での生産増受け平均価格は27円10銭に下落 品質は「伸びよく良好」",
-            "source": "愛知のニュース",
-            "published_at": "2026-12-07T19:03:48+09:00",
-            "category": "市政・行政",
-            "area": "愛知",
-            "summary": "愛知県産ノリの初競り 九州での生産増受け平均価格は27円10銭に下落 品質は「伸びよく良好」  愛知のニュース",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE84R01FMnpLY1cwOERreVRmNTFzMnpidmVpc3dIUEpYTHhKTmNhNm9iZkp0aGRGUklmYXJfR3V0ZzVkb2sxVmNNUldkb3FmQXJtY2FrbEFlWmhGUW8?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-e45201b5eb6c71ec6707bef7c46c946d",
-            "title": "愛知県美浜町長選挙、現職の八谷充則町長が立候補の意向表明",
-            "source": "中日新聞Web",
-            "published_at": "2026-12-07T17:33:36+09:00",
-            "category": "市政・行政",
-            "area": "愛知",
-            "summary": "愛知県美浜町長選挙、現職の八谷充則町長が立候補の意向表明  中日新聞Web",
-            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9kamZOb285eUU2ZGVRdDZOcy1Ea056TEViVTV6V0IwQVdodzBSNng0aTlCWjFQVW1sVVNqOFYyczZYNkpFbGZZcGtHQnZmLUV4dVZ2dA?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-3110e966587a0836f7eb343c96662b4e",
-            "title": "Ｃａｒｓ「ランドクルーザーＦＪ」（トヨタ） 小さな車体で悪路力強く：地域ニュース",
-            "source": "読売新聞",
-            "published_at": "2026-12-08T05:00:00+09:00",
-            "category": "一般ニュース",
-            "area": "愛知",
-            "summary": "Ｃａｒｓ「ランドクルーザーＦＪ」（トヨタ） 小さな車体で悪路力強く：地域ニュース  読売新聞",
-            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE96b0VielhyWVFPT0ZqeHN2LUZETDlmejdlSUJVZERMX3VUZUIwNWttUzYtY0tkLVoyeGlaUUc0enpaTTdndzB6cWRTa1A1R1RDTDJuN1puMmRod1ZYV042RFo4aVAtOEY4QmFRdUdfSlU?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-55ef4647c0a10f78ab1a02d0879fb4b8",
-            "title": "技能五輪全国大会の閉会式　優秀な成績の選手にメダル授与　「自動車板金」職種で愛知の選手が金賞",
-            "source": "名古屋テレビ【メ～テレ】",
-            "published_at": "2026-12-07T17:09:00+09:00",
-            "category": "スポーツ",
-            "area": "名古屋",
-            "summary": "技能五輪全国大会の閉会式　優秀な成績の選手にメダル授与　「自動車板金」職種で愛知の選手が金賞　  名古屋テレビ【メ～テレ】",
-            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvcnNsYXEyLVlzT3lwdmY2ZVRUOHlEZzFJbEVQVDAxaV9TUEpDeUlnTG5vRUZBOTV2NEV1WW1HYzMwVy1EY0ZVYm5EaUhWaTUzS1HSAWRBVV95cUxPdjhhZE45aXktWUxYc1ZGYUFKMEQ1M29xdWJPb1Z4bkNVWEVpY3F1azdkV2gtc3YtM0FucTJBcWFFbkxzZFNKanBvOVZ3emJtVnByUDVEcGstcVRUbHo0T1JDRF9k?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1508098682722-e99c43a406b2?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-afa8b5666fb4dcf8a873ab8a0395cbf5",
-            "title": "愛知県の過去の雨雲レーダー(2026年12月07日)",
+            "id": "news-374bc185fa75b23aa1147db5a150003f",
+            "title": "愛知県の過去の天気(実況天気・2026年12月07日)",
             "source": "tenki.jp",
-            "published_at": "2026-12-08T00:22:04+09:00",
+            "published_at": "2026-12-08T06:29:22+09:00",
             "category": "市政・行政",
             "area": "愛知",
-            "summary": "愛知県の過去の雨雲レーダー(2026年12月07日)  tenki.jp",
-            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBjZjFLTHctcGlYVm5qR29pY0p5SDdzYWhCdUM1QlF1SUNISVFFRkdLcVZoMFRfdVNsX0RRMFdIUG9UaVJlWFplUzBYclZLXzdYXzhDQUVXYw?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-bae41a42ec0d2da2f8a85a4314bd810b",
-            "title": "愛知、金賞13職種15人 22年連続「最優秀技能選手団賞」 技能五輪全国大会 アビリンピックは金賞３人",
-            "source": "中部経済新聞",
-            "published_at": "2026-12-08T05:00:00+09:00",
-            "category": "ビジネス",
-            "area": "愛知",
-            "summary": "愛知、金賞13職種15人 22年連続「最優秀技能選手団賞」 技能五輪全国大会 アビリンピックは金賞３人  中部経済新聞",
-            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Tdmg2bXdkMEZxSUh3c0FMVUJzeGo2MHMwQXZSTDBvQTMxRkFXdERXbWtRM29zSEhaT3V6c3F1WVFqY21yVnFPeGxxODBYSVhyYldZbkJmemNnS1Y2QXZrLU1xU0xpQVlEX29BcFAtWkNJWkE?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-bbb7b8291f45d7019ffa8e41512a0a83",
-            "title": "名古屋(愛知県)の過去の天気(実況天気・2026年12月)",
-            "source": "tenki.jp",
-            "published_at": "2026-12-07T15:31:25+09:00",
-            "category": "市政・行政",
-            "area": "名古屋",
-            "summary": "名古屋(愛知県)の過去の天気(実況天気・2026年12月)  tenki.jp",
-            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9XMjZ0cXcxOUpPYnFidWJJQ2oxdm5PM3ZQNUxOVWRCZ3JJRlVIc2JUdGVyNVktZURsSEJIaHd2YnNUSjB0Ymduc0FMUzZnMXZpSVBNMVplNzhlQTBSZGc?oc=5",
+            "summary": "愛知県の過去の天気(実況天気・2026年12月07日)  tenki.jp",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zZnZKcnhjVGNZRV9BeVhTa2dQU1NhellDc3IzRWNEZUZWM1ZST3QwRUVwYnJHRVVGT2hELVFWSU9oTUJURmVLSnE4Sm0yWGNDWjNMRW51c1BMdw?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         }
     ]
