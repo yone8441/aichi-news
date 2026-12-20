@@ -1,16 +1,27 @@
 {
-    "last_updated": "2026-12-19T22:56:25+09:00",
-    "update_session": "夕刊便（17:00配信）",
+    "last_updated": "2026-12-20T09:38:51+09:00",
+    "update_session": "朝刊便（07:00配信）",
     "weather": {
         "location": "愛知県（西部・東部）",
-        "condition": "くもり",
-        "icon": "☀️",
-        "temp_max": 9,
-        "temp_min": 8,
-        "rain_prob": "80%"
+        "condition": "くもり　昼前　から　雨",
+        "icon": "🌧️",
+        "temp_max": 10,
+        "temp_min": 9,
+        "rain_prob": "10%"
     },
-    "total_count": 28,
+    "total_count": 30,
     "articles": [
+        {
+            "id": "toyohashi-city-472ca5c4acc9194619684540124b039b",
+            "title": "令和８年１２月の緊急医が変更になりました。",
+            "source": "豊橋市役所",
+            "published_at": "2026-12-20T00:00:00+09:00",
+            "category": "市政・くらし",
+            "area": "豊橋",
+            "summary": "豊橋市役所公式ホームページの新着情報・お知らせです。",
+            "url": "https://www.city.toyohashi.lg.jp/item/8839.htm#itemid8839",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
         {
             "id": "toyohashi-city-1a847cf5745216786988d7ff6a360826",
             "title": "消防音楽隊の楽器などを整備するための寄付募集について",
@@ -67,14 +78,25 @@
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "toyohashi-city-04ae4d4413e1121f301bbfaf8c2f94ae",
-            "title": "コンビニ交付サービス停止のお知らせ",
-            "source": "豊橋市役所",
-            "published_at": "2026-12-14T09:00:00+09:00",
-            "category": "市政・くらし",
+            "id": "news-2eef060a2d3a770f1edd4d8e64e911c3",
+            "title": "豊橋自然史博物館で恒例の骨格標本大掃除 ティラノサウルスなどきれいにして新年迎える準備",
+            "source": "東愛知新聞社",
+            "published_at": "2026-12-20T03:22:25+09:00",
+            "category": "一般ニュース",
             "area": "豊橋",
-            "summary": "豊橋市役所公式ホームページの新着情報・お知らせです。",
-            "url": "https://www.city.toyohashi.lg.jp/item/80851.htm#itemid80851",
+            "summary": "豊橋自然史博物館で恒例の骨格標本大掃除 ティラノサウルスなどきれいにして新年迎える準備  東愛知新聞社",
+            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1kT19CalVSMXFzY1oyU1JrVllNWEtvOVJrY01VWmtHeEV5Z3Z2R2NhdTA5NTVFWkpQNVZ2T3VxdXFveGVrb09aeUFkTTNjbU9ZRUtXVEU1Z0VSZUVX?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-3e6f5cf15b78cf0c91af4932675aaab3",
+            "title": "豊橋市老人クラブ連合会が寄付 – 東日新聞",
+            "source": "東日新聞",
+            "published_at": "2026-12-20T00:03:43+09:00",
+            "category": "市政・行政",
+            "area": "豊橋",
+            "summary": "豊橋市老人クラブ連合会が寄付 – 東日新聞  東日新聞",
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0xNGpLRkNtSzl5Q2FlU1RLTjRnNmg1VElHUThaenhpdzR2VjhnQ28yYW9GTDZxQi1hcnpGc1czUUlSMG1Qa2xfdDZLRnVKRnlZM0s4R0pPaGRma3l3Snc?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
@@ -89,6 +111,28 @@
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
+            "id": "news-4ddcb84a521c85fbbb5e361574080b98",
+            "title": "愛知県豊橋市自然史博物館で年末恒例の大掃除 恐竜の骨格標本の汚れ払う",
+            "source": "中日新聞Web",
+            "published_at": "2026-12-18T19:27:45+09:00",
+            "category": "市政・行政",
+            "area": "豊橋",
+            "summary": "愛知県豊橋市自然史博物館で年末恒例の大掃除 恐竜の骨格標本の汚れ払う  中日新聞Web",
+            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB0a2xhdDJqajVnT0JKNkRHck5FU3l5SjlqVFhHTVlPZDFXRlVDUHhXWW5VZlJDVVgxS3ZqNUI1TnRCNGdrbWFaWi1fMDJVVUUtczcyVg?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-b3e36ae9689972ad918119fdac2e6642",
+            "title": "名古屋Ｄが三遠に勝利",
+            "source": "カナロコ",
+            "published_at": "2026-12-19T20:38:38+09:00",
+            "category": "スポーツ",
+            "area": "豊橋",
+            "summary": "名古屋Ｄが三遠に勝利  カナロコ",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DU09DMndpMmNiWXZkRFF0UWs0Y0VJbEMxODlHclZubGVGS0lDUjR0bGxfSm81X3lVYjJXRE1jYkVoX2pDTFN3MGJmQXdOdmR3cVFTb3dVTjF5RWJCcVA0OQ?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1508098682722-e99c43a406b2?w=400&auto=format&fit=crop&q=80"
+        },
+        {
             "id": "news-9a45762631bfba4600cd6b563a0d846c",
             "title": "【2026年】豊橋市のワイヤー矯正 おすすめしたい5医院",
             "source": "メディカルドック",
@@ -97,6 +141,17 @@
             "area": "豊橋",
             "summary": "【2026年】豊橋市のワイヤー矯正 おすすめしたい5医院  メディカルドック",
             "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPb3k0dDFqb3BwZjhhY29vZ3duWU4yX25fY01QQ2p2SU9FUEVid081Z2tDeWRYZGdIcUlQUU95X3pLZWRPb003dmRFTzRORi04cWxody02M0U1LUhhNmF1blRkRElVWUljNW9Pd1JNM0locVc4Mlh1LWJiX2pZR2xxRE14SWdHZjVheFUwRkJxekFCMm9n?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-fda1ccd11bec23d5aa60facd6dc675ea",
+            "title": "【豊橋市】子ども食堂",
+            "source": "選挙ドットコム",
+            "published_at": "2026-12-19T19:00:10+09:00",
+            "category": "市政・行政",
+            "area": "豊橋",
+            "summary": "【豊橋市】子ども食堂  選挙ドットコム",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XandaNUt4Wk1QdXdEcFZWYlE2WFVIemQyaEppOV9CMlNLdVZaemY2SGVYUUZsTm1Rajhnam4zbFNhajlZSmFNSjFoUmRBYkFlNld6OHFZNm93VWZKVGVV?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
@@ -111,15 +166,15 @@
             "image_url": "https://images.unsplash.com/photo-1533105079780-92b9be482077?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-2eef060a2d3a770f1edd4d8e64e911c3",
-            "title": "豊橋自然史博物館で恒例の骨格標本大掃除 ティラノサウルスなどきれいにして新年迎える準備",
-            "source": "東愛知新聞社",
-            "published_at": "2026-12-19T12:03:53+09:00",
-            "category": "一般ニュース",
+            "id": "news-589c4171bd7160be73967bacb47ae8e5",
+            "title": "｢大変厳しいシーズン迎えた｣ 県内で今季2例目の鳥インフルエンザ感染確認 愛知･豊橋市のアイガモ農場で… 約3700羽の殺処分開始",
+            "source": "TBS NEWS DIG",
+            "published_at": "2026-12-20T01:48:00+09:00",
+            "category": "市政・行政",
             "area": "豊橋",
-            "summary": "豊橋自然史博物館で恒例の骨格標本大掃除 ティラノサウルスなどきれいにして新年迎える準備  東愛知新聞社",
-            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1kT19CalVSMXFzY1oyU1JrVllNWEtvOVJrY01VWmtHeEV5Z3Z2R2NhdTA5NTVFWkpQNVZ2T3VxdXFveGVrb09aeUFkTTNjbU9ZRUtXVEU1Z0VSZUVX?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=400&auto=format&fit=crop&q=80"
+            "summary": "｢大変厳しいシーズン迎えた｣ 県内で今季2例目の鳥インフルエンザ感染確認 愛知･豊橋市のアイガモ農場で… 約3700羽の殺処分開始  TBS NEWS DIG",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5VRVh0YzBvNjVabjJUNmN5aGJhNWlDeGl6a2RESHFkSXVZdjYyQ21id05qV2xSR1RsN3VtM1lYUjZFMjNDMTBRaXItNEdUSnlwWGVndERxSTRwcDRmMmk0?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
             "id": "news-53069d715d109db1a3b0f6d28508e082",
@@ -133,58 +188,25 @@
             "image_url": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-fda1ccd11bec23d5aa60facd6dc675ea",
-            "title": "【豊橋市】子ども食堂",
-            "source": "選挙ドットコム",
-            "published_at": "2026-12-19T19:00:10+09:00",
+            "id": "news-33313bac604030eacc62af38c8406df6",
+            "title": "自民党愛知県連が大村知事を推薦する意向固める・来年2月の愛知県知事選挙（中京テレビＮＥＷＳ）",
+            "source": "Yahoo!ニュース",
+            "published_at": "2026-12-19T19:08:01+09:00",
             "category": "市政・行政",
-            "area": "豊橋",
-            "summary": "【豊橋市】子ども食堂  選挙ドットコム",
-            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XandaNUt4Wk1QdXdEcFZWYlE2WFVIemQyaEppOV9CMlNLdVZaemY2SGVYUUZsTm1Rajhnam4zbFNhajlZSmFNSjFoUmRBYkFlNld6OHFZNm93VWZKVGVV?oc=5",
+            "area": "愛知",
+            "summary": "自民党愛知県連が大村知事を推薦する意向固める・来年2月の愛知県知事選挙（中京テレビＮＥＷＳ）  Yahoo!ニュース",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NQVBzQlpLWGJJVURhT2M4YkNrOEpPNU1lbkI0NTdkcGYxVmJtLThxcjliZ1BTSUxyM1R4Vjl1U0FNblVaUmV3S0ZTMFBYTVVUdG5RUVAzSE12RmJlRUlUTWcxekxlbmNkOGU2RE1fTzFJNXZtckN1ZWZ1TFI0NHc?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-5607a14e91c6482229b4ea706a75846c",
-            "title": "名古屋Dが三遠に勝利 バスケBリーグプレミア",
-            "source": "47NEWS",
-            "published_at": "2026-12-19T20:43:00+09:00",
-            "category": "スポーツ",
-            "area": "豊橋",
-            "summary": "名古屋Dが三遠に勝利 バスケBリーグプレミア  47NEWS",
-            "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5yY05EN1BFV0k3VEFvYjd2V2ZhM2tzc3FZbjJYVHUxcjZpOVBNUXRqLUhub25OWUhiXzdQNFVQZ1pTeW5raUVfTDJwaw?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1508098682722-e99c43a406b2?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-4ddcb84a521c85fbbb5e361574080b98",
-            "title": "愛知県豊橋市自然史博物館で年末恒例の大掃除 恐竜の骨格標本の汚れ払う",
-            "source": "中日新聞Web",
-            "published_at": "2026-12-18T19:27:45+09:00",
-            "category": "市政・行政",
-            "area": "豊橋",
-            "summary": "愛知県豊橋市自然史博物館で年末恒例の大掃除 恐竜の骨格標本の汚れ払う  中日新聞Web",
-            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB0a2xhdDJqajVnT0JKNkRHck5FU3l5SjlqVFhHTVlPZDFXRlVDUHhXWW5VZlJDVVgxS3ZqNUI1TnRCNGdrbWFaWi1fMDJVVUUtczcyVg?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-fc40e8ee9acb3a1c46fa68bae31ca1b8",
-            "title": "上司が腕を指でツンツンはセクハラか…地裁支部「許容限度を超えるとまではいえない」と請求棄却",
-            "source": "読売新聞",
-            "published_at": "2026-12-19T07:30:00+09:00",
+            "id": "news-6112d0692f3ebec6fe62f0ecc693b54d",
+            "title": "豊田自動織機シャトルズ愛知 vs マツダスカイアクティブズ広島（NTTジャパンラグビー リーグワン 2026-27 ディビジョン2：2026年12月19日） - league",
+            "source": "one.jp",
+            "published_at": "2026-12-20T07:53:00+09:00",
             "category": "一般ニュース",
-            "area": "豊橋",
-            "summary": "上司が腕を指でツンツンはセクハラか…地裁支部「許容限度を超えるとまではいえない」と請求棄却  読売新聞",
-            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBsRzFTNko4UTB1MDNhTG16NGtLVHBYa0dsOUFVTnRfcThESjJfZUJla0RxOTBQd3FRRV8yb0xDZVRoOGVPTmZhYzdxUlNTaXkzaEFGWmU1U3JJU1gyMkRFdDhja0lfUQ?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-3c93c9bbf4c984998a743000a3d382da",
-            "title": "子どもたちがしめ縄作りに挑戦 三重・熊野市",
-            "source": "au Webポータル",
-            "published_at": "2026-12-19T18:53:24+09:00",
-            "category": "一般ニュース",
-            "area": "豊橋",
-            "summary": "子どもたちがしめ縄作りに挑戦 三重・熊野市  au Webポータル",
-            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9sZG5MT1haemQyTUR4bVRsdHNVbjZHd09pQnU3QnRIVWJ6aW9vbUk2VXdXdHhVN0IwTHBQQTFaYTNjV0dGU2xWUmRESTQwcDh4ZG9ZQTNhLVZPY0d1Y2ZrVGxwTDAwLXNLRzd0RDFB?oc=5",
+            "area": "三河",
+            "summary": "豊田自動織機シャトルズ愛知 vs マツダスカイアクティブズ広島（NTTジャパンラグビー リーグワン 2026-27 ディビジョン2：2026年12月19日）  league-one...",
+            "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBMZ2J3S09CMF91TjdjdGtGYk9ja1J2OElsdWtFMlBsck9CNF83T3VTa1hLZTluQ2JvNnJUbnY1UG4zYVl4cXIwUQ?oc=5",
             "image_url": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=400&auto=format&fit=crop&q=80"
         },
         {
@@ -199,15 +221,37 @@
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-f684bcb3f1848faa98c44ec172cdf678",
-            "title": "愛知県の今日のアメダスの記録(12月19日)",
-            "source": "tenki.jp",
-            "published_at": "2026-12-19T14:01:26+09:00",
+            "id": "news-8df7394fd40f0d169a8da024c1a07e1f",
+            "title": "工業高校生ら熱戦 ロボットシステム競技会、愛知県国際展示場で13日まで【SIリーグ】：ニュース",
+            "source": "中日BIZナビ",
+            "published_at": "2026-12-20T08:15:00+09:00",
             "category": "市政・行政",
             "area": "愛知",
-            "summary": "愛知県の今日のアメダスの記録(12月19日)  tenki.jp",
-            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAydElQeHdwWVdTYXpHdDg1SURoSEdfblVwTm5yN0hjcjI0eUYwc2o0dWdsalpfd3NCMXQ3NG50RGxWbE9JYU1TNEM1R3FHdw?oc=5",
+            "summary": "工業高校生ら熱戦 ロボットシステム競技会、愛知県国際展示場で13日まで【SIリーグ】：ニュース  中日BIZナビ",
+            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5CM3ZFQks5bWRfQmJnOFJub0dGNE4xNlJSMzNzMlNQOERzRmo1UV9hLWRkcG1iVDVCR0pyWXpka1R0VGFsWlBqd3RidWFnci03bDcxdWhzU3F1Sm5fVUlmbmVR?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-4672a666080340f289c7ee7016e68ea6",
+            "title": "愛知県の過去の雨雲レーダー(2026年12月19日)",
+            "source": "tenki.jp",
+            "published_at": "2026-12-20T00:22:04+09:00",
+            "category": "市政・行政",
+            "area": "愛知",
+            "summary": "愛知県の過去の雨雲レーダー(2026年12月19日)  tenki.jp",
+            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1jR0pPbzYyZVFlM3ZCR1hnd1p0ZjZ5ODlUQW1aZnN6Uzk1ZHE2SVptbm9KT3dIY2RwMjYtM3FZaFRheWxycVpnWWRhSlk0d2VXTjV2V1dfSQ?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-701229fd14c9a7a2ab20eed1e8ced775",
+            "title": "『歩き出すブッダ ～愛知・大仏師の挑戦～』12月25日、NHK総合（中部7県）で放送 現代の若者を勇気づける新たな仏像づくり 語りは尾上右近さん",
+            "source": "美術展ナビ",
+            "published_at": "2026-12-20T05:17:00+09:00",
+            "category": "一般ニュース",
+            "area": "愛知",
+            "summary": "『歩き出すブッダ ～愛知・大仏師の挑戦～』12月25日、NHK総合（中部7県）で放送 現代の若者を勇気づける新たな仏像づくり 語りは尾上右近さん  美術展ナビ",
+            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9La25GRHExSUZ1ZU1pczZlb0prZXFHSU9rVzJWZzJLX2l2M01qVGVUS0hhcGpsbGhtS05SQzBpWi1kUWc2TTdaWTBoakVGMlptdUdjYWxvd05nc3RCdHFacnRlSlZLMVhi?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=400&auto=format&fit=crop&q=80"
         },
         {
             "id": "news-8e015bc12c484fee656dca1aef94214c",
@@ -218,17 +262,6 @@
             "area": "名古屋",
             "summary": "愛知県体育館が62年の歴史に幕 かつてライブを開いた松田聖子やクイーンなどの楽曲が演奏される  名古屋テレビ【メ～テレ】",
             "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9RTW5iU2dzWnRMVk5zcHNBcEplMUNidWdxOVFyQnAxcWtsZG1yTDBpWnVzYUxFdUV6VHZzTXo2Vl9XWHlPVDVhVk96SUpKUnNIbnfSAWRBVV95cUxPc1hfUVRnSVpycVFvQmVZY094S05ESUp0RkFqMnVVbUJtMG1Uc29FNXZSMm5WSmk1NTQ0QzJpeHNSM0JFTVJxZWhWRVJ4WjJjczk4T1RkV21tYUN0QThoODZWd1J5?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-0c55f9bf557497c45e4a05e3c3e89806",
-            "title": "愛知県知事選挙に立候補表明の小早川弘江氏、名古屋市で事務所開き",
-            "source": "中日新聞Web",
-            "published_at": "2026-12-19T19:08:16+09:00",
-            "category": "市政・行政",
-            "area": "名古屋",
-            "summary": "愛知県知事選挙に立候補表明の小早川弘江氏、名古屋市で事務所開き  中日新聞Web",
-            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9Dal81eTFsOHdOTTJLb01qeDgyeXQ1NlFNMlZ3Zkl0ZW13ZGF2ZnVBYlZrYzhiMmRtM3J6LTFFMkhsY2UtcTBpdHZRUnJYd1hkSTR5Y0FIRW5SRlhLYzZUMzdB?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
@@ -243,47 +276,47 @@
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-d127806824409c53132997ce5e6b472b",
-            "title": "あえて“細めの麺”を使うお店も！ 愛知県の「味噌煮込みうどん」の名店！ あなたが一番好きな店はどこ？（ねとらぼ）",
-            "source": "Yahoo!ニュース",
-            "published_at": "2026-12-19T18:10:00+09:00",
+            "id": "news-db5c3e095e6c89749adb2875706259a8",
+            "title": "次世代を担うアーティストを発掘 ＠愛知芸術劇場「AICHI NEXT：Performing Arts Project」",
+            "source": "シアターテイメントNEWS",
+            "published_at": "2026-12-20T08:51:06+09:00",
+            "category": "一般ニュース",
+            "area": "愛知",
+            "summary": "次世代を担うアーティストを発掘 ＠愛知芸術劇場「AICHI NEXT：Performing Arts Project」  シアターテイメントNEWS",
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBiWlBWa1NuT3FmNERIVjdMVGFfX0M3a0lEVHNySnZiNWg3Yms0b2IwYzNERTJRNHBsaTJTb0RlY0JiZFBhWThZTFhiaF9WYWdWMlVNR0ZVSEg?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-b2e4fc1a5795ef668c151ecca2405ab7",
+            "title": "“決定”は持ち越しに…愛知県知事選挙で自民党県連が大村知事推薦の方向を確認「現職を変える必要がない」等の意見多く",
+            "source": "FNNプライムオンライン",
+            "published_at": "2026-12-19T23:02:59+09:00",
             "category": "市政・行政",
             "area": "愛知",
-            "summary": "あえて“細めの麺”を使うお店も！ 愛知県の「味噌煮込みうどん」の名店！ あなたが一番好きな店はどこ？（ねとらぼ）  Yahoo!ニュース",
-            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWXhRMERUVDJSMDFZZy1HV0lhVkJuWTFfT3k4RU85TXJTekQ4WkViSEJxSjlQbklQU0NsZzNCMkFaSUtyXzlmUVl0UkVVWVRSMl9VMjA4T09vSlkwMFhCZTZJNlplWmNtcy1HR1RwQjgwUnVEOUV2MGVncEdwWkc3V0g4N0FlU3lKSTdEOTBB?oc=5",
+            "summary": "“決定”は持ち越しに…愛知県知事選挙で自民党県連が大村知事推薦の方向を確認「現職を変える必要がない」等の意見多く  FNNプライムオンライン",
+            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBqSnFzNE1TbktlWGxoeUkxMlFmb1liME9EQ20zTER0TzhiTVhtUDJuTER6bVBneVc2Zlh4amJ5dWZaN1h2RkhQZ2hET2Y5Zw?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-ad64dcccd82bca2fce33af2872bdaad5",
-            "title": "【第60回アジア開発銀行年次総会愛知・名古屋開催記念】「海外展開セミナー ～アジア市場の最新動向と国際開発が拓くビジネスチャンス～」を開催します",
-            "source": "愛知県公式Webサイト",
-            "published_at": "2026-12-19T07:38:15+09:00",
-            "category": "観光・イベント",
-            "area": "名古屋",
-            "summary": "【第60回アジア開発銀行年次総会愛知・名古屋開催記念】「海外展開セミナー ～アジア市場の最新動向と国際開発が拓くビジネスチャンス～」を開催します  愛知県公式Webサイト",
-            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HXzZDR3RQbmZCZTR1YUVkQ3EyVUZoWF9iUW1tQTF1dnpMbFZ4blliYTMxd3RDSmxndGo3V2lPVnluc1M0M1ZSOUxyVUd6OXlXUmJ1MEZGRkFSdnBlal9WLXlvUXpEbk1v?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-69034bb710cd338b73c1d113c7c246a9",
-            "title": "12月に閉館 愛知県体育館で式典開催（2026年12月18日掲載）",
-            "source": "日テレNEWS NNN",
-            "published_at": "2026-12-19T13:59:00+09:00",
-            "category": "観光・イベント",
-            "area": "愛知",
-            "summary": "12月に閉館 愛知県体育館で式典開催（2026年12月18日掲載）  日テレNEWS NNN",
-            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObGgwU1ZIM1ZJRTV4aURrSmtsX3J5ZlZGOHUyZllTa0JhdWFvMkxaUG16NFlyZEQybFZ6eWVWMWtQTElPbzVJVER5X2pjbElzNkQ3YVFIUkZXV1VwemE5TGdmMjA5TnNpcm1fbWc2UzZPa1Y1WTdqWnE1cVdHaEJjdEJnUTgxYjQ?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-8de215e40bcad254cb101765d8675de7",
-            "title": "来年2月の愛知県知事選挙 自民党県連が大村知事推薦の方針固める「現職を変える必要がない」など支持する意見多く",
-            "source": "FNNプライムオンライン",
-            "published_at": "2026-12-19T18:17:03+09:00",
+            "id": "news-cbe6939f3875d2a129d4f2584747fc93",
+            "title": "【愛知県】12/20の天気予報（FNNプライムオンライン（フジテレビ系））",
+            "source": "Yahoo!ニュース",
+            "published_at": "2026-12-20T05:10:32+09:00",
             "category": "市政・行政",
             "area": "愛知",
-            "summary": "来年2月の愛知県知事選挙 自民党県連が大村知事推薦の方針固める「現職を変える必要がない」など支持する意見多く  FNNプライムオンライン",
-            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ScTBpWjUzaVdwMTEtay01TFJ2ZGt3bHZwczh4eW9BeWI4dVRzYlZzSE1BdFduQ1NtOVVRcEI4Mi1LODBFVERMNktFNTJGUQ?oc=5",
+            "summary": "【愛知県】12/20の天気予報（FNNプライムオンライン（フジテレビ系））  Yahoo!ニュース",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlR0hDaFJ5TnlCVk9kR3ozc0MxbXkzVzZqbzJ2YzFBRnlZSnhfaDk0a2JCcGwzdTVLeVU1Y0FESDktcFlXV3VSN0dtMVNRcEdFVlNQbGpUVTlYak50QzV0UmZaMTNaSVVQQ0VYWTlJSGJQRTNYQzVwRWJfWjZTQlk?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-485a4a80092626ad328d93536d735390",
+            "title": "愛知県知事選挙に立候補表明の小早川弘江氏、名古屋市で事務所開き",
+            "source": "中日新聞Web",
+            "published_at": "2026-12-19T19:08:16+09:00",
+            "category": "市政・行政",
+            "area": "名古屋",
+            "summary": "愛知県知事選挙に立候補表明の小早川弘江氏、名古屋市で事務所開き  中日新聞Web",
+            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE83dG1fTFNKNVFJY25qRXBXYjBHRHNQZFFPTzVwUTFFMnlPZ2lZcV9IN21hanU0ejdqWTg1TzExQUtBSnc0MmNQaUI1a0J1cGdsWFVuVg?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
@@ -298,25 +331,14 @@
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-c53487d85b66116e9a15d0bcf054459c",
-            "title": "【愛知県】12/20の天気予報（FNNプライムオンライン（フジテレビ系））",
+            "id": "news-d127806824409c53132997ce5e6b472b",
+            "title": "あえて“細めの麺”を使うお店も！ 愛知県の「味噌煮込みうどん」の名店！ あなたが一番好きな店はどこ？（ねとらぼ）",
             "source": "Yahoo!ニュース",
-            "published_at": "2026-12-19T19:30:51+09:00",
+            "published_at": "2026-12-19T18:10:00+09:00",
             "category": "市政・行政",
             "area": "愛知",
-            "summary": "【愛知県】12/20の天気予報（FNNプライムオンライン（フジテレビ系））  Yahoo!ニュース",
-            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1HcnB2N2lQTUlXMFl1UE5iRmlTOWZFTUE5Q1pSNmNTS1JZV1RRYzgtRzhTTnIyeWVwQXhvLV91SzlVQ0xTYVdmV1UwU3V5Q3BvX0hzbTkyZjczNjczOUtYdEJWMEhJYUEzMHR5Z3JSMDZzU0VGNlZjb1h3NUNVVEk?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-dc7b05f1dba9ab42bba3d8eb2b21312e",
-            "title": "愛知県知事選挙の推薦巡り自民党県連会合で結論出ず 県議団は大村秀章氏支持で一致も党本部との分裂懸念",
-            "source": "中日新聞Web",
-            "published_at": "2026-12-19T19:49:17+09:00",
-            "category": "市政・行政",
-            "area": "愛知",
-            "summary": "愛知県知事選挙の推薦巡り自民党県連会合で結論出ず 県議団は大村秀章氏支持で一致も党本部との分裂懸念  中日新聞Web",
-            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBGYXFUa3EyYUYwTExZNVVWXzVDay12dkVuamhxZHlyWjhIQnV4QzJtQmEzdnJJVUtGbUFfWVVtSjNSakZuc2R5TTV5U1QtbzNqWkROaQ?oc=5",
+            "summary": "あえて“細めの麺”を使うお店も！ 愛知県の「味噌煮込みうどん」の名店！ あなたが一番好きな店はどこ？（ねとらぼ）  Yahoo!ニュース",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWXhRMERUVDJSMDFZZy1HV0lhVkJuWTFfT3k4RU85TXJTekQ4WkViSEJxSjlQbklQU0NsZzNCMkFaSUtyXzlmUVl0UkVVWVRSMl9VMjA4T09vSlkwMFhCZTZJNlplWmNtcy1HR1RwQjgwUnVEOUV2MGVncEdwWkc3V0g4N0FlU3lKSTdEOTBB?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         }
     ]
