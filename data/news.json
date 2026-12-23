@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-23T18:45:37+09:00",
+    "last_updated": "2026-12-24T00:37:38+09:00",
     "update_session": "夕刊便（17:00配信）",
     "weather": {
         "location": "愛知県（西部・東部）",
@@ -9,7 +9,7 @@
         "temp_min": 7,
         "rain_prob": "0%"
     },
-    "total_count": 29,
+    "total_count": 30,
     "articles": [
         {
             "id": "toyohashi-city-7c75444f4e73ee337a4887ac83b3e001",
@@ -89,17 +89,6 @@
             "image_url": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-452e990cc844d57ec68d8724232fe679",
-            "title": "【豊橋市】12/23 最低5℃、乾燥に注意、夜は雨の可能性がある予想【朝版】",
-            "source": "Yahoo!ニュース",
-            "published_at": "2026-12-23T05:46:38+09:00",
-            "category": "市政・行政",
-            "area": "豊橋",
-            "summary": "【豊橋市】12/23 最低5℃、乾燥に注意、夜は雨の可能性がある予想【朝版】  Yahoo!ニュース",
-            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80YWdqUkhXdlF5ZEtyRG9pX2ItN3BvLVdteUxhNnpra0V1NGdrQ3FlRk94Y2RwQjVEd2pxUWctZjZjMmI2LTRYMDRNczVnajRMak5SU1dsVy1PRl9ZSkI0aExJTlBFWXJwcVRUOU5feWk3aHVHOWRCSVVlMWhudG8?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
-        },
-        {
             "id": "news-a03b9ae537f77c77200da991897e60ca",
             "title": "愛知・豊橋市の鳥インフル 移動制限を解除：地域ニュース",
             "source": "読売新聞",
@@ -111,15 +100,48 @@
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-b5ff20ff7af556fec3566df98f28eba8",
-            "title": "豊橋の二川八幡神社に新キャラクター「やどりん」登場",
-            "source": "東愛知新聞",
-            "published_at": "2026-12-23T18:39:25+09:00",
+            "id": "news-452e990cc844d57ec68d8724232fe679",
+            "title": "【豊橋市】12/23 最低5℃、乾燥に注意、夜は雨の可能性がある予想【朝版】",
+            "source": "Yahoo!ニュース",
+            "published_at": "2026-12-23T05:46:38+09:00",
+            "category": "市政・行政",
+            "area": "豊橋",
+            "summary": "【豊橋市】12/23 最低5℃、乾燥に注意、夜は雨の可能性がある予想【朝版】  Yahoo!ニュース",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80YWdqUkhXdlF5ZEtyRG9pX2ItN3BvLVdteUxhNnpra0V1NGdrQ3FlRk94Y2RwQjVEd2pxUWctZjZjMmI2LTRYMDRNczVnajRMak5SU1dsVy1PRl9ZSkI0aExJTlBFWXJwcVRUOU5feWk3aHVHOWRCSVVlMWhudG8?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-8afdf143c8984d51cb9c8d40f63b67cc",
+            "title": "愛知県の雨雲レーダー(過去)",
+            "source": "tenki.jp",
+            "published_at": "2026-12-23T17:36:13+09:00",
+            "category": "市政・行政",
+            "area": "豊橋",
+            "summary": "愛知県の雨雲レーダー(過去)  tenki.jp",
+            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5pbjJxV2FNdFE5akcyUUJqQlhDVEdJVDdNMnBfNGFod2p2MXhJeEJFdUsyU1YybnJzS0Q1ZlRTdjZfWEFFNFNOWnRwMG5DUQ?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-59f5d344735ba963c63bcef167dbe0db",
+            "title": "恐竜の足元で三重奏グループが演奏",
+            "source": "東日新聞",
+            "published_at": "2026-12-24T00:02:31+09:00",
             "category": "一般ニュース",
             "area": "豊橋",
-            "summary": "豊橋の二川八幡神社に新キャラクター「やどりん」登場  東愛知新聞",
-            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBlM3IzUkcweWdPenNWLXpiaVFJV21oeEtSaTVXMjlMRFE2OExxalhwTzdwalJmV09Sb3dCV0o5UDRHaG9GOXFaR0ZDYXBQY2ZCaHN3X0lsVGhqanNS?oc=5",
+            "summary": "恐竜の足元で三重奏グループが演奏  東日新聞",
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1fVXRCRURuYmgwZ3g5OXB2YkdWWEFQQ21iM0dWU19FXzFVbzhSSlNpNC1RcUZ4NjVvOVpSdmMtMzY1b1pHeVJTNVFCaXhZb0JYaWVDanRvVUl1S19tU0E?oc=5",
             "image_url": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-4d07ec1168eff16bf5fb9d59c5ac202b",
+            "title": "国内最大のMEGA ドン・キホーテが愛知県豊橋市に誕生！",
+            "source": "ウォーカープラス",
+            "published_at": "2026-12-23T18:17:04+09:00",
+            "category": "市政・行政",
+            "area": "豊橋",
+            "summary": "国内最大のMEGA ドン・キホーテが愛知県豊橋市に誕生！  ウォーカープラス",
+            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBiV2loTkRreVdoZFZwQnBxY09rZW9aR0xoQWFmV3VFYmE5aWw4TUFvN0hoMWpBbHltY3o1WFhhVHZUdWFJb3ptMzBPU0ZMNGZtdGkwcE1QNENVRzZWZEliS3p4am5pWG9OcWpBeDlZUmk5ZHdSRHBPYnRQaw?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
             "id": "news-6d11f6e489eb21c69d1961546bdfa17c",
@@ -131,17 +153,6 @@
             "summary": "（愛知）豊橋市多米東町１丁目でつきまとい　１２月２２日  ｄメニューニュース",
             "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSkdpU3lUckhiRHByWVNBOTgyQTFNYVhKYkdqYVQ4aWNlQkJobl9TWkUzYllrVmNSb3pzbWdGQ0JFc1NVc3E0QVg4RWVzUkVnQnNzTzhrdk50T2VrdDZIMUVFejZ2SFJRcVRZeDRHbE1qNFVUSHdyV1RNTTZENUlZZHlpMFVxcmEtVUZBdzdic3FOWmdwSnRWQjRCbmvSAaIBQVVfeXFMT3NvTFJrcE5yR0RaQVdkVG5uMUtsWnA4VFh0QjU2VV93MEF1MU9LRm9nZnR6Zjd1RUhja1FaWklZZVIta3MwbUxVYVZUVzkyVUcxdm1CM3BhaTdqMS1OaXd0Q0xRUXNMblo0b1VIUHV5TGo2QjBvMkFrSDJySjZSaU81cVRjSFZpVm9IajNMSGZFYXA1N2lVcUo1R21OQWxNdjR3?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-53069d715d109db1a3b0f6d28508e082",
-            "title": "画像20 / 29＞「ブラックサンダー」史上初の工場見学施設が愛知県豊橋市に誕生！大人気菓子の魅力が詰まった有楽製菓の工場見学を体験してきた",
-            "source": "ウォーカープラス",
-            "published_at": "2026-12-23T11:05:07+09:00",
-            "category": "ビジネス",
-            "area": "豊橋",
-            "summary": "画像20 / 29＞「ブラックサンダー」史上初の工場見学施設が愛知県豊橋市に誕生！大人気菓子の魅力が詰まった有楽製菓の工場見学を体験してきた  ウォーカープラス",
-            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9HbmFBMjZVWTdXMENUUVM5X083Y3QySXVoeHdjWlhpaEhId1l0STRZdG1GLVZkbXpjcmVqYlRSSl9HMWtKMnNKTXRIQnROTXNRd0p0M1AwQW1CUnhWcWZ0dWZQcklBdlhmM2ZvUGFn?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=400&auto=format&fit=crop&q=80"
         },
         {
             "id": "news-1c048c4d61b733ff3354c26dd8c91db8",
@@ -177,36 +188,14 @@
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-c7e63925fe380615564e8acadb1fcfe8",
-            "title": "愛知の「宇宙船」、惜しまれつつ姿消す アニメやドラマにも登場",
-            "source": "au Webポータル",
-            "published_at": "2026-12-23T07:45:00+09:00",
-            "category": "一般ニュース",
-            "area": "豊橋",
-            "summary": "愛知の「宇宙船」、惜しまれつつ姿消す アニメやドラマにも登場  au Webポータル",
-            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBQQnBSWE5SNkNuMkRRS3ZGajY2WTJzSGRGM0ZCZXJrdVU0dlg5UjFUVTVYdmhoSnVlYWtiNWJmaEtSOTM2VXg2RWZ6eXVoMm9xcWoweGdCZ2YwRU9LTFlUSDZEcDNMdnFIWWdHRFFR?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-f684bcb3f1848faa98c44ec172cdf678",
-            "title": "愛知県の今日のアメダスの記録(12月23日)",
+            "id": "news-70c936ab0e15922e391d10965e07293e",
+            "title": "愛知県の雨雲レーダー(予報)",
             "source": "tenki.jp",
-            "published_at": "2026-12-23T16:56:14+09:00",
+            "published_at": "2026-12-23T19:33:19+09:00",
             "category": "市政・行政",
             "area": "愛知",
-            "summary": "愛知県の今日のアメダスの記録(12月23日)  tenki.jp",
-            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAydElQeHdwWVdTYXpHdDg1SURoSEdfblVwTm5yN0hjcjI0eUYwc2o0dWdsalpfd3NCMXQ3NG50RGxWbE9JYU1TNEM1R3FHdw?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-57dbe870308b8623bee46fa417263c43",
-            "title": "愛知県チーム優勝、第14回科学の甲子園ジュニア 姫路で熱戦",
-            "source": "Science Portal",
-            "published_at": "2026-12-23T15:06:58+09:00",
-            "category": "市政・行政",
-            "area": "愛知",
-            "summary": "愛知県チーム優勝、第14回科学の甲子園ジュニア 姫路で熱戦  Science Portal",
-            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBvdGVUdnVQeFNvUlZ1WUhwc2lVWlFldzVFeTVmZHE3Vk1tQ0pZcTJja2o5ek0zNTM4c2JKRmQtbjZhT1hldFNqN2RDcFkzTVBReWE4RGFfam5vNDFmMEJldUZ2QjVXQQ?oc=5",
+            "summary": "愛知県の雨雲レーダー(予報)  tenki.jp",
+            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE84eWMwZ0FKeXp3SnNxNVJzWlJtc2VQenhzZHF4ejlZMGItdkhvNVQ4djc2OHlXQmh3d09QZWtjcWt0N1Q2VWc1MzZqZzNkZ0xUNWtz?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
@@ -221,6 +210,17 @@
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
+            "id": "news-57dbe870308b8623bee46fa417263c43",
+            "title": "愛知県チーム優勝、第14回科学の甲子園ジュニア 姫路で熱戦",
+            "source": "Science Portal",
+            "published_at": "2026-12-23T15:06:58+09:00",
+            "category": "市政・行政",
+            "area": "愛知",
+            "summary": "愛知県チーム優勝、第14回科学の甲子園ジュニア 姫路で熱戦  Science Portal",
+            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBvdGVUdnVQeFNvUlZ1WUhwc2lVWlFldzVFeTVmZHE3Vk1tQ0pZcTJja2o5ek0zNTM4c2JKRmQtbjZhT1hldFNqN2RDcFkzTVBReWE4RGFfam5vNDFmMEJldUZ2QjVXQQ?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
             "id": "news-9ec58cac5b2d5bf0ebc3b2042608f825",
             "title": "「２０２７年国際園芸博覧会」へ出展します",
             "source": "愛知県公式Webサイト",
@@ -232,58 +232,25 @@
             "image_url": "https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-bf5840b24b826061ca015a5d98be650c",
-            "title": "愛知県知事選立候補予定者説明会に10陣営参加 参政党関係者は出席せず",
-            "source": "中日新聞Web",
-            "published_at": "2026-12-23T17:00:00+09:00",
-            "category": "市政・行政",
+            "id": "news-60cd76474d6a7cfb024c56b63e241e1c",
+            "title": "アジア大会、検証会議が発足 愛知県知事「課題克服し次に生かす」",
+            "source": "日本経済新聞",
+            "published_at": "2026-12-23T19:35:15+09:00",
+            "category": "ビジネス",
             "area": "愛知",
-            "summary": "愛知県知事選立候補予定者説明会に10陣営参加 参政党関係者は出席せず  中日新聞Web",
-            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5RUXZCOS13ZXUzUEpnTkNfd25FWTIxT2d1VnJIUGREai1WQWhaSjlYbFQ1c0NMaEVOME95Z0s0aTlNREo2a0pGdFhDbGFMblZSZVp5aw?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+            "summary": "アジア大会、検証会議が発足 愛知県知事「課題克服し次に生かす」  日本経済新聞",
+            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16NElWX2RoVDlJdmd1cF9vNlhsOXphRlUybEdDZ2hSUVZKQzF4WkszeHNkUlJfd1ZUcHlUSFd5T1JZcG9QRi0wTE5fQ3B5MkpYcDdXUVc1THhMWTFYZ0tYNTdaZjhQY2NrbWhEVA?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-5346d8c3f2b5030827e2b39ebebd9de6",
-            "title": "自民党“分裂選挙”の可能性？来年2月の愛知県知事選挙 党本部は新人･萱野稔人氏を推薦の意向 現職支援で一致の県議団と考え分かれる 23日の会合では結論出ず | 名古屋・愛知・岐阜・三重のニュース【CBC news】 | CBC web",
-            "source": "TBS NEWS DIG",
-            "published_at": "2026-12-23T17:56:00+09:00",
-            "category": "市政・行政",
-            "area": "名古屋",
-            "summary": "自民党“分裂選挙”の可能性？来年2月の愛知県知事選挙 党本部は新人･萱野稔人氏を推薦の意向 現職支援で一致の県議団と考え分かれる 23日の会合では結論出ず | 名古屋・愛知・岐阜・...",
-            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVdFhQcGFJMjZaN1g1Nmh1eEZ6VkZ3UVNOLUk0OXJyVm5sYjc2dDVlVlZBdURvNW5zOHh1S0I5eEwtNHdRQmNicnprT2JBdXhJaFQtb1dnU1lEUQ?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-fd7fb7f300313ecbeb1eef28c25becb4",
-            "title": "本学学生ら考案の海外旅行 商品化し愛知県知事へ報告｜News&Topics",
-            "source": "中京大学",
-            "published_at": "2026-12-23T14:39:51+09:00",
+            "id": "news-f684bcb3f1848faa98c44ec172cdf678",
+            "title": "愛知県の今日のアメダスの記録(12月23日)",
+            "source": "tenki.jp",
+            "published_at": "2026-12-23T16:56:14+09:00",
             "category": "市政・行政",
             "area": "愛知",
-            "summary": "本学学生ら考案の海外旅行 商品化し愛知県知事へ報告｜News&Topics  中京大学",
-            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9uR3FFbld0YzJmMW1Zb3RFeGtMUWNSWUxCQU9FRDIwbVZHM1BWLW9OLXRia3p1Sm9taFV0S21iV2xkUGNUaTFBVmtSNF8zXzN0VUZmLTg2MjJXdTE3a2l2Zw?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-852984bd93530cabefb1986ee6ead306",
-            "title": "24日から14日間の冬休み！愛知県の小中学校で終業式 教室では2学期の振り返りも",
-            "source": "日テレNEWS NNN",
-            "published_at": "2026-12-23T12:08:00+09:00",
-            "category": "市政・行政",
-            "area": "愛知",
-            "summary": "24日から14日間の冬休み！愛知県の小中学校で終業式 教室では2学期の振り返りも  日テレNEWS NNN",
-            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNEtXd3FfajdhUFAteG9aeG1TdDNueW16QVo0RTRGZ2tHLUxvNWlzcVZ5bnhDS2hIWHZDakw5c09yYlVEVU45d0pxeGFRVEVfNmZKSHU5aFp1NGtBTzg3WkRwSmhreGlvUkNJLUUwRmhTeGFlY1pZc3MzUWhZeFg4eVVfeVZCa2c?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-842af273a3f0041ae77489a20832da8b",
-            "title": "愛知県土木研究会／若手経営者部会が愛知県と意見交換／担い手確保など議論",
-            "source": "日刊建設工業新聞",
-            "published_at": "2026-12-23T16:08:01+09:00",
-            "category": "市政・行政",
-            "area": "愛知",
-            "summary": "愛知県土木研究会／若手経営者部会が愛知県と意見交換／担い手確保など議論  日刊建設工業新聞",
-            "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE45MjBsYnRtWlZJbnF1dE85OTVUMFZkOGdQR2V5elBQUllFRWlyMi05VGJPdkRhRmZzbExQVEpxR2RuVnh6bW5V?oc=5",
+            "summary": "愛知県の今日のアメダスの記録(12月23日)  tenki.jp",
+            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAydElQeHdwWVdTYXpHdDg1SURoSEdfblVwTm5yN0hjcjI0eUYwc2o0dWdsalpfd3NCMXQ3NG50RGxWbE9JYU1TNEM1R3FHdw?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
@@ -298,36 +265,80 @@
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-99b2fa6fd09457781f45a9c558d997b3",
-            "title": "愛知県知事選、公明党本部が大村氏の推薦決定 「われわれはしっかり支える」",
-            "source": "中日新聞Web",
-            "published_at": "2026-12-23T18:01:15+09:00",
+            "id": "news-ad3df9269a397b740fbca151e03bdd97",
+            "title": "愛知県知事選 自民本部は萱野稔人氏を推薦方針も、結論先送り（毎日新聞）",
+            "source": "Yahoo!ニュース",
+            "published_at": "2026-12-23T18:19:20+09:00",
             "category": "市政・行政",
             "area": "愛知",
-            "summary": "愛知県知事選、公明党本部が大村氏の推薦決定 「われわれはしっかり支える」  中日新聞Web",
-            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5sN2FMUFNhYjhoOGQ3VFN4NWxCaEI2ZGdoTVFFMTVfZGhuLXkwck00LXAxUTNKYTI1UnNmajBrU0dOeVl2bllyeGNaQ1NkWXZ2Y2Q5Mg?oc=5",
+            "summary": "愛知県知事選 自民本部は萱野稔人氏を推薦方針も、結論先送り（毎日新聞）  Yahoo!ニュース",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE41cFdjZ1lEUmNIQjhPWEVQUGZ5Y1BlRzFSYTV4UWdzNXhlY3RYYVBIMVhsWWRwcXA4cTN1eWZQVDM2MVZIRGxkWnpyWWdzTHY4Zk56Wkp4T0xHV1B3MXJXdVJDdDRyS1MyRW9QRTVYS2NGT3FiMVk4ZHBDMFNpcDQ?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-31195a78fcd8b6bd87b35758c1531cb3",
-            "title": "愛知県知事選挙を前に立候補予定者へ説明会 候補者や関係者ら10陣営が出席",
-            "source": "日テレNEWS NNN",
-            "published_at": "2026-12-23T12:11:00+09:00",
+            "id": "news-f9723bb8b1cbf6b414427d854664884e",
+            "title": "【愛知県】12/24の天気予報（FNNプライムオンライン（フジテレビ系））",
+            "source": "Yahoo!ニュース",
+            "published_at": "2026-12-23T19:30:52+09:00",
             "category": "市政・行政",
             "area": "愛知",
-            "summary": "愛知県知事選挙を前に立候補予定者へ説明会 候補者や関係者ら10陣営が出席  日テレNEWS NNN",
-            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWTBETUF4elZlcms1RDFRd0JEN2MxZ2ZHZnZiTWtKWUhtS1dpaTNqNEdrU2tEMnRGMk14NS1UeWFfZmxhMkNhQXJXbDFoYmtIbnBJUjhmNTA3SmdmdW1HVll5Snk4TzhNTXBkc1VlcDdsbDZObXRzeV90bXctYVRJSVVsMXRpbmM?oc=5",
+            "summary": "【愛知県】12/24の天気予報（FNNプライムオンライン（フジテレビ系））  Yahoo!ニュース",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9UeXlkOWdSaU1FalJqcDNKdUtDaUgwY3dEQzFyekJVRjhURU9SNzdBZUdSdEl1M3hlUmJkY0ZVTlFsTXFDOTlZcEpqRGE0Z2lycG1DQVZGV1hzSkIxdEo5enlOWk9UOW5Va2FMUFhwa1ZITXJyTGl0eXVkb2lBYkE?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-87025d58b34b44604f0217b21719b12d",
-            "title": "愛知県知事選挙、自民党本部が萱野氏推薦の意向伝える 県議団は大村氏支持で一致、分裂決定的に",
-            "source": "中日新聞Web",
-            "published_at": "2026-12-23T14:47:35+09:00",
+            "id": "news-1a1d211d31c5b11f9fa48745ccb67328",
+            "title": "【愛知県知事選挙】立候補予定者説明会に10陣営が参加 27年1月21日告示・2月7日投開票（テレビ愛知）",
+            "source": "Yahoo!ニュース",
+            "published_at": "2026-12-23T18:57:01+09:00",
             "category": "市政・行政",
             "area": "愛知",
-            "summary": "愛知県知事選挙、自民党本部が萱野氏推薦の意向伝える 県議団は大村氏支持で一致、分裂決定的に  中日新聞Web",
-            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1uTFY2c0sxeHlSVWxHR2dxUE5lWTg5ZEhacFVReHNzUEVHdmZROENFNC1BWkJSMG5qb3J0TU1XZHBGUXVrWWdOSHNnX01haDFTTXhhSA?oc=5",
+            "summary": "【愛知県知事選挙】立候補予定者説明会に10陣営が参加 27年1月21日告示・2月7日投開票（テレビ愛知）  Yahoo!ニュース",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XTzJWdWt2OEhleDZMdzFnMTRwSE5mZDlLbEJyR3lfS0hxYkwybFdVd01yMTFla0hWVU1iR2ZUU20zMklwS2NFM2hOdlIwNldSSEdmM0dyZllJTVUzbE9ocEdlOHZGTGF6RUMzSXZ3Um4xbDl1cVZEcWhCOER5eHc?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-0db9bf85aeda1f37fd397e854d0bf8ca",
+            "title": "【愛知県知事選挙】自民党が保守分裂か 党本部と県議団で支援者異なる異例の事態に（中京テレビＮＥＷＳ）",
+            "source": "Yahoo!ニュース",
+            "published_at": "2026-12-23T19:02:00+09:00",
+            "category": "市政・行政",
+            "area": "愛知",
+            "summary": "【愛知県知事選挙】自民党が保守分裂か 党本部と県議団で支援者異なる異例の事態に（中京テレビＮＥＷＳ）  Yahoo!ニュース",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5WUXk5YzhRQjBWT0NyUkRBazVjNFo1T2pqQ25iWjV6dGlUSkoyVHYxVFVfS2xkT0dXNFFhZU9vX0Zad3RSeHVzdmlUR043VFhxelNSMV81ZjEwVURnMENBS0c4eGFyZThPaGU3SnVtT19jRG9tQnFrZnYwaE1sWEk?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-ceb291c4a9fa23b26534615c098500b8",
+            "title": "愛知県知事選の立候補予定者説明会に10陣営",
+            "source": "NHKニュース",
+            "published_at": "2026-12-23T19:30:45+09:00",
+            "category": "市政・行政",
+            "area": "愛知",
+            "summary": "愛知県知事選の立候補予定者説明会に10陣営  NHKニュース",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJbExHYWFrUmc5LWpSbS10T1VWX29iV1BQMzRoVmpaMkJBWjBmbHpkOWROeFp1Um1MaVRIMUNnd01LeUpoUEFESlpLU19TcmVUMTRHeFliUGlPUmNpOXBV?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-88350c88cf97caab2b123641af15905b",
+            "title": "混戦の愛知県知事選、自民党本部は萱野稔人氏推薦検討 県議団は大村秀章氏を支持ですれ違い",
+            "source": "日本経済新聞",
+            "published_at": "2026-12-23T19:36:09+09:00",
+            "category": "ビジネス",
+            "area": "愛知",
+            "summary": "混戦の愛知県知事選、自民党本部は萱野稔人氏推薦検討 県議団は大村秀章氏を支持ですれ違い  日本経済新聞",
+            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB2NkJoSUdCLXFzRGJWczg1cjEyZ0l3QTFLS3lUQXJrQkhQclhtQmpVcV9QZW96aGZ3MDg0a09LZThyaUYxUmFaVExFazdaSEJDeHRrdVlOVFpOa2tNLWUwc3ZIbk9SZHlnN2poSw?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-8a727ed8cdedfa5b9fdf2b1e18e94074",
+            "title": "自民党“分裂選挙”の可能性？来年2月の愛知県知事選挙 党本部は新人･萱野稔人氏を推薦の意向 現職支援で一致の県議団と考え分かれる 23日の会合では結論出ず | 名古屋・愛知・岐阜・三重のニュース【CBC news】 | CBC web (1ページ)",
+            "source": "TBS NEWS DIG",
+            "published_at": "2026-12-23T17:56:00+09:00",
+            "category": "市政・行政",
+            "area": "名古屋",
+            "summary": "自民党“分裂選挙”の可能性？来年2月の愛知県知事選挙 党本部は新人･萱野稔人氏を推薦の意向 現職支援で一致の県議団と考え分かれる 23日の会合では結論出ず | 名古屋・愛知・岐阜・...",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4WXlmRkkzX2tMOUtBTDByd3lQR2JRb0d2Z2lFSmZOMkpLRmhOV2VMOTR3NUs0YVdFTEhYLVZRcndYNWZnSzMzeU13MGxWRGIwdlhneXdCbVZQWlpWVENBU3JjWldmSDQ?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         }
     ]
