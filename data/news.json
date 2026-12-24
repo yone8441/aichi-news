@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-24T19:01:10+09:00",
+    "last_updated": "2026-12-25T00:32:54+09:00",
     "update_session": "夕刊便（17:00配信）",
     "weather": {
         "location": "愛知県（西部・東部）",
@@ -11,6 +11,17 @@
     },
     "total_count": 29,
     "articles": [
+        {
+            "id": "toyohashi-city-1a4d63e9d1242f8b5f034cfcedd650f8",
+            "title": "12月25日から「普段の野菜・果物の選び方」についてのアンケート始まりました",
+            "source": "豊橋市役所",
+            "published_at": "2026-12-25T00:00:00+09:00",
+            "category": "市政・くらし",
+            "area": "豊橋",
+            "summary": "豊橋市役所公式ホームページの新着情報・お知らせです。",
+            "url": "https://www.city.toyohashi.lg.jp/item/124050.htm#itemid124050",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
         {
             "id": "toyohashi-city-eb7d04c3e2fa84ed7ba32b528a544a23",
             "title": "市長と話すまちづくり「お互いさまに、自分らしく暮らす　～子どもも　大人も　あなたも～」を開催します",
@@ -67,25 +78,25 @@
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "toyohashi-city-e1e73b5b43c3944b984b2c7a9471a63f",
-            "title": "マイナポータルの障害・メンテナンス情報について",
-            "source": "豊橋市役所",
-            "published_at": "2026-12-22T17:00:00+09:00",
-            "category": "市政・くらし",
-            "area": "豊橋",
-            "summary": "豊橋市役所公式ホームページの新着情報・お知らせです。",
-            "url": "https://www.city.toyohashi.lg.jp/item/127114.htm#itemid127114",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
-        },
-        {
             "id": "news-f02fe26946407ef2fdb7ea196343a6bf",
             "title": "台湾の小学生13人が来豊 豊橋市とサンソマテクノ訪問 12月24日からサッカーで交流",
             "source": "東愛知新聞",
-            "published_at": "2026-12-24T13:26:32+09:00",
+            "published_at": "2026-12-24T22:51:55+09:00",
             "category": "市政・行政",
             "area": "豊橋",
             "summary": "台湾の小学生13人が来豊 豊橋市とサンソマテクノ訪問 12月24日からサッカーで交流  東愛知新聞",
             "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Zdk50RjNBRGx2N0JpVXY0MnJKQ1lKaEh2UkNBVVcxbS1EWEpraE83TnNMaGlHRUV5UDVtTms5a0JvQmhPUXNLTXBCcG9xUENLREdVeGNsMlZpRGI5?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-4346d23f3377f051ad001af80474fb84",
+            "title": "豊橋市自然史博物館「恐竜大掃除」",
+            "source": "東日新聞",
+            "published_at": "2026-12-25T00:03:13+09:00",
+            "category": "市政・行政",
+            "area": "豊橋",
+            "summary": "豊橋市自然史博物館「恐竜大掃除」  東日新聞",
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA4U2t5bWEyNFMwRm01X3ZKblA1UkNENDQtb0o1UzdncU1PWV9abGc3QVJqVGJYUnYzVzUtemVSVUtKQktZYlViTktNWWNZWF83Q0ZnUUFnRTVlczUxZHc?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
@@ -100,6 +111,17 @@
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
+            "id": "news-53069d715d109db1a3b0f6d28508e082",
+            "title": "画像20 / 29＞「ブラックサンダー」史上初の工場見学施設が愛知県豊橋市に誕生！大人気菓子の魅力が詰まった有楽製菓の工場見学を体験してきた",
+            "source": "ウォーカープラス",
+            "published_at": "2026-12-24T20:47:21+09:00",
+            "category": "ビジネス",
+            "area": "豊橋",
+            "summary": "画像20 / 29＞「ブラックサンダー」史上初の工場見学施設が愛知県豊橋市に誕生！大人気菓子の魅力が詰まった有楽製菓の工場見学を体験してきた  ウォーカープラス",
+            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9HbmFBMjZVWTdXMENUUVM5X083Y3QySXVoeHdjWlhpaEhId1l0STRZdG1GLVZkbXpjcmVqYlRSSl9HMWtKMnNKTXRIQnROTXNRd0p0M1AwQW1CUnhWcWZ0dWZQcklBdlhmM2ZvUGFn?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=400&auto=format&fit=crop&q=80"
+        },
+        {
             "id": "news-ee1b68085c37a911b1d30d599701edde",
             "title": "【豊橋市】12/24 最高16℃、最低9℃、昼間はやや風がある予想【朝版】",
             "source": "Yahoo!ニュース",
@@ -111,26 +133,26 @@
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-584897feba4af57bcab50b28eedadf56",
-            "title": "のびっこジャンボ豊橋南店の今日・明日の天気 週末の天気・紫外線情報【お出かけスポット天気】",
-            "source": "tenki.jp",
-            "published_at": "2026-12-24T00:12:15+09:00",
-            "category": "観光・イベント",
+            "id": "news-5a5a4408a27a8d370fc114b5f74a44ee",
+            "title": "豊橋鉄道，「受験生応援プロジェクト」を実施｜鉄道ニュース｜2026年12月24日掲載｜鉄道ファン・railf.jp",
+            "source": "鉄道ファン・railf.jp",
+            "published_at": "2026-12-24T19:09:19+09:00",
+            "category": "暮らし・交通",
             "area": "豊橋",
-            "summary": "のびっこジャンボ豊橋南店の今日・明日の天気 週末の天気・紫外線情報【お出かけスポット天気】  tenki.jp",
-            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB2d0N5QnhERmtibVBadUUyS21rMEh3Z2VDNnlVQTZPN19LQjZvV2g5Ykw2ZWVkX3ppbXRLdk1CWUFza0oyZlU4NHhJTmNsaEhsOWxJ?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1533105079780-92b9be482077?w=400&auto=format&fit=crop&q=80"
+            "summary": "豊橋鉄道，「受験生応援プロジェクト」を実施｜鉄道ニュース｜2026年12月24日掲載｜鉄道ファン・railf.jp  鉄道ファン・railf.jp",
+            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5sNHZfOU9HRVRhemREMm1VUFJ0VjB3RVVaLUFkbHV6eTNqV0hfVUVkMmlvMFZIaTFLUk94QzJWU29jQ3NIaWIxVkpDUkJNeDcwUXdHUzFTZw?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1517649763962-0c623266ddc0?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-73d63d57d7b0b2a355f607d3d4fcc68b",
-            "title": "【東三河初】ホテルを福祉避難所に、豊橋市職員とホテルスタッフが開設・運営訓練",
+            "id": "news-49590d51954e0b61f0a25434c2819b1c",
+            "title": "【学芸員が活用方法を伝授】豊橋市所蔵の歴史・美術資料をオンラインで公開する「とよはしアーカイブ」にまつわる資料展を開催",
             "source": "Infoseek",
-            "published_at": "2026-12-24T14:58:50+09:00",
-            "category": "市政・行政",
+            "published_at": "2026-12-24T15:15:55+09:00",
+            "category": "観光・イベント",
             "area": "豊橋",
-            "summary": "【東三河初】ホテルを福祉避難所に、豊橋市職員とホテルスタッフが開設・運営訓練  Infoseek",
-            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5vWjM0T1YyTkttRU1DVkhFdHlQUW5OT29acllTNzhBZ0FYSlUyU2xwUGlKY29UdDBrZ0NsN2pQS29rSEVGRUlWVWNfS2d0M1gtaFM4b2JnQkw4Y0M0MEc3eEd5TmlfNXVpWHpUTnV6bDhoZw?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+            "summary": "【学芸員が活用方法を伝授】豊橋市所蔵の歴史・美術資料をオンラインで公開する「とよはしアーカイブ」にまつわる資料展を開催  Infoseek",
+            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1vQ1RBS180WGV4UUJuRklhQW1oWXp6YjhoSWV3MHUwV3VjSURZT0dIeTNIWFZTM1dYdkNkZHh6SWVLYlVsT3NkU2VhYnBMN1U1OXZvUFl1Vi1LdnhCWWZ1X2RVNmd0WFdJRjA2VXRtd1lJQQ?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1533105079780-92b9be482077?w=400&auto=format&fit=crop&q=80"
         },
         {
             "id": "news-b0c42d272e7933077871a5d455d6c9fe",
@@ -144,37 +166,37 @@
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-4d07ec1168eff16bf5fb9d59c5ac202b",
-            "title": "国内最大のMEGA ドン・キホーテが愛知県豊橋市に誕生！",
-            "source": "ウォーカープラス",
-            "published_at": "2026-12-24T10:28:45+09:00",
-            "category": "市政・行政",
-            "area": "豊橋",
-            "summary": "国内最大のMEGA ドン・キホーテが愛知県豊橋市に誕生！  ウォーカープラス",
-            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBiV2loTkRreVdoZFZwQnBxY09rZW9aR0xoQWFmV3VFYmE5aWw4TUFvN0hoMWpBbHltY3o1WFhhVHZUdWFJb3ptMzBPU0ZMNGZtdGkwcE1QNENVRzZWZEliS3p4am5pWG9OcWpBeDlZUmk5ZHdSRHBPYnRQaw?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-3ca86c51bdf9344d29059cea7dba1143",
-            "title": "豊橋鉄道・豊鉄バス 人生の節目に寄り添う「受験生応援プロジェクト」を実施",
-            "source": "ニコニコニュース",
-            "published_at": "2026-12-24T15:15:22+09:00",
-            "category": "暮らし・交通",
-            "area": "豊橋",
-            "summary": "豊橋鉄道・豊鉄バス 人生の節目に寄り添う「受験生応援プロジェクト」を実施  ニコニコニュース",
-            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9OVkxKeHBYQ0p6ck1Sa3JXeWdfbGhzZk1SaG9BczJQQWlyOExRY1RBWHhJQlNxS2V5WkE5OU9xX051LTVhQTVXZWlmQ0oydHliQk9qV0pULXE1czlPOTJSdHVjSXBGVk5MWk9fakNVOU9ZbGVuZHc?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1517649763962-0c623266ddc0?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-46c6a80c0e39ac5536a9d8ac4d552806",
-            "title": "新着情報“ＣＸ－８XDプロアクティブ”2018年式ソウルレッドクリスタルM入荷しました！",
-            "source": "中古車のガリバー",
-            "published_at": "2026-12-24T09:19:23+09:00",
+            "id": "news-96920644df0f2ffeb654a409f9861d09",
+            "title": "利便性向上 感謝祭もにぎわう",
+            "source": "東日新聞",
+            "published_at": "2026-12-25T00:03:13+09:00",
             "category": "一般ニュース",
             "area": "豊橋",
-            "summary": "新着情報“ＣＸ－８XDプロアクティブ”2018年式ソウルレッドクリスタルM入荷しました！  中古車のガリバー",
-            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtdTl5U25JWGZlS09MSjJxN1pXRC1IbVd2ZUVhMHR1WjZWc05KUkd4d1JYWjl5WDh1RmJpZE1kWlFad1liMUUweEJDOGxfOGFMRFpTVnNmZjFtdjI3WE5GcmtWam5JQ2wtWURyM1VPQTRodUswcFp0a1BuaEJmeTA?oc=5",
+            "summary": "利便性向上 感謝祭もにぎわう  東日新聞",
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE00Qml0OGV6a1Zoa19SYk5nOERvZXVfLXJOaVhZRlhDLVJja0lzSHltUi1MOGY0aFViZG1uREJQS1MyQkktSlFHMVU4X3I4S2NGVHNYRlZJVHpLVV91TkE?oc=5",
             "image_url": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-2d63c58aab23ef0c744af2dcdfdf986c",
+            "title": "愛知県警察学校にて、井口大輔アカデミーダイレクターが「若手の育成方法」をテーマに講演",
+            "source": "名古屋グランパス公式サイト",
+            "published_at": "2026-12-24T18:11:03+09:00",
+            "category": "社会",
+            "area": "名古屋",
+            "summary": "愛知県警察学校にて、井口大輔アカデミーダイレクターが「若手の育成方法」をテーマに講演  名古屋グランパス公式サイト",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1jSzVuaHVERXFfRTQ1R2ZTcHRYSWY4Sl94cDhYbU51Snp1bl9MNVd1Q2tGQVcta1FOQkczaFBNWHV3WVJ3emZWZlgwWnV4RHpENklPQ0pYM2FKYVpna1JDcnpGeFpMakpLcG5jREVHYw?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-4dc79a83122fa93f6d061aa7e4dd2db0",
+            "title": "自民本部と県連、分裂回避へ協議 愛知県知事選の候補者推薦めぐり [愛知県] [自由民主党（自民党）]",
+            "source": "朝日新聞",
+            "published_at": "2026-12-24T21:00:00+09:00",
+            "category": "市政・行政",
+            "area": "愛知",
+            "summary": "自民本部と県連、分裂回避へ協議 愛知県知事選の候補者推薦めぐり [愛知県] [自由民主党（自民党）]  朝日新聞",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JT01ZdFN1X255MUtqOUxXeFBrSXNyR0VjX1VoQmFhUTRrZlhhaElISk9tdTVsLWxLQ3BVeUNmRnRlU1Jyc0dhZXRsYURJdjhMeWVLTGlEMUticW96VUxGX2lQSC1RMFE?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
             "id": "news-f684bcb3f1848faa98c44ec172cdf678",
@@ -199,17 +221,6 @@
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-2d63c58aab23ef0c744af2dcdfdf986c",
-            "title": "愛知県警察学校にて、井口大輔アカデミーダイレクターが「若手の育成方法」をテーマに講演",
-            "source": "名古屋グランパス公式サイト",
-            "published_at": "2026-12-24T18:11:03+09:00",
-            "category": "社会",
-            "area": "名古屋",
-            "summary": "愛知県警察学校にて、井口大輔アカデミーダイレクターが「若手の育成方法」をテーマに講演  名古屋グランパス公式サイト",
-            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1jSzVuaHVERXFfRTQ1R2ZTcHRYSWY4Sl94cDhYbU51Snp1bl9MNVd1Q2tGQVcta1FOQkczaFBNWHV3WVJ3emZWZlgwWnV4RHpENklPQ0pYM2FKYVpna1JDcnpGeFpMakpLcG5jREVHYw?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=400&auto=format&fit=crop&q=80"
-        },
-        {
             "id": "news-2607bd254421c29dc3dcf4c0f937b269",
             "title": "あいちの人口 愛知県人口動向調査結果 年報（2026年）",
             "source": "愛知県公式Webサイト",
@@ -221,14 +232,14 @@
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-4279263de82fd51a41e7e57b24391c34",
-            "title": "【愛知県インフルエンザ週報】学年閉鎖28校・学級閉鎖137校発生 3週連続で最多更新 患者数は前週比0.97倍で微減＜12月14日～20日の感染症情報＞",
-            "source": "日テレNEWS NNN",
+            "id": "news-b44aa4db63e942a22798b8ec2badd7b0",
+            "title": "【愛知県インフルエンザ週報】学年閉鎖28校・学級閉鎖137校発生 3週連続で最多更新 患者数は前週比0.97倍で微減＜12月14日～20日の感染症情報＞（中京テレビＮＥＷＳ）",
+            "source": "Yahoo!ニュース",
             "published_at": "2026-12-24T18:02:01+09:00",
             "category": "市政・行政",
             "area": "愛知",
-            "summary": "【愛知県インフルエンザ週報】学年閉鎖28校・学級閉鎖137校発生 3週連続で最多更新 患者数は前週比0.97倍で微減＜12月14日～20日の感染症情報＞  日テレNEWS NNN",
-            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMnpGYlRudFZrSXJQRHNpQ3hieGlJbnFic2dkMV9oNWVQdmVRR0tlME13dVVxanpmZEtMS0ZJb2xMcC1GVmpHVUZKcHRfMF9ESzRtSkJRRGhFZER0NHNwRjl4OXNiMUVlcjBVNWxTeTRERE51ekFtbWk0bFlLNWltNXg3MA?oc=5",
+            "summary": "【愛知県インフルエンザ週報】学年閉鎖28校・学級閉鎖137校発生 3週連続で最多更新 患者数は前週比0.97倍で微減＜12月14日～20日の感染症情報＞（中京テレビＮＥＷＳ）  Y...",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9SazNTd1p6YnZuYnJvNXYwajllNFNKSF9CZEkxOEJUSm1nYXExQjNidjZGTlBPaDhkRFl1N0VhWHZvQUg0eUNlTXZGUjBpaW1rRUh4cmVuaXNiQmNTZmhwc0xYQ2kwNXBzNmFkZWpfbFNfVXdvNWxLZDlGWlBNdEk?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
@@ -243,58 +254,36 @@
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-a0c0272a8bf79507b700adae4e14d4e9",
-            "title": "CBCテレビと愛知県幸田町が“防災パートナーシップ”締結 CBCが住民の防災意識を高めるため自治体と連携して情報発信や啓発活動に取り組む協定 今回で5例目",
-            "source": "TBS NEWS DIG",
-            "published_at": "2026-12-24T15:45:00+09:00",
-            "category": "市政・行政",
-            "area": "愛知",
-            "summary": "CBCテレビと愛知県幸田町が“防災パートナーシップ”締結 CBCが住民の防災意識を高めるため自治体と連携して情報発信や啓発活動に取り組む協定 今回で5例目  TBS NEWS DI...",
-            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5N29pUmpoa3BfMWJ5aGRhVUJFMTAzQjBYazhkbzZNSV9nRU8yZlp6emNranctT1RtUWR6eEVCTWJELTE1VXYzdE94UGZlRGY4VEVydFhZa2ZQUQ?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-63cf80e10f4a2027bea96584c557a699",
-            "title": "セカイノコトワリ――私たちの時代の美術 愛知県美術館で2027年1月29日-4月4日に開催",
-            "source": "OutermostNAGOYA 名古屋×アート,美術(展覧会),舞台,映像",
-            "published_at": "2026-12-24T13:35:26+09:00",
-            "category": "観光・イベント",
-            "area": "名古屋",
-            "summary": "セカイノコトワリ――私たちの時代の美術 愛知県美術館で2027年1月29日-4月4日に開催  OutermostNAGOYA 名古屋×アート,美術(展覧会),舞台,映像",
-            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE94STliRXI1RnJPcHBSY25EQXptOU03QTQzZVctLWhfYngwQnlGWld0MmxkMDZTYnNiVE91SE0wSVdIRm8tYmpUNWdRTW1TajM0MGlnd2ZSOFNDTEVFb1E?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-20bfa18b8a2ad820451a673b27ed6cb6",
-            "title": "愛知県がジブリパーク第3期整備構想を発表 「風の谷のナウシカ」の世界観表現",
+            "id": "news-1d184e9ac3463ca92cd0b26bc212f74c",
+            "title": "愛知県がジブリパーク第3期整備の基本構想を発表 「風の谷のナウシカ」の世界観表現",
             "source": "中日新聞Web",
             "published_at": "2026-12-24T18:38:06+09:00",
             "category": "市政・行政",
             "area": "愛知",
-            "summary": "愛知県がジブリパーク第3期整備構想を発表 「風の谷のナウシカ」の世界観表現  中日新聞Web",
-            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SR3dHaEtJN2VOR0VvMTdDMWVuZDhsLTBXVkdHeXI0M0J2NWd6WF9saUFJVkN4em03VXRPazdHaWxLemRPMC02QndIVkFqanI3ektWR1hibjRlNFpxVzdZbG1CcW5FNl9o?oc=5",
+            "summary": "愛知県がジブリパーク第3期整備の基本構想を発表 「風の谷のナウシカ」の世界観表現  中日新聞Web",
+            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE85d2o0a2tGYkx4dG14bXd0dk8xVm9sTU1CMWpuVm9iZXJtX2U3NlJlTzl3SWdNRGk1U2pGTmNfbnlDMU9DM2ZKbV8zZHRuSGUtZHV0MA?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-79bed7228b653b3e8ba05d28151ba24f",
-            "title": "【愛知県知事選挙】自民党が保守分裂か 党本部と県議団で支援者異なる異例の事態に",
-            "source": "TVer",
-            "published_at": "2026-12-24T16:31:14+09:00",
+            "id": "news-35459fa0d812dd0a4a291b42b3cf6efb",
+            "title": "空手の天才児、愛知県豊川市で発見 現在は脱サラしてキッチンカー",
+            "source": "オリコンニュース",
+            "published_at": "2026-12-24T19:43:00+09:00",
             "category": "市政・行政",
-            "area": "愛知",
-            "summary": "【愛知県知事選挙】自民党が保守分裂か 党本部と県議団で支援者異なる異例の事態に  TVer",
-            "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0xQ0JMWWd4UXJhTlRVNzJMaS1LVlZDZFFPYi1QbkkzajVnb1EtRW9BR3V1THk4MHI1R1JpbFlWVkhkSnRvaUFZRlJTSQ?oc=5",
+            "area": "三河",
+            "summary": "空手の天才児、愛知県豊川市で発見 現在は脱サラしてキッチンカー  オリコンニュース",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBnbkEwNlFpcWVWZWFfNVprNjA3QmhIMzlZYkpaMFRoUDd4R2xDUC1zdC13aUljVmFpVmEwaHkwakZTa3BIbHJSeHBFVWlEYmdhZDBZcGN3?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-14d04d2d4003685bcc4f8a1ef3e82f4d",
-            "title": "【クリスマス】愛知県・明治村博物館でクリスマス気分",
-            "source": "TRILL",
-            "published_at": "2026-12-24T16:05:00+09:00",
+            "id": "news-ac0a9e59ab9892e02bea05b569c16eac",
+            "title": "「愛知県の公立高校」進学希望倍率ランキング！ 2位は「千種高校 普通科」、1位は？（ねとらぼ）",
+            "source": "Yahoo!ニュース",
+            "published_at": "2026-12-24T20:30:00+09:00",
             "category": "市政・行政",
-            "area": "愛知",
-            "summary": "【クリスマス】愛知県・明治村博物館でクリスマス気分  TRILL",
-            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1HdGZEblBDRXktRENOQWVCMlFZd1RTaUd3Qm9hbTROUjI5eEtjb1dWaGZNU3lWc3MxMFVyamhFRGRCdF9IQVQ1RWlCSUdBejQ?oc=5",
+            "area": "名古屋",
+            "summary": "「愛知県の公立高校」進学希望倍率ランキング！ 2位は「千種高校 普通科」、1位は？（ねとらぼ）  Yahoo!ニュース",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PSlBzNDdsRk5Zc2lpTzZidlRXRkM3SnFlZFhhcVluLWRrM3YzRWNMc2hGajlDTkJmNHJHS2c3d21ySVg4OUlGUHpCTXNGYl9JSnN0a0JNQmZYcmNLdVlJM25Ddm5URFJpckptdmRPQlgyQ2pKTTZUNjhXMWQyQjQ?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
@@ -309,26 +298,37 @@
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-55a6dd8b858c233d38b6c23adf3b0be2",
-            "title": "愛知県知事選 説明会に現職ら10陣営…表明6人に加え4陣営（読売新聞オンライン）",
-            "source": "Yahoo!ニュース",
-            "published_at": "2026-12-24T14:28:55+09:00",
+            "id": "news-15f1c9415b3f521ce7d506431a3d4e4a",
+            "title": "愛知県豊川市の寿司屋、なんとニコラス・ケイジ主演のハリウッド映画に関係",
+            "source": "オリコンニュース",
+            "published_at": "2026-12-24T19:34:00+09:00",
             "category": "市政・行政",
-            "area": "愛知",
-            "summary": "愛知県知事選 説明会に現職ら10陣営…表明6人に加え4陣営（読売新聞オンライン）  Yahoo!ニュース",
-            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvT2hEeTFfWFBvSHZCendUOVhwb2Z4UERmUUxkTHhyQkpZYVpfcmlsSmRISVhHMXNSdUdzSjgyRkJJR21MTlVoaWpvOUVzT1c2bEpXOVR6NGRwcGY3TjBobWxzSGl4UnpOZE9lZHJoUGRLSjhra1ZmVmRhOC1jMTg?oc=5",
+            "area": "三河",
+            "summary": "愛知県豊川市の寿司屋、なんとニコラス・ケイジ主演のハリウッド映画に関係  オリコンニュース",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrNDBueWRqdGRBbXBrT3dUazNCNVFQT25uZ2t1cHRSWWZuXzhPdFpid0p3cjRuVU9iaTRyZ2dSNDlVRGswcmI4OFBZeE1JdE4wZVNJbGdB?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-abc5cf509a3459584f85808f9c0d5dca",
-            "title": "人口集中地区でドローン物流実用化を 愛知県、豊川市役所周辺で実証実験：ニュース",
-            "source": "中日BIZナビ",
-            "published_at": "2026-12-24T15:29:33+09:00",
+            "id": "news-8f6d15dc6b7fcb9768e9672048d804cb",
+            "title": "【愛知県】12/25の天気予報（FNNプライムオンライン（フジテレビ系））",
+            "source": "Yahoo!ニュース",
+            "published_at": "2026-12-24T19:30:48+09:00",
             "category": "市政・行政",
-            "area": "三河",
-            "summary": "人口集中地区でドローン物流実用化を 愛知県、豊川市役所周辺で実証実験：ニュース  中日BIZナビ",
-            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5FdXFTWEIxckkzMGppR2huTlBMalhOS3d2QkY4VHowT1dTUDllY0VuNldZZmpjTFNPWW5oZ1N6SHU0N1Y4MWJzdHVrc0xlM0pramZIOHFaLTZqYnVDZmVF?oc=5",
+            "area": "愛知",
+            "summary": "【愛知県】12/25の天気予報（FNNプライムオンライン（フジテレビ系））  Yahoo!ニュース",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYNGhTUUN3QWI2ZjNnakhXUFg2dUZPdW9PNEtnRGFFMFpfbnNOTWwwN0hFTEJrbUVrVFJQdHRKM2ZDYmEybkpVb1B0MVI0bThDVkhXY3N5TjBDS25lSGJfeGhPWFM5UExTbGtDeDdDNUIwR0NzRVprdWRXa2RjeW8?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-ab74898e0aeff9c17666f3289d652285",
+            "title": "アジア・アジアパラ大会の経緯や開催結果を検証 愛知県が初会合（読売新聞オンライン）",
+            "source": "Yahoo!ニュース",
+            "published_at": "2026-12-24T14:30:17+09:00",
+            "category": "観光・イベント",
+            "area": "愛知",
+            "summary": "アジア・アジアパラ大会の経緯や開催結果を検証 愛知県が初会合（読売新聞オンライン）  Yahoo!ニュース",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4tWkx0cDE0b245a0NJWVRFeDFaVXprTUphSUtwSDRnNU5SYmplQW5tcG5VcmZDMTc0WHd0M0ZQVUk5S3dOOGhWYl9IeFctMm9zak4zQVV1eko0WVNsYTN4eWdYVlNXa2RlN0FjMDM3TGU0MjUtQWpKb1VYN2lPUFk?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?w=400&auto=format&fit=crop&q=80"
         }
     ]
 }
