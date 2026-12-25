@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-25T19:07:32+09:00",
+    "last_updated": "2026-12-26T00:34:18+09:00",
     "update_session": "夕刊便（17:00配信）",
     "weather": {
         "location": "愛知県（西部・東部）",
@@ -9,7 +9,7 @@
         "temp_min": 4,
         "rain_prob": "20%"
     },
-    "total_count": 30,
+    "total_count": 28,
     "articles": [
         {
             "id": "toyohashi-city-8e46280c79c51e333b01061384692fcc",
@@ -78,6 +78,17 @@
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
+            "id": "news-2badfc062815eb7afb5913b523298961",
+            "title": "垂れ目でかわいいヒツジの和菓子 豊橋市のお亀堂、干支にちなみ発売",
+            "source": "中日新聞Web",
+            "published_at": "2026-12-25T05:05:00+09:00",
+            "category": "市政・行政",
+            "area": "豊橋",
+            "summary": "垂れ目でかわいいヒツジの和菓子 豊橋市のお亀堂、干支にちなみ発売  中日新聞Web",
+            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE93SGVxLVVweHI2dkNnR0pIaTg2X09rSFBPdFp4VjQ2Nkx4MkVOdDBTM19kQkJMQjRiRm1reEwzajJBNi0tM1dnZUU3blNyekdJdVFWQQ?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
             "id": "news-9e3563ce01d9c56e3f268c3e39ef16b3",
             "title": "ガリバー初売り2027！ガリバーＲ１豊橋店の初売りは1/2から！",
             "source": "中古車のガリバー",
@@ -87,17 +98,6 @@
             "summary": "ガリバー初売り2027！ガリバーＲ１豊橋店の初売りは1/2から！  中古車のガリバー",
             "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1kVXdBOEhSLXF1clhDS2RYZXZKNnVyZzFxRGdod1J3Q0p1XzF3RVJSTkYwbmhGbWV0SWtHUGE4QUlTQXVzelpScUhkSzdlWFB5TjRMaVNDTU51R21WcDRBcXVLaUwzYmhlOU9aQjd1bjI5akFxUTlvM3RfeUJJRVk?oc=5",
             "image_url": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-f1f636d45026a1f82b13b3cd9a97be9a",
-            "title": "垂れ目でかわいいヒツジの和菓子 豊橋市のお亀堂、干支にちなみ発売",
-            "source": "中日新聞Web",
-            "published_at": "2026-12-25T05:05:00+09:00",
-            "category": "市政・行政",
-            "area": "豊橋",
-            "summary": "垂れ目でかわいいヒツジの和菓子 豊橋市のお亀堂、干支にちなみ発売  中日新聞Web",
-            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9MemdQWGJRbWFzcFczSjYyUXZlZmtOZG1PbFJJdkQ5Y05NSmRQanhaM0Z6Zmt0a2JUM0dmMW81YmtYdTZqa3NrLTRKcGp3V25jV0NVcTBxZ2EzNmJnS3N4NGFB?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
             "id": "news-1454b15b6d163d7f64c3a815571d9566",
@@ -111,25 +111,58 @@
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-f02fe26946407ef2fdb7ea196343a6bf",
-            "title": "台湾の小学生13人が来豊 豊橋市とサンソマテクノ訪問 12月24日からサッカーで交流",
-            "source": "東愛知新聞",
-            "published_at": "2026-12-24T22:51:55+09:00",
+            "id": "news-8afdf143c8984d51cb9c8d40f63b67cc",
+            "title": "愛知県の雨雲レーダー(過去)",
+            "source": "tenki.jp",
+            "published_at": "2026-12-25T19:57:28+09:00",
             "category": "市政・行政",
             "area": "豊橋",
-            "summary": "台湾の小学生13人が来豊 豊橋市とサンソマテクノ訪問 12月24日からサッカーで交流  東愛知新聞",
-            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Zdk50RjNBRGx2N0JpVXY0MnJKQ1lKaEh2UkNBVVcxbS1EWEpraE83TnNMaGlHRUV5UDVtTms5a0JvQmhPUXNLTXBCcG9xUENLREdVeGNsMlZpRGI5?oc=5",
+            "summary": "愛知県の雨雲レーダー(過去)  tenki.jp",
+            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5pbjJxV2FNdFE5akcyUUJqQlhDVEdJVDdNMnBfNGFod2p2MXhJeEJFdUsyU1YybnJzS0Q1ZlRTdjZfWEFFNFNOWnRwMG5DUQ?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-4346d23f3377f051ad001af80474fb84",
-            "title": "豊橋市自然史博物館「恐竜大掃除」 – 東日新聞",
+            "id": "news-13300c6231e4d1795a5c7eee907bc294",
+            "title": "市社協へ義援金寄付 – 東日新聞",
             "source": "東日新聞",
-            "published_at": "2026-12-25T00:03:13+09:00",
+            "published_at": "2026-12-26T00:02:47+09:00",
+            "category": "一般ニュース",
+            "area": "豊橋",
+            "summary": "市社協へ義援金寄付 – 東日新聞  東日新聞",
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zM2g1MkpoS2luUlc1c3BfRllpbGZNSkFsbk9oNEJNOThUOHU4Yy1IWGt1UThoOG11MXVjZEcwS3pQeU9MMzRZTEp2QWdKaUhId1BXeHZXQlY5Z3h1dlE?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-8d48ff071cac32894d71ced7dd6746c2",
+            "title": "牟呂中学校の小林さん「心の輪を広げる体験作文」内閣総理大臣表彰を受賞 一言の声掛けで心が軽くなる",
+            "source": "東愛知新聞",
+            "published_at": "2026-12-25T20:52:18+09:00",
+            "category": "一般ニュース",
+            "area": "豊橋",
+            "summary": "牟呂中学校の小林さん「心の輪を広げる体験作文」内閣総理大臣表彰を受賞 一言の声掛けで心が軽くなる  東愛知新聞",
+            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ZUGx4R1JvVmw2ZzcwbFNzYTkycDJyRy1JNXRkaXNWcEJ0ZXVZY1Blc2MxeDRIWVIzeWhqV1V5VXBqQXpmQTlveGktYWVfRXNqUE00Y3NLdFFtYmN1?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-19c07fba109788954b7e0872c8d5b125",
+            "title": "【東三河初】ホテルを福祉避難所に、豊橋市職員とホテルスタッフが開設・運営訓練",
+            "source": "PR TIMES",
+            "published_at": "2026-12-24T14:58:50+09:00",
             "category": "市政・行政",
             "area": "豊橋",
-            "summary": "豊橋市自然史博物館「恐竜大掃除」 – 東日新聞  東日新聞",
-            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA4U2t5bWEyNFMwRm01X3ZKblA1UkNENDQtb0o1UzdncU1PWV9abGc3QVJqVGJYUnYzVzUtemVSVUtKQktZYlViTktNWWNZWF83Q0ZnUUFnRTVlczUxZHc?oc=5",
+            "summary": "【東三河初】ホテルを福祉避難所に、豊橋市職員とホテルスタッフが開設・運営訓練  PR TIMES",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBicXVvSzFCbEtqWWxLeFJUeS1uZmNWUWNSekt1NXdobWdJME9ELWV3S0FseThJUkVnbVFjSnFQVGd0NkM2TnVhODNoZkdnMHc3NXV3elpxRldOQjlkY0Fjc1FTUV9hZWtDOTlz?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-4d07ec1168eff16bf5fb9d59c5ac202b",
+            "title": "国内最大のMEGA ドン・キホーテが愛知県豊橋市に誕生！",
+            "source": "ウォーカープラス",
+            "published_at": "2026-12-25T17:21:08+09:00",
+            "category": "市政・行政",
+            "area": "豊橋",
+            "summary": "国内最大のMEGA ドン・キホーテが愛知県豊橋市に誕生！  ウォーカープラス",
+            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBiV2loTkRreVdoZFZwQnBxY09rZW9aR0xoQWFmV3VFYmE5aWw4TUFvN0hoMWpBbHltY3o1WFhhVHZUdWFJb3ptMzBPU0ZMNGZtdGkwcE1QNENVRzZWZEliS3p4am5pWG9OcWpBeDlZUmk5ZHdSRHBPYnRQaw?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
@@ -144,58 +177,14 @@
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-c94aa2bd85837f9d1134c23f84302fd3",
-            "title": "【ホッキョクグマも仲間入り】ふわもこの動物たちに会える『のんほいパーク冬の限定イベント』お正月限定の体験型福袋や人気の飼育員体験も！",
-            "source": "PR TIMES",
-            "published_at": "2026-12-25T08:05:13+09:00",
-            "category": "観光・イベント",
-            "area": "豊橋",
-            "summary": "【ホッキョクグマも仲間入り】ふわもこの動物たちに会える『のんほいパーク冬の限定イベント』お正月限定の体験型福袋や人気の飼育員体験も！  PR TIMES",
-            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ra0g2MnBwRDg2b3htOHBmMjVwcWZzb3l5eFVtbWE4N2JNWHdvQWxQWlp5MXI4RkQxMEFnaEVXYVJnVDFwdEZ0dWhrUko1TFN3bXhGcExWMk9ucjJzczlZRHhRVW50RFZMNmtN?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1533105079780-92b9be482077?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-a04a03a68189b58fa40fcffcda08f16f",
-            "title": "冬毛でふわもこの動物に会える 豊橋・のんほいパークの冬、正月は未年の御朱印を配布",
-            "source": "いこーよニュース",
-            "published_at": "2026-12-25T10:37:16+09:00",
-            "category": "一般ニュース",
-            "area": "豊橋",
-            "summary": "冬毛でふわもこの動物に会える 豊橋・のんほいパークの冬、正月は未年の御朱印を配布  いこーよニュース",
-            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE83bmVWZ2NQd1FuVEU3T2xZQU9xc01PN21FT19XdXNfM1RiLTBUOWVWU2VRcFBhRWNYOGFoRWY3dUx1QXdWLVB4Q1NvdGlwVEJWNGc?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-584897feba4af57bcab50b28eedadf56",
-            "title": "のびっこジャンボ豊橋南店の今日・明日の天気 週末の天気・紫外線情報【お出かけスポット天気】",
-            "source": "tenki.jp",
-            "published_at": "2026-12-24T00:12:15+09:00",
-            "category": "観光・イベント",
-            "area": "豊橋",
-            "summary": "のびっこジャンボ豊橋南店の今日・明日の天気 週末の天気・紫外線情報【お出かけスポット天気】  tenki.jp",
-            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB2d0N5QnhERmtibVBadUUyS21rMEh3Z2VDNnlVQTZPN19LQjZvV2g5Ykw2ZWVkX3ppbXRLdk1CWUFza0oyZlU4NHhJTmNsaEhsOWxJ?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1533105079780-92b9be482077?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-ec564dfaaad98bd8136d91397149b407",
-            "title": "愛知県の雨雲レーダー(実況) / リアルタイムの雨雲",
-            "source": "tenki.jp",
-            "published_at": "2026-12-25T18:17:25+09:00",
-            "category": "市政・行政",
-            "area": "愛知",
-            "summary": "愛知県の雨雲レーダー(実況) / リアルタイムの雨雲  tenki.jp",
-            "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5PYVJuejFxTG5sdURfd2JLWnU1QnhfWXhHZGd4QUppRXRfZVZKb1F0Q2VCS25JWGhJT0JZcFo0VTFydw?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-01d2ea38fadbd3dd39d5a83baff104aa",
-            "title": "大麻使用の疑い、愛知県春日井市の中学生を家裁送致",
+            "id": "news-bcb6fd59427883df716484491acefc0a",
+            "title": "愛知県江南市、市職員1人と消防署員3人を懲戒処分 パワハラの言動",
             "source": "中日新聞Web",
-            "published_at": "2026-12-25T18:20:00+09:00",
+            "published_at": "2026-12-25T22:56:46+09:00",
             "category": "市政・行政",
             "area": "尾張",
-            "summary": "大麻使用の疑い、愛知県春日井市の中学生を家裁送致  中日新聞Web",
-            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPU3VLQmhzeXJyVExyS0t3bV82d2lQYWpzd1I0aVR1U0RNSlpvT19LdU1qZ2tBZU5rMTVTNmFIeVI2ZzQyanFrTGNVdGk0aXd5dXVkTw?oc=5",
+            "summary": "愛知県江南市、市職員1人と消防署員3人を懲戒処分 パワハラの言動  中日新聞Web",
+            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBUOVlQcWxWMjk4UkxhTTl0STVJNzc2M2RXREcxQWtRRmpKVG95WFhqWmxIMHNiblhwalpVTC1OZy1kZ2V3dWs4RERmcU8tbmVzUjZCNg?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
@@ -210,25 +199,14 @@
             "image_url": "https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-7c7f736971d8d7306601029bc27455e6",
-            "title": "愛知県の藤田医大に不正アクセス 出願システム改修で停止（共同通信）",
+            "id": "news-ed087e3a955f7864f5766fa9ac9151cc",
+            "title": "NTPホールディングスが歳末助け合い運動 愛知県に100万円寄付 乳児院の車両購入費に（テレビ愛知）",
             "source": "Yahoo!ニュース",
-            "published_at": "2026-12-25T17:43:07+09:00",
+            "published_at": "2026-12-25T18:57:01+09:00",
             "category": "市政・行政",
             "area": "愛知",
-            "summary": "愛知県の藤田医大に不正アクセス 出願システム改修で停止（共同通信）  Yahoo!ニュース",
-            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xVDNhUE1NQlE4ejNpalVXZ3U0OHRaV19xMmJKR2lCQWlsUlFXd2NoRXFjbFlCOUZvV0tpa1pnTGNZajJHSHAwU1AxWFd2M01jYXppcVFzb2lzaEt4djBTQXhEaVZjcWNUVFhfUjhXTkVwQlRqTjN1ME9pUDUxYXM?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-eea7b5d0d508b60154c2a3a0a48657be",
-            "title": "NTPホールディングスが歳末助け合い運動 愛知県に100万円寄付 乳児院の車両購入費に",
-            "source": "愛知のニュース",
-            "published_at": "2026-12-25T19:00:14+09:00",
-            "category": "市政・行政",
-            "area": "愛知",
-            "summary": "NTPホールディングスが歳末助け合い運動 愛知県に100万円寄付 乳児院の車両購入費に  愛知のニュース",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LbmFheDJZYzZiazY4YjdDdHJMRDNhV3JLbzkyZ19MbUphZS1IZDFnYVltOWIwWmE4cjVWSXlLcXJwMzFJR3hzeC03M2RhNEVaYlFvMEsyTDFZY0U?oc=5",
+            "summary": "NTPホールディングスが歳末助け合い運動 愛知県に100万円寄付 乳児院の車両購入費に（テレビ愛知）  Yahoo!ニュース",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRUWVpc0h0Tmg1Q2hoNk04dWZ2dGp1ekctUHJBTDREQ2puclNDbGtuVWgtdXVSbGFmc2lWYkgtUzIyb2RhY09fTzFlZjRWT0RtLXFSdDNLVHRabDQ0VkJLS0RjUTMtN0RUZFlNUWJjcU9rZVRRSlpQclU1WDBYdE0?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
@@ -243,32 +221,21 @@
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-e0b73b58d4638758e284554bf6763d66",
-            "title": "愛知県の藤田医大に不正アクセス",
-            "source": "山陰中央新報デジタル",
-            "published_at": "2026-12-25T17:43:09+09:00",
+            "id": "news-5aecebe2d5f2ad7e7e68a0c0c28e9afd",
+            "title": "愛知県の藤田医大に不正ア ク セス 出願システム改修で停止",
+            "source": "山陽新聞",
+            "published_at": "2026-12-25T18:01:00+09:00",
             "category": "市政・行政",
             "area": "愛知",
-            "summary": "愛知県の藤田医大に不正アクセス  山陰中央新報デジタル",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5UMzI2b0NGRUxpWlhhaDk1b3c3ZFpBMm5FRWg5cElGdTRUcGNZY0tYYTBmQTV4aEVhSUN6a0RnN0pwemk1ZUpGbFoyY1lkVjkzSS1hWURGSnNsakE?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-18c601ebdcabc5f2904eb9ff5d663853",
-            "title": "「ユースエンタプライズトレードフェア2026」にて本学学生チームが最高賞「ユースエンタプライズ大賞」と「愛知県賞」をダブル受賞",
-            "source": "愛知大学",
-            "published_at": "2026-12-25T15:37:54+09:00",
-            "category": "市政・行政",
-            "area": "愛知",
-            "summary": "「ユースエンタプライズトレードフェア2026」にて本学学生チームが最高賞「ユースエンタプライズ大賞」と「愛知県賞」をダブル受賞  愛知大学",
-            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9RTnFaMXpzSWI3dENQSnJaTVRWa0ZXdmF1aFJSVnhlV3NoVUloTlBwU0szdVNhQURfTk9lZHNoOXR0LXlHcWxOLVZUeFF2dw?oc=5",
+            "summary": "愛知県の藤田医大に不正ア ク セス 出願システム改修で停止  山陽新聞",
+            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAwTlhPVUVudEJwUjd6b1hmbWxLMVZrRW1wRzgxanJGN1c0Uk1wZGpVN0M4SnBvMms1eFVSOG9JLWpBOUJyQjdQM29ENmVSX3hkcEZrVEk4YS1NQ0IzMXJsc0Nqaw?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
             "id": "news-5f359b19ad7002ac40ca133973139f83",
             "title": "愛知県議“政務活動費不正受給の疑い”元妻らが告発状提出",
             "source": "NHKニュース",
-            "published_at": "2026-12-25T17:58:34+09:00",
+            "published_at": "2026-12-25T17:58:00+09:00",
             "category": "市政・行政",
             "area": "愛知",
             "summary": "愛知県議“政務活動費不正受給の疑い”元妻らが告発状提出  NHKニュース",
@@ -276,36 +243,14 @@
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-37515ef2eaa692b47b0117f551900210",
-            "title": "【中区新栄「千種」駅徒歩8分】利回り11.52％×1R",
-            "source": "www.rakumachi.jp",
-            "published_at": "2026-12-25T14:17:13+09:00",
-            "category": "一般ニュース",
-            "area": "名古屋",
-            "summary": "【中区新栄「千種」駅徒歩8分】利回り11.52％×1R  www.rakumachi.jp",
-            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMUFBVUJmVEZvWmpEZUxXWkM2OEt4ZkR0YVdhQ1hhcHJjaUlENTJPa3d2SlJWVVNYZk52OWNSRkpITkpMdk9UcDlSYm9FRElLdFNxQjlJdGUtZlhSWjVIb25SOFBJZVU2QWhtUGtkSzdnZDA3WThUUHNNeWZrdFJBSUtR?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-a46e4a66e08a3279170f0b0033e6cef9",
-            "title": "自動車販売手がける企業が児童福祉施設へ寄付　乳児院で車購入費用の一部に充てられる予定　愛知",
-            "source": "名古屋テレビ【メ～テレ】",
-            "published_at": "2026-12-25T16:14:00+09:00",
-            "category": "ビジネス",
-            "area": "名古屋",
-            "summary": "自動車販売手がける企業が児童福祉施設へ寄付　乳児院で車購入費用の一部に充てられる予定　愛知  名古屋テレビ【メ～テレ】",
-            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE12WVZWRUx6RFNHa1JEbGVmVmVhRlhZTWVDZzhveDFZTDYxdEs0T1dNV0JQLUE1N0xWMWlOMkpXXzJWdk9WQkRpbU83bWRuTnRVaHfSAWRBVV95cUxPSmowLVpsdnNOOVhSOHd3WWtQVmxqQk1Zc2dMYmx4OTVXQm54ZVlxX3o5a01UODFicEMzbUU4OXRmbnRzVzdtSEJuX0ZNYXlYOHNDOFJVcXhTX1BIT1NtVFRnSGJi?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-efb97af91edbb8e1e11324b79e6e23db",
-            "title": "愛知県・半田の街に「実家のような温かさ」を！夜は居酒屋、昼は“じいちゃんばあちゃんが主役”のおむすび屋『はんだ 街仲食堂』の挑戦",
-            "source": "STRAIGHT PRESS",
-            "published_at": "2026-12-25T17:04:00+09:00",
+            "id": "news-00f7804639cb831bcd1253c07e81db60",
+            "title": "愛知県安城市長選挙、市議の野場華世さんが出馬を正式表明 「透明性ある市政を実現」",
+            "source": "中日新聞Web",
+            "published_at": "2026-12-25T22:02:36+09:00",
             "category": "市政・行政",
-            "area": "尾張",
-            "summary": "愛知県・半田の街に「実家のような温かさ」を！夜は居酒屋、昼は“じいちゃんばあちゃんが主役”のおむすび屋『はんだ 街仲食堂』の挑戦  STRAIGHT PRESS",
-            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBmbTctM1Z2RTVmWjIyOGZpNWprX1Z0ekhGUXF0cnlUOVByVnZjakhGRzcyenJuMFMxVVBwZkxTVHZKbkZEbWgydFdZd21WRWNzSWlF?oc=5",
+            "area": "三河",
+            "summary": "愛知県安城市長選挙、市議の野場華世さんが出馬を正式表明 「透明性ある市政を実現」  中日新聞Web",
+            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9tZmJzeHEyaDh1RkZXdzZEOW5QVDZ3UUNUY1FYdVo2V2pUMUJ2aDlxQmlQQi1KNVozQUNpODQzdkNPUjZJNnFmUDExRUNvM3Z5eXpQUlZZQU1yekRYZFVyX013?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
@@ -331,14 +276,47 @@
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-29725486739930322a557ff101573bfd",
-            "title": "あいちの勤労(2026年10月分) 毎月勤労統計調査地方調査(愛知県分)",
-            "source": "愛知県公式Webサイト",
-            "published_at": "2026-12-25T10:48:44+09:00",
+            "id": "news-01d2ea38fadbd3dd39d5a83baff104aa",
+            "title": "大麻使用の疑い、愛知県春日井市の中学生を家裁送致",
+            "source": "中日新聞Web",
+            "published_at": "2026-12-25T18:20:00+09:00",
+            "category": "市政・行政",
+            "area": "尾張",
+            "summary": "大麻使用の疑い、愛知県春日井市の中学生を家裁送致  中日新聞Web",
+            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPU3VLQmhzeXJyVExyS0t3bV82d2lQYWpzd1I0aVR1U0RNSlpvT19LdU1qZ2tBZU5rMTVTNmFIeVI2ZzQyanFrTGNVdGk0aXd5dXVkTw?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-014345f0a13d1fc294bed930f514c463",
+            "title": "【愛知県】12/26の天気予報（FNNプライムオンライン（フジテレビ系））",
+            "source": "Yahoo!ニュース",
+            "published_at": "2026-12-25T19:30:49+09:00",
             "category": "市政・行政",
             "area": "愛知",
-            "summary": "あいちの勤労(2026年10月分) 毎月勤労統計調査地方調査(愛知県分)  愛知県公式Webサイト",
-            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1vNHhSQndHX2xIdS1EajdDNFl1clJiNFZMckVmVlowR2lBVU5BdUxEQWR6OXlOdUVTZ3psRU1kTlVZRHFFelhCX1Y3b0c3RnpjRnhWT0FBN0RzU0JaWm9VNjhONVVKSkV0NFJiNkN4U1c5blU?oc=5",
+            "summary": "【愛知県】12/26の天気予報（FNNプライムオンライン（フジテレビ系））  Yahoo!ニュース",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LUGZZY0tkTWI5RjhqLTJCcjROcDZnQmtNQ1JFVXh0TlhlVHpDbXJCNGlJUWl1QURsaHdOa2lWRUdTNTNsWl80R2paa3NONHNjLUlvd1NvVU5mck5PN0FCaHFqb0tacDhyclIzb2FRTXZ2VndVak5aQ2ZJdnRObms?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-5eabcb3d1d57dbb152c7b7ab9c9b114b",
+            "title": "コロナワクチン救済申請書類、5人分の手続き放置 愛知県春日井市、最長1年9カ月",
+            "source": "中日新聞Web",
+            "published_at": "2026-12-25T22:02:36+09:00",
+            "category": "市政・行政",
+            "area": "尾張",
+            "summary": "コロナワクチン救済申請書類、5人分の手続き放置 愛知県春日井市、最長1年9カ月  中日新聞Web",
+            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9HMjN5WVRxRFl1NXVTeHE0ZWVkeUF1YkFIRzV4V3F0aGhnYUpEZ0UzOENETEhZSjFHUGltUlFsMUgwaXM4c2tLMlBIR1Nfc2N4N0ZXdQ?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-081d2b29017b261991e12386be7f1680",
+            "title": "自民党の愛知県議がウソの資料で政務活動費約1120万円を不正受給か 元妻らが告発状提出 県議「事実と異なります」",
+            "source": "Yahoo!ニュース",
+            "published_at": "2026-12-25T19:26:55+09:00",
+            "category": "市政・行政",
+            "area": "愛知",
+            "summary": "自民党の愛知県議がウソの資料で政務活動費約1120万円を不正受給か 元妻らが告発状提出 県議「事実と異なります」  Yahoo!ニュース",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zNFU2MVpGblVNVzRheWJqRll4cDZaMkVCNjlULUhVMGZMN094WF9Tby0zVDdPWElySngxZ2hWTzc2MTRuZnRPTnlhOFBURENNNGozZjdac0tET2JBaDBiS2wwOFFVNm92TlN2QVdCRl9UNm9hdWxGUThZZEhWem8?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         }
     ]
