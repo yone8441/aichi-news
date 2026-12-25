@@ -1,15 +1,15 @@
 {
-    "last_updated": "2026-12-25T00:32:54+09:00",
-    "update_session": "夕刊便（17:00配信）",
+    "last_updated": "2026-12-25T11:18:40+09:00",
+    "update_session": "昼刊便（12:00配信）",
     "weather": {
         "location": "愛知県（西部・東部）",
-        "condition": "晴れ　夜遅く　くもり",
-        "icon": "☀️",
-        "temp_max": 8,
-        "temp_min": 6,
+        "condition": "雨　夕方　から　くもり",
+        "icon": "🌧️",
+        "temp_max": 9,
+        "temp_min": 9,
         "rain_prob": "20%"
     },
-    "total_count": 29,
+    "total_count": 30,
     "articles": [
         {
             "id": "toyohashi-city-1a4d63e9d1242f8b5f034cfcedd650f8",
@@ -78,6 +78,17 @@
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
+            "id": "news-1454b15b6d163d7f64c3a815571d9566",
+            "title": "【豊橋市】12/25 最高11℃、冷えるタイミングがありそう、朝から昼間は雨の予想【朝版】",
+            "source": "Yahoo!ニュース",
+            "published_at": "2026-12-25T05:29:32+09:00",
+            "category": "市政・行政",
+            "area": "豊橋",
+            "summary": "【豊橋市】12/25 最高11℃、冷えるタイミングがありそう、朝から昼間は雨の予想【朝版】  Yahoo!ニュース",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16V01YUHoyeXBDT21qdDNxZ3pxX0hySVlvLTVMV2FvdzFJUm9VbE5mU1FVblYtRGt0ZThCNHJuWmdTSVRRbkxHT3RjLTlnVzhWV3A3b2pwMWVEX21tSGJ1UFJQSXFSQkVFRlc0UVM1bmRSNFI0VDdGbkhoVkZjY1k?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
             "id": "news-f02fe26946407ef2fdb7ea196343a6bf",
             "title": "台湾の小学生13人が来豊 豊橋市とサンソマテクノ訪問 12月24日からサッカーで交流",
             "source": "東愛知新聞",
@@ -100,15 +111,48 @@
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-13991fc72981c5967bb52171e49e45e8",
-            "title": "互いの持ち味で地域と共創 豊橋市内3大学の学長らが合同シンポジウム",
-            "source": "47NEWS",
-            "published_at": "2026-12-24T15:16:54+09:00",
+            "id": "news-dc62ab0cab653cd50bcf0aa9cdc2eff4",
+            "title": "争点化するスタジアム・アリーナ整備 「スポーツ嫌い」に届く政策は",
+            "source": "朝日新聞",
+            "published_at": "2026-12-25T07:00:00+09:00",
             "category": "市政・行政",
             "area": "豊橋",
-            "summary": "互いの持ち味で地域と共創 豊橋市内3大学の学長らが合同シンポジウム  47NEWS",
-            "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8zeWlCN05vTW1sbG9xSkVHc1ozd0xyemZWdnJZQlRrV1FXa0c1S0R5QkpTVXJvWFJGRjZIbEk4V3MxYVBkc3NJNDFwQQ?oc=5",
+            "summary": "争点化するスタジアム・アリーナ整備 「スポーツ嫌い」に届く政策は  朝日新聞",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DaDJ6RVVEeWs3SV9uYldtRENDVEE3bzA0YkZmU1pLdEdEUDFPSUNRNzdQNVdkZTlmN1VTcTNUV0hzem9kOXBzNi1kWjRTOGhmMHV3S1NpUlVWeUVQbjBQVzI4UmQ1amc?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-c94aa2bd85837f9d1134c23f84302fd3",
+            "title": "【ホッキョクグマも仲間入り】ふわもこの動物たちに会える『のんほいパーク冬の限定イベント』お正月限定の体験型福袋や人気の飼育員体験も！ | 豊橋市のプレスリリース",
+            "source": "PR TIMES",
+            "published_at": "2026-12-25T08:05:13+09:00",
+            "category": "観光・イベント",
+            "area": "豊橋",
+            "summary": "【ホッキョクグマも仲間入り】ふわもこの動物たちに会える『のんほいパーク冬の限定イベント』お正月限定の体験型福袋や人気の飼育員体験も！ | 豊橋市のプレスリリース  PR TIMES",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ra0g2MnBwRDg2b3htOHBmMjVwcWZzb3l5eFVtbWE4N2JNWHdvQWxQWlp5MXI4RkQxMEFnaEVXYVJnVDFwdEZ0dWhrUko1TFN3bXhGcExWMk9ucjJzczlZRHhRVW50RFZMNmtN?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1533105079780-92b9be482077?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-1b8a0fc50f8bc5147c06540683da229f",
+            "title": "互いの持ち味で地域と共創 豊橋市内3大学の学長らが合同シンポジウム",
+            "source": "中日新聞Web",
+            "published_at": "2026-12-24T05:05:00+09:00",
+            "category": "市政・行政",
+            "area": "豊橋",
+            "summary": "互いの持ち味で地域と共創 豊橋市内3大学の学長らが合同シンポジウム  中日新聞Web",
+            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9qVkdsSHhGZnRXbnBkanlfSmV0VDNBTTJSZTdwbktZUEtLeGFPem1iNnBndHZ3OXptbWYwSGlVSm85MWtXNy0wTDE1ZndOb0dzLUhIXw?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-a04a03a68189b58fa40fcffcda08f16f",
+            "title": "冬毛でふわもこの動物に会える 豊橋・のんほいパークの冬、正月は未年の御朱印を配布",
+            "source": "いこーよニュース",
+            "published_at": "2026-12-25T10:31:53+09:00",
+            "category": "一般ニュース",
+            "area": "豊橋",
+            "summary": "冬毛でふわもこの動物に会える 豊橋・のんほいパークの冬、正月は未年の御朱印を配布  いこーよニュース",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE83bmVWZ2NQd1FuVEU3T2xZQU9xc01PN21FT19XdXNfM1RiLTBUOWVWU2VRcFBhRWNYOGFoRWY3dUx1QXdWLVB4Q1NvdGlwVEJWNGc?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=400&auto=format&fit=crop&q=80"
         },
         {
             "id": "news-53069d715d109db1a3b0f6d28508e082",
@@ -122,70 +166,48 @@
             "image_url": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-ee1b68085c37a911b1d30d599701edde",
-            "title": "【豊橋市】12/24 最高16℃、最低9℃、昼間はやや風がある予想【朝版】",
-            "source": "Yahoo!ニュース",
-            "published_at": "2026-12-24T05:36:28+09:00",
-            "category": "市政・行政",
-            "area": "豊橋",
-            "summary": "【豊橋市】12/24 最高16℃、最低9℃、昼間はやや風がある予想【朝版】  Yahoo!ニュース",
-            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qV3hxLTY5WkxqeTBJVDJLdFB4VE1Uek0zWkx2MkVVSUI0VHJHMTBibVhQUm9HXzRGRkhYZFZ2QXhyb1JoeTFjWVRwQV9Dc0h5VW5mUnZxVV9rZ3NlUDNzR3JRSzFwV2EyR0R3bXRPNE9RdlhBOGd2cHBocHRtSDQ?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-5a5a4408a27a8d370fc114b5f74a44ee",
-            "title": "豊橋鉄道，「受験生応援プロジェクト」を実施｜鉄道ニュース｜2026年12月24日掲載｜鉄道ファン・railf.jp",
-            "source": "鉄道ファン・railf.jp",
-            "published_at": "2026-12-24T19:09:19+09:00",
-            "category": "暮らし・交通",
-            "area": "豊橋",
-            "summary": "豊橋鉄道，「受験生応援プロジェクト」を実施｜鉄道ニュース｜2026年12月24日掲載｜鉄道ファン・railf.jp  鉄道ファン・railf.jp",
-            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5sNHZfOU9HRVRhemREMm1VUFJ0VjB3RVVaLUFkbHV6eTNqV0hfVUVkMmlvMFZIaTFLUk94QzJWU29jQ3NIaWIxVkpDUkJNeDcwUXdHUzFTZw?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1517649763962-0c623266ddc0?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-49590d51954e0b61f0a25434c2819b1c",
-            "title": "【学芸員が活用方法を伝授】豊橋市所蔵の歴史・美術資料をオンラインで公開する「とよはしアーカイブ」にまつわる資料展を開催",
-            "source": "Infoseek",
-            "published_at": "2026-12-24T15:15:55+09:00",
+            "id": "news-584897feba4af57bcab50b28eedadf56",
+            "title": "のびっこジャンボ豊橋南店の今日・明日の天気 週末の天気・紫外線情報【お出かけスポット天気】",
+            "source": "tenki.jp",
+            "published_at": "2026-12-24T00:12:15+09:00",
             "category": "観光・イベント",
             "area": "豊橋",
-            "summary": "【学芸員が活用方法を伝授】豊橋市所蔵の歴史・美術資料をオンラインで公開する「とよはしアーカイブ」にまつわる資料展を開催  Infoseek",
-            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1vQ1RBS180WGV4UUJuRklhQW1oWXp6YjhoSWV3MHUwV3VjSURZT0dIeTNIWFZTM1dYdkNkZHh6SWVLYlVsT3NkU2VhYnBMN1U1OXZvUFl1Vi1LdnhCWWZ1X2RVNmd0WFdJRjA2VXRtd1lJQQ?oc=5",
+            "summary": "のびっこジャンボ豊橋南店の今日・明日の天気 週末の天気・紫外線情報【お出かけスポット天気】  tenki.jp",
+            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB2d0N5QnhERmtibVBadUUyS21rMEh3Z2VDNnlVQTZPN19LQjZvV2g5Ykw2ZWVkX3ppbXRLdk1CWUFza0oyZlU4NHhJTmNsaEhsOWxJ?oc=5",
             "image_url": "https://images.unsplash.com/photo-1533105079780-92b9be482077?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-b0c42d272e7933077871a5d455d6c9fe",
-            "title": "【豊橋市 豊橋駅西口】今朝の駅立ち",
-            "source": "選挙ドットコム",
-            "published_at": "2026-12-24T10:06:10+09:00",
+            "id": "news-29725486739930322a557ff101573bfd",
+            "title": "あいちの勤労(2026年10月分) 毎月勤労統計調査地方調査(愛知県分)",
+            "source": "愛知県公式Webサイト",
+            "published_at": "2026-12-25T10:48:44+09:00",
             "category": "市政・行政",
-            "area": "豊橋",
-            "summary": "【豊橋市 豊橋駅西口】今朝の駅立ち  選挙ドットコム",
-            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE54cU1VVlJmQ0hudzdydUZOVFhOTS14RWhWUlZSMTM4R1pkTFdTd1Ric05JNWFfU1k0VEFVdUpWbWVtNW95M0FnaUZYMTE0S0ZUaF9yRkNZbk1TYTJNRm9z?oc=5",
+            "area": "愛知",
+            "summary": "あいちの勤労(2026年10月分) 毎月勤労統計調査地方調査(愛知県分)  愛知県公式Webサイト",
+            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1vNHhSQndHX2xIdS1EajdDNFl1clJiNFZMckVmVlowR2lBVU5BdUxEQWR6OXlOdUVTZ3psRU1kTlVZRHFFelhCX1Y3b0c3RnpjRnhWT0FBN0RzU0JaWm9VNjhONVVKSkV0NFJiNkN4U1c5blU?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-96920644df0f2ffeb654a409f9861d09",
-            "title": "利便性向上 感謝祭もにぎわう",
-            "source": "東日新聞",
-            "published_at": "2026-12-25T00:03:13+09:00",
-            "category": "一般ニュース",
-            "area": "豊橋",
-            "summary": "利便性向上 感謝祭もにぎわう  東日新聞",
-            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE00Qml0OGV6a1Zoa19SYk5nOERvZXVfLXJOaVhZRlhDLVJja0lzSHltUi1MOGY0aFViZG1uREJQS1MyQkktSlFHMVU4X3I4S2NGVHNYRlZJVHpLVV91TkE?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=400&auto=format&fit=crop&q=80"
+            "id": "news-1f96ad6ac2fceb351bb74ec588109c0f",
+            "title": "【愛知県】12/25の天気予報（FNNプライムオンライン（フジテレビ系））",
+            "source": "Yahoo!ニュース",
+            "published_at": "2026-12-25T05:10:45+09:00",
+            "category": "市政・行政",
+            "area": "愛知",
+            "summary": "【愛知県】12/25の天気予報（FNNプライムオンライン（フジテレビ系））  Yahoo!ニュース",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9oQzJvdWpUckpodnY3TFRwUkhjRDQzTV84ZGdmYVhNM0NvOGE1bzB6M0draDBOVFd5dmJTaFB5UzY1VjFNU1JMY2lXMUN5cWtlRFdZQnRjOWl1MG5zQjcxdkhCYTRuSnM4YXdQY2NEMmxXc3pzS2tJc0hubUNwWms?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-2d63c58aab23ef0c744af2dcdfdf986c",
-            "title": "愛知県警察学校にて、井口大輔アカデミーダイレクターが「若手の育成方法」をテーマに講演",
-            "source": "名古屋グランパス公式サイト",
-            "published_at": "2026-12-24T18:11:03+09:00",
-            "category": "社会",
-            "area": "名古屋",
-            "summary": "愛知県警察学校にて、井口大輔アカデミーダイレクターが「若手の育成方法」をテーマに講演  名古屋グランパス公式サイト",
-            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1jSzVuaHVERXFfRTQ1R2ZTcHRYSWY4Sl94cDhYbU51Snp1bl9MNVd1Q2tGQVcta1FOQkczaFBNWHV3WVJ3emZWZlgwWnV4RHpENklPQ0pYM2FKYVpna1JDcnpGeFpMakpLcG5jREVHYw?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=400&auto=format&fit=crop&q=80"
+            "id": "news-96f0f4530ef7af6625415dea948c4b09",
+            "title": "愛知県内で「家賃が上がっても人気がある駅ランキング」シングル1位は「神宮前」、ファミリー1位は「浅間町」｜LIFULL HOME'Sが発表",
+            "source": "PR TIMES",
+            "published_at": "2026-12-25T10:30:02+09:00",
+            "category": "市政・行政",
+            "area": "愛知",
+            "summary": "愛知県内で「家賃が上がっても人気がある駅ランキング」シングル1位は「神宮前」、ファミリー1位は「浅間町」｜LIFULL HOME'Sが発表  PR TIMES",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9mNldrTEw2eU1DZ0JMQlVaQUh5Z2F2WHBlcjROcXJYMGFBYlBvd0xaZlhvSEJkQURTbEltM3hhWjBkT2ZSdHQ0cjdJaFBFdVlZVWFiQ21TZ2lzRVpUbVBETHdVbDJ6N2hpUXR3?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
             "id": "news-4dc79a83122fa93f6d061aa7e4dd2db0",
@@ -199,15 +221,37 @@
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-f684bcb3f1848faa98c44ec172cdf678",
-            "title": "愛知県の今日のアメダスの記録(12月24日)",
+            "id": "news-2d63c58aab23ef0c744af2dcdfdf986c",
+            "title": "愛知県警察学校にて、井口大輔アカデミーダイレクターが「若手の育成方法」をテーマに講演",
+            "source": "名古屋グランパス公式サイト",
+            "published_at": "2026-12-24T18:11:03+09:00",
+            "category": "社会",
+            "area": "名古屋",
+            "summary": "愛知県警察学校にて、井口大輔アカデミーダイレクターが「若手の育成方法」をテーマに講演  名古屋グランパス公式サイト",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1jSzVuaHVERXFfRTQ1R2ZTcHRYSWY4Sl94cDhYbU51Snp1bl9MNVd1Q2tGQVcta1FOQkczaFBNWHV3WVJ3emZWZlgwWnV4RHpENklPQ0pYM2FKYVpna1JDcnpGeFpMakpLcG5jREVHYw?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-813f6add58efdd2cbb3363dde45c18fc",
+            "title": "阿蔵(愛知県)の過去のアメダス(2026年12月24日)",
             "source": "tenki.jp",
-            "published_at": "2026-12-24T14:56:31+09:00",
+            "published_at": "2026-12-25T09:30:17+09:00",
             "category": "市政・行政",
             "area": "愛知",
-            "summary": "愛知県の今日のアメダスの記録(12月24日)  tenki.jp",
-            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAydElQeHdwWVdTYXpHdDg1SURoSEdfblVwTm5yN0hjcjI0eUYwc2o0dWdsalpfd3NCMXQ3NG50RGxWbE9JYU1TNEM1R3FHdw?oc=5",
+            "summary": "阿蔵(愛知県)の過去のアメダス(2026年12月24日)  tenki.jp",
+            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB0MFBEVGRwSWpYSmtWckM4TFRWWHR4MU04M19XVU9sdlRFbEZwR2Uzc2hzcjh0NGdFMEIzWlVpbnFXM0JQdVg3N1pSWWFpY2FUcmd5TXhyTTFmQVJYSV9FeEE1S01qQQ?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-d6054ec52a6d26c89c8f8e03e9c4179b",
+            "title": "20人が選ぶ2026年の展覧会60：鵜尾佳奈（愛知県美術館学芸員）",
+            "source": "美術手帖",
+            "published_at": "2026-12-25T07:05:30+09:00",
+            "category": "観光・イベント",
+            "area": "愛知",
+            "summary": "20人が選ぶ2026年の展覧会60：鵜尾佳奈（愛知県美術館学芸員）  美術手帖",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE84NEVQV3dPaUhDSHpWaGcxM1VEUUJ0OXZ3VEh0bmtXajUtVTNpNDRmOG1XZkZsdmh2c0JTc2QxVFVmVnlEQ0k4dElScHVBb1FKc1RVRThMd29nenNhYnFJaQ?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?w=400&auto=format&fit=crop&q=80"
         },
         {
             "id": "news-13ba73b7d65cc11cd74df039ebc85722",
@@ -221,58 +265,36 @@
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-2607bd254421c29dc3dcf4c0f937b269",
-            "title": "あいちの人口 愛知県人口動向調査結果 年報（2026年）",
+            "id": "news-698b984feff822d0aa3d55c0f13b30f2",
+            "title": "女性活躍を積極推進 6社に愛知県表彰：ニュース",
+            "source": "中日BIZナビ",
+            "published_at": "2026-12-25T01:44:42+09:00",
+            "category": "市政・行政",
+            "area": "愛知",
+            "summary": "女性活躍を積極推進 6社に愛知県表彰：ニュース  中日BIZナビ",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5SMGJRSXBhWG9jU1RLZ2E0RzZQNUk4TUdoZUVocGQyMmlxT3VoNVduVnBabGFkOURwcHI2cVVKa3NDOGZWU25JYVBmSlJVTWtCbFpFbFBsMDduMTl5TnFF?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-9c682ee34f956beb0cc0c3bbdf952522",
+            "title": "保守分裂の可能性高まる中…来年2月の愛知県知事選挙 自民・西村選対委員長と県連幹部が対応を協議も結論持ち越し",
+            "source": "FNNプライムオンライン",
+            "published_at": "2026-12-25T07:02:21+09:00",
+            "category": "市政・行政",
+            "area": "愛知",
+            "summary": "保守分裂の可能性高まる中…来年2月の愛知県知事選挙 自民・西村選対委員長と県連幹部が対応を協議も結論持ち越し  FNNプライムオンライン",
+            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5wQXJiSUFOZ2ZaalBBRVZwbVJiR0lJdVIyTGluTlNlcWNneVVzWWpIYko4UzRWRERmcTdtUk5JTWR6UVRMTjVWSGFvZ0lQZw?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-83fdb7ea580d4d18c2fbe1499a04d7f6",
+            "title": "土砂災害防止法に基づく土砂災害警戒区域等の基礎調査の結果の公表について（2026年12月25日発表）",
             "source": "愛知県公式Webサイト",
-            "published_at": "2026-12-24T11:14:58+09:00",
+            "published_at": "2026-12-25T11:04:10+09:00",
             "category": "市政・行政",
             "area": "愛知",
-            "summary": "あいちの人口 愛知県人口動向調査結果 年報（2026年）  愛知県公式Webサイト",
-            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vSjdrY2ZTRUJwTzJxNlRZejgyQUZ2aWxXRVB3TXVxWHJYaDVPWDFIVDNtZUkybXBic3RhLWVuYzRxd1l0X0RMOXRGQThxa29NQlhiQnE1RUd2NUJXMkxoUlhnUTIxNUE?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-b44aa4db63e942a22798b8ec2badd7b0",
-            "title": "【愛知県インフルエンザ週報】学年閉鎖28校・学級閉鎖137校発生 3週連続で最多更新 患者数は前週比0.97倍で微減＜12月14日～20日の感染症情報＞（中京テレビＮＥＷＳ）",
-            "source": "Yahoo!ニュース",
-            "published_at": "2026-12-24T18:02:01+09:00",
-            "category": "市政・行政",
-            "area": "愛知",
-            "summary": "【愛知県インフルエンザ週報】学年閉鎖28校・学級閉鎖137校発生 3週連続で最多更新 患者数は前週比0.97倍で微減＜12月14日～20日の感染症情報＞（中京テレビＮＥＷＳ）  Y...",
-            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9SazNTd1p6YnZuYnJvNXYwajllNFNKSF9CZEkxOEJUSm1nYXExQjNidjZGTlBPaDhkRFl1N0VhWHZvQUg0eUNlTXZGUjBpaW1rRUh4cmVuaXNiQmNTZmhwc0xYQ2kwNXBzNmFkZWpfbFNfVXdvNWxLZDlGWlBNdEk?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-4641af3da004bf916014ce786d30a1a1",
-            "title": "令和8年愛知県人口動向調査結果（名古屋市分）「名古屋市の世帯数と人口」について｜名古屋市公式ウェブサイト",
-            "source": "名古屋市公式ウェブサイト",
-            "published_at": "2026-12-24T10:33:12+09:00",
-            "category": "市政・行政",
-            "area": "名古屋",
-            "summary": "令和8年愛知県人口動向調査結果（名古屋市分）「名古屋市の世帯数と人口」について｜名古屋市公式ウェブサイト  名古屋市公式ウェブサイト",
-            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5mRjNna2tBYVdzS0VEU2lJZ1FKVEphT0Ztb3cyZW1ZaFRibUdhTVdsVFBZZDB1TGFpcS0waTZXWXRBby1xSU9MbnBTaGRIUWdXVXNTRTdoTGFpVmJDNlU2OGJ0V2hsTXNRdmc3NWJnOA?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-1d184e9ac3463ca92cd0b26bc212f74c",
-            "title": "愛知県がジブリパーク第3期整備の基本構想を発表 「風の谷のナウシカ」の世界観表現",
-            "source": "中日新聞Web",
-            "published_at": "2026-12-24T18:38:06+09:00",
-            "category": "市政・行政",
-            "area": "愛知",
-            "summary": "愛知県がジブリパーク第3期整備の基本構想を発表 「風の谷のナウシカ」の世界観表現  中日新聞Web",
-            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE85d2o0a2tGYkx4dG14bXd0dk8xVm9sTU1CMWpuVm9iZXJtX2U3NlJlTzl3SWdNRGk1U2pGTmNfbnlDMU9DM2ZKbV8zZHRuSGUtZHV0MA?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-35459fa0d812dd0a4a291b42b3cf6efb",
-            "title": "空手の天才児、愛知県豊川市で発見 現在は脱サラしてキッチンカー",
-            "source": "オリコンニュース",
-            "published_at": "2026-12-24T19:43:00+09:00",
-            "category": "市政・行政",
-            "area": "三河",
-            "summary": "空手の天才児、愛知県豊川市で発見 現在は脱サラしてキッチンカー  オリコンニュース",
-            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBnbkEwNlFpcWVWZWFfNVprNjA3QmhIMzlZYkpaMFRoUDd4R2xDUC1zdC13aUljVmFpVmEwaHkwakZTa3BIbHJSeHBFVWlEYmdhZDBZcGN3?oc=5",
+            "summary": "土砂災害防止法に基づく土砂災害警戒区域等の基礎調査の結果の公表について（2026年12月25日発表）  愛知県公式Webサイト",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0eDI3ZGRfSTFQcURqTnczd0lLbUt4WnNudkJkQ0kzTlhKYnhnRXQ5SUc0MjhKMW5Qa2tESjhGZjNtUmhSSEFYMkQ3MlI4QndOWnNMWlJRamtzNk1iRDdSRThESDYyUDQ?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
@@ -287,48 +309,37 @@
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-a2cca259f021e661b5629df494fa34cb",
-            "title": "大学での交通安全キャンペーン",
-            "source": "愛知県公式Webサイト",
-            "published_at": "2026-12-24T18:01:06+09:00",
-            "category": "市政・行政",
-            "area": "愛知",
-            "summary": "大学での交通安全キャンペーン  愛知県公式Webサイト",
-            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeXlocU9JbHNZazVQU1NiMzZDeVNBeXFQZDBJZ2pFLXNUbElfNUtVNjVNME93b1hRdjV3NC1Id2JZTjlYRVNva20ta3FqbVJMZEFvR3ROZ1FoUFo2NGxDOUlQUlFMRmNBN09ZbnlPYmhMRnZTVUJ4U0VxLVU4cEdyLXpwVVZmVUhuZUE?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-15f1c9415b3f521ce7d506431a3d4e4a",
-            "title": "愛知県豊川市の寿司屋、なんとニコラス・ケイジ主演のハリウッド映画に関係",
-            "source": "オリコンニュース",
-            "published_at": "2026-12-24T19:34:00+09:00",
+            "id": "news-8445cfd257ed9a21a9b0944b5a21d8f8",
+            "title": "空手の天才児、愛知県豊川市で発見 現在は脱サラしてキッチンカー（オリコン）",
+            "source": "Yahoo!ニュース",
+            "published_at": "2026-12-24T19:43:26+09:00",
             "category": "市政・行政",
             "area": "三河",
-            "summary": "愛知県豊川市の寿司屋、なんとニコラス・ケイジ主演のハリウッド映画に関係  オリコンニュース",
-            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrNDBueWRqdGRBbXBrT3dUazNCNVFQT25uZ2t1cHRSWWZuXzhPdFpid0p3cjRuVU9iaTRyZ2dSNDlVRGswcmI4OFBZeE1JdE4wZVNJbGdB?oc=5",
+            "summary": "空手の天才児、愛知県豊川市で発見 現在は脱サラしてキッチンカー（オリコン）  Yahoo!ニュース",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YUUF6ZURka0R4dWo1Z0dtZEV0ZlZpYmYwRTFORV8xdUs5eFJ2a3NoRHNheG5abXhzZUY2SldhMXhCNG91UEZoR2ZDSDYzc0tHMXFyUm1iMkJsYUtxTi1rU2hsNVJQSVFoRGw3cVZkajRZNVlmZjNpODdoYnM2Xzg?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-8f6d15dc6b7fcb9768e9672048d804cb",
-            "title": "【愛知県】12/25の天気予報（FNNプライムオンライン（フジテレビ系））",
+            "id": "news-b44aa4db63e942a22798b8ec2badd7b0",
+            "title": "【愛知県インフルエンザ週報】学年閉鎖28校・学級閉鎖137校発生 3週連続で最多更新 患者数は前週比0.97倍で微減＜12月14日～20日の感染症情報＞（中京テレビＮＥＷＳ）",
             "source": "Yahoo!ニュース",
-            "published_at": "2026-12-24T19:30:48+09:00",
+            "published_at": "2026-12-24T18:02:01+09:00",
             "category": "市政・行政",
             "area": "愛知",
-            "summary": "【愛知県】12/25の天気予報（FNNプライムオンライン（フジテレビ系））  Yahoo!ニュース",
-            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYNGhTUUN3QWI2ZjNnakhXUFg2dUZPdW9PNEtnRGFFMFpfbnNOTWwwN0hFTEJrbUVrVFJQdHRKM2ZDYmEybkpVb1B0MVI0bThDVkhXY3N5TjBDS25lSGJfeGhPWFM5UExTbGtDeDdDNUIwR0NzRVprdWRXa2RjeW8?oc=5",
+            "summary": "【愛知県インフルエンザ週報】学年閉鎖28校・学級閉鎖137校発生 3週連続で最多更新 患者数は前週比0.97倍で微減＜12月14日～20日の感染症情報＞（中京テレビＮＥＷＳ）  Y...",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9SazNTd1p6YnZuYnJvNXYwajllNFNKSF9CZEkxOEJUSm1nYXExQjNidjZGTlBPaDhkRFl1N0VhWHZvQUg0eUNlTXZGUjBpaW1rRUh4cmVuaXNiQmNTZmhwc0xYQ2kwNXBzNmFkZWpfbFNfVXdvNWxLZDlGWlBNdEk?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-ab74898e0aeff9c17666f3289d652285",
-            "title": "アジア・アジアパラ大会の経緯や開催結果を検証 愛知県が初会合（読売新聞オンライン）",
-            "source": "Yahoo!ニュース",
-            "published_at": "2026-12-24T14:30:17+09:00",
-            "category": "観光・イベント",
-            "area": "愛知",
-            "summary": "アジア・アジアパラ大会の経緯や開催結果を検証 愛知県が初会合（読売新聞オンライン）  Yahoo!ニュース",
-            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4tWkx0cDE0b245a0NJWVRFeDFaVXprTUphSUtwSDRnNU5SYmplQW5tcG5VcmZDMTc0WHd0M0ZQVUk5S3dOOGhWYl9IeFctMm9zak4zQVV1eko0WVNsYTN4eWdYVlNXa2RlN0FjMDM3TGU0MjUtQWpKb1VYN2lPUFk?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?w=400&auto=format&fit=crop&q=80"
+            "id": "news-bbb7b8291f45d7019ffa8e41512a0a83",
+            "title": "名古屋(愛知県)の過去の天気(実況天気・2026年12月)",
+            "source": "tenki.jp",
+            "published_at": "2026-12-25T06:31:31+09:00",
+            "category": "市政・行政",
+            "area": "名古屋",
+            "summary": "名古屋(愛知県)の過去の天気(実況天気・2026年12月)  tenki.jp",
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9XMjZ0cXcxOUpPYnFidWJJQ2oxdm5PM3ZQNUxOVWRCZ3JJRlVIc2JUdGVyNVktZURsSEJIaHd2YnNUSjB0Ymduc0FMUzZnMXZpSVBNMVplNzhlQTBSZGc?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         }
     ]
 }
