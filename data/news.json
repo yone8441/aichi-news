@@ -1,15 +1,15 @@
 {
-    "last_updated": "2026-12-26T23:46:21+09:00",
-    "update_session": "夕刊便（17:00配信）",
+    "last_updated": "2026-12-27T10:19:05+09:00",
+    "update_session": "朝刊便（07:00配信）",
     "weather": {
         "location": "愛知県（西部・東部）",
-        "condition": "晴れ　夜のはじめ頃　くもり　所により　夜遅く　雪",
+        "condition": "晴れ　昼過ぎ　まで　時々　くもり　所により　朝　まで　雪",
         "icon": "☀️",
-        "temp_max": 7,
-        "temp_min": 0,
-        "rain_prob": "0%"
+        "temp_max": 6,
+        "temp_min": 6,
+        "rain_prob": "10%"
     },
-    "total_count": 28,
+    "total_count": 30,
     "articles": [
         {
             "id": "toyohashi-city-8e46280c79c51e333b01061384692fcc",
@@ -78,17 +78,6 @@
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-aeb9c481980507c7c385b8ad79e6069f",
-            "title": "愛知・豊橋市でスプレー暴行 名古屋模倣か",
-            "source": "テレ朝NEWS",
-            "published_at": "2026-12-26T19:26:40+09:00",
-            "category": "市政・行政",
-            "area": "豊橋",
-            "summary": "愛知・豊橋市でスプレー暴行 名古屋模倣か  テレ朝NEWS",
-            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE02YlpWQUZHZXBUTDF0QWxoZWc0WGFaZ0V6YnM0OHJRNFBCWTM4Qk8zTGFjeVZfSXdYOVV2OHMxelpYclVKVFNlYzR0R1ZsSjMzdkgyZ3NVY1NEZ1Y2Q3dUakNWMTJrQ3RMMHNlSTU0V3NkUQ?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
-        },
-        {
             "id": "news-6eadf4e074899afa8fcc71e84d6880f5",
             "title": "未明に“スプレー強盗” 2人組の男に男性襲われる 金属バットで殴られるなどし軽傷 愛知・豊橋市の駐車場 警察が強盗事件として捜査（CBCテレビ）",
             "source": "Yahoo!ニュース",
@@ -98,6 +87,17 @@
             "summary": "未明に“スプレー強盗” 2人組の男に男性襲われる 金属バットで殴られるなどし軽傷 愛知・豊橋市の駐車場 警察が強盗事件として捜査（CBCテレビ）  Yahoo!ニュース",
             "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96eGhHSGhaLXFzdEU2WV9mdVRCTFZsQVQtWFNYS3ZITlI4Y0VKSTlMT1NNb3BjbDY3aXJrT3Y2UEdFR09WN0lKb0pxS3d0NnFqa0ZyNENGbUxwMDJ4dnVSRWdjYk5MUUw3dXBmTDZoQS1EbmpDcHM4Yml2dVZfUUk?oc=5",
             "image_url": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-aeb9c481980507c7c385b8ad79e6069f",
+            "title": "愛知・豊橋市でスプレー暴行 名古屋模倣か",
+            "source": "テレ朝NEWS",
+            "published_at": "2026-12-26T19:26:40+09:00",
+            "category": "市政・行政",
+            "area": "豊橋",
+            "summary": "愛知・豊橋市でスプレー暴行 名古屋模倣か  テレ朝NEWS",
+            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE02YlpWQUZHZXBUTDF0QWxoZWc0WGFaZ0V6YnM0OHJRNFBCWTM4Qk8zTGFjeVZfSXdYOVV2OHMxelpYclVKVFNlYzR0R1ZsSjMzdkgyZ3NVY1NEZ1Y2Q3dUakNWMTJrQ3RMMHNlSTU0V3NkUQ?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
             "id": "news-44ef935b42c4aa5212da863ebd471558",
@@ -119,6 +119,17 @@
             "area": "豊橋",
             "summary": "2人組にスプレーかけられ殴られる 愛知県豊橋市で未明に男性被害、強盗か  中日新聞Web",
             "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE80SXp0OEUtRmdzU1o2UXJxX083LXRpSzlPOWhCNzVFYlJhVGJSQXpTRF9NT2RHRGplaEJwdUVGYmM0NFBPS3QtU2hUYjczeV8wYnRXbA?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-4439b13ba684dcf2db45314c4d136867",
+            "title": "豊橋市で強盗事案が発生 – 東日新聞",
+            "source": "東日新聞",
+            "published_at": "2026-12-27T00:02:13+09:00",
+            "category": "市政・行政",
+            "area": "豊橋",
+            "summary": "豊橋市で強盗事案が発生 – 東日新聞  東日新聞",
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wdGY1eV83VmNwQUJ3d1NKZFVXMFNWX092cEc2ZWVIX3VsWm1ldzNleVp5VF9FTFVqVVlhNkZxUkYtUDZWeEVndVhBeXRSYkVPOFZ3UENGclowQWxhaHc?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
@@ -144,14 +155,25 @@
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-ec564dfaaad98bd8136d91397149b407",
-            "title": "愛知県の雨雲レーダー(実況) / リアルタイムの雨雲",
-            "source": "tenki.jp",
-            "published_at": "2026-12-26T18:09:16+09:00",
+            "id": "news-53069d715d109db1a3b0f6d28508e082",
+            "title": "画像20 / 29＞「ブラックサンダー」史上初の工場見学施設が愛知県豊橋市に誕生！大人気菓子の魅力が詰まった有楽製菓の工場見学を体験してきた",
+            "source": "ウォーカープラス",
+            "published_at": "2026-12-27T04:36:21+09:00",
+            "category": "ビジネス",
+            "area": "豊橋",
+            "summary": "画像20 / 29＞「ブラックサンダー」史上初の工場見学施設が愛知県豊橋市に誕生！大人気菓子の魅力が詰まった有楽製菓の工場見学を体験してきた  ウォーカープラス",
+            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9HbmFBMjZVWTdXMENUUVM5X083Y3QySXVoeHdjWlhpaEhId1l0STRZdG1GLVZkbXpjcmVqYlRSSl9HMWtKMnNKTXRIQnROTXNRd0p0M1AwQW1CUnhWcWZ0dWZQcklBdlhmM2ZvUGFn?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-1728e85f4c66d4290ed9accb369d8666",
+            "title": "【豊橋市 廃プラ問題】",
+            "source": "選挙ドットコム",
+            "published_at": "2026-12-26T18:28:56+09:00",
             "category": "市政・行政",
             "area": "豊橋",
-            "summary": "愛知県の雨雲レーダー(実況) / リアルタイムの雨雲  tenki.jp",
-            "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5PYVJuejFxTG5sdURfd2JLWnU1QnhfWXhHZGd4QUppRXRfZVZKb1F0Q2VCS25JWGhJT0JZcFo0VTFydw?oc=5",
+            "summary": "【豊橋市 廃プラ問題】  選挙ドットコム",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB2c1YwTVRUQ3hfMGYtNmdReVg3bm9CQzlNOVAxZC1sN3FZeXZES0plUTdSSVpXWTZHREg3WXZ1SWJGV3hxTlBxeG1xYXM1TXFaTnR4VllyVDc1LWZXUmRB?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
@@ -166,25 +188,36 @@
             "image_url": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-1728e85f4c66d4290ed9accb369d8666",
-            "title": "【豊橋市 廃プラ問題】",
-            "source": "選挙ドットコム",
-            "published_at": "2026-12-26T18:28:56+09:00",
+            "id": "news-f684bcb3f1848faa98c44ec172cdf678",
+            "title": "愛知県の今日のアメダスの記録(12月26日)",
+            "source": "tenki.jp",
+            "published_at": "2026-12-26T20:19:50+09:00",
             "category": "市政・行政",
-            "area": "豊橋",
-            "summary": "【豊橋市 廃プラ問題】  選挙ドットコム",
-            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB2c1YwTVRUQ3hfMGYtNmdReVg3bm9CQzlNOVAxZC1sN3FZeXZES0plUTdSSVpXWTZHREg3WXZ1SWJGV3hxTlBxeG1xYXM1TXFaTnR4VllyVDc1LWZXUmRB?oc=5",
+            "area": "愛知",
+            "summary": "愛知県の今日のアメダスの記録(12月26日)  tenki.jp",
+            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAydElQeHdwWVdTYXpHdDg1SURoSEdfblVwTm5yN0hjcjI0eUYwc2o0dWdsalpfd3NCMXQ3NG50RGxWbE9JYU1TNEM1R3FHdw?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-b372ccb33c4ae792d62997e236a6d037",
-            "title": "愛知県知事選挙、国民民主党県連が自主投票に 大村氏と萱野氏から推薦依頼",
-            "source": "中日新聞Web",
-            "published_at": "2026-12-26T23:00:10+09:00",
+            "id": "news-5a4a4ee9416b33dd59ec97a138add303",
+            "title": "愛知県知事選で国民民主県連は「自主投票」に | 名古屋・愛知・岐阜・三重のニュース【CBC news】 | CBC web",
+            "source": "TBS NEWS DIG",
+            "published_at": "2026-12-27T07:48:00+09:00",
+            "category": "市政・行政",
+            "area": "名古屋",
+            "summary": "愛知県知事選で国民民主県連は「自主投票」に | 名古屋・愛知・岐阜・三重のニュース【CBC news】 | CBC web  TBS NEWS DIG",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oTDBRQy05SkRXNGl2dFpPTXNqeVR5UGlCWDVhckJvQXpBREYyY1BVRDBuVTloeGtmSVd0UllNQXFySFVRRi1GYzM1SHBXc2Rwd3cxbnROVmZ6QQ?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-35c3a4b4883cde0ed3f8e4bcb06d7e28",
+            "title": "愛知県知事選で国民民主県連は「自主投票」に（CBCテレビ）",
+            "source": "Yahoo!ニュース",
+            "published_at": "2026-12-27T07:53:03+09:00",
             "category": "市政・行政",
             "area": "愛知",
-            "summary": "愛知県知事選挙、国民民主党県連が自主投票に 大村氏と萱野氏から推薦依頼  中日新聞Web",
-            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE54Y3hkYnU4TzBpQ2J3aVduZnhkMXkzZ2x1SDhXUXpKZ2VyejV5ZHRTbjlQalprdTJxVVhVeWlOSm1oWVJfVWg3UmFCNi1IaWhERExJVA?oc=5",
+            "summary": "愛知県知事選で国民民主県連は「自主投票」に（CBCテレビ）  Yahoo!ニュース",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9UalkyVDhVLVVOR3BGcmlNQndvQU1qUVRFUG15VExxS2dUcERUc0FKbFE3d3hkTmp3WE5INWpES2J6S0xsMy1mMGNvaDhkSzBYTVJUWWJ3dHJLM3Bib0NKNWZMQUFaR3d5RXNxUC1ySTZQVThWQXBQdE9tdGFRN2M?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
@@ -199,91 +232,91 @@
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-28249f6620c47b6beb6f77b84e7479d9",
-            "title": "愛知でまたスプレー強盗か 男性負傷、男2人逃走",
-            "source": "Yahoo!ニュース",
-            "published_at": "2026-12-26T13:32:28+09:00",
-            "category": "一般ニュース",
-            "area": "愛知",
-            "summary": "愛知でまたスプレー強盗か 男性負傷、男2人逃走  Yahoo!ニュース",
-            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB1d1M0UkNvbWphLWJEQ0QzdzdMV3VzWUZyd3ktYm1QVFZtZGlGdUp6azFYZ1FyMmZ5V3dVVzN2cU5UYXFQUmRUb202YXRlMFhm?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-80efb5a700f57db922da2fbb1c92cef9",
-            "title": "トヨコンが「愛知県ファミリー・フレンドリー企業」奨励賞を受賞 ワーク・ライフ・バランス推進",
-            "source": "東愛知新聞",
-            "published_at": "2026-12-26T12:01:29+09:00",
-            "category": "ビジネス",
-            "area": "愛知",
-            "summary": "トヨコンが「愛知県ファミリー・フレンドリー企業」奨励賞を受賞 ワーク・ライフ・バランス推進  東愛知新聞",
-            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE95VFl5dHNyeExQVjVIVXdWTFVseWc2N3Fsb0ZpUHhyX1dhVFI3SEpWR3lOZHlIc1dGdlYyQXJTQk9jaHNfdU9kRFhadEE1R25uZDBnOURHV2pDMGNz?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-7246f7d6d2d04e8c2f2c66bc770bd5d5",
-            "title": "来年2月の愛知県知事選 萱野稔人氏が自民党県連幹部らに政策など説明 党県議団は大村知事支持で保守分裂の可能性",
-            "source": "FNNプライムオンライン",
-            "published_at": "2026-12-26T20:24:01+09:00",
-            "category": "市政・行政",
-            "area": "愛知",
-            "summary": "来年2月の愛知県知事選 萱野稔人氏が自民党県連幹部らに政策など説明 党県議団は大村知事支持で保守分裂の可能性  FNNプライムオンライン",
-            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5mVTIzM1lsWDVSYUlRYVRVSmtTWkdWNUh1QUxKbDZkWm96eVZuRjNsWUlVVE9SZk5jckFtSW11ZHVkeE1WVHhMM3ZMa0tDdw?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-73045fe0a33b3e739b972f650182d968",
-            "title": "愛知県の過去の天気(実況天気・2026年12月25日)",
-            "source": "tenki.jp",
-            "published_at": "2026-12-26T09:29:15+09:00",
-            "category": "市政・行政",
-            "area": "愛知",
-            "summary": "愛知県の過去の天気(実況天気・2026年12月25日)  tenki.jp",
-            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LS1dzYlpVejZZNkc0MExpMVhKMWJqMjg5SEZ4VVhCa1puNm1HSEhEUnY4VTh0OGdBVkJwZHdNVV9FTkpYWWxkbWYzamUxMGpVZ0hWdWVKUEFxUQ?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-c1a37e0ca0008007c202cd2fed470a41",
-            "title": "愛知県のホテル投資を市町村別ADRで読む｜名古屋市外20市町は南知多1.66万円〜一宮6,500円の3層【2026】",
+            "id": "news-d7ce395eb5649a60908f6c9c243d9b33",
+            "title": "愛知県ホテルの推定成約ADR、11月はシティ前年比−0.7%・ビジネス+2.1% — アジア競技大会後の値付け基準と1月の下げ止まりを読む",
             "source": "HotelBank",
-            "published_at": "2026-12-26T12:21:20+09:00",
+            "published_at": "2026-12-27T10:03:02+09:00",
             "category": "ビジネス",
-            "area": "名古屋",
-            "summary": "愛知県のホテル投資を市町村別ADRで読む｜名古屋市外20市町は南知多1.66万円〜一宮6,500円の3層【2026】  HotelBank",
-            "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZnBmanZYLWNudVRsR2ZyanlIa2NYaThCODhJVk9Zc3ZETEYtVHBzYWI1RVNTelMxT3RMRkxNdk4tZ0dxQ3JCSE94MjFQSGlpWlFmM3RDa2FhZnE5dkFvcDVmdmRrcUhiNHJKWU90S3hZTU9ERWhsZVBxT2E1OHdTaTFNYXFYTm5sVkdsbXZPbTQ1cXBmaFQ4NVdLXzBaN21QUGtfdF9UX3hxQjlKc1NxUHRSdkc3Z2dmaHNTUng4RUJKRVFoMEptNy1oNWNvUTlQWDUw?oc=5",
+            "area": "愛知",
+            "summary": "愛知県ホテルの推定成約ADR、11月はシティ前年比−0.7%・ビジネス+2.1% — アジア競技大会後の値付け基準と1月の下げ止まりを読む  HotelBank",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNenhuTlduZHRnSm5aYXQ1dGh1VllkSDR0ejRVUlhEeVI2dUMzQnhONEhxZkNSN1A0VGpweGRGcFk5MHVmaGNhVi1fMm5oMXpLZjdSeVhaaS1DTlZDb19jZkFPVVplcUU0LWdTNUZaN1NESWp3SkdZSVVuQ2RsVDhsSlNPQ2RIcHBiejZHNQ?oc=5",
             "image_url": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-211594322ac59674ddac86691b30f140",
-            "title": "SWR24GYM、静岡県初進出！「静岡三島店」を2027年4月上旬にオープン予定",
-            "source": "PR TIMES",
-            "published_at": "2026-12-26T17:02:00+09:00",
-            "category": "観光・イベント",
-            "area": "愛知",
-            "summary": "SWR24GYM、静岡県初進出！「静岡三島店」を2027年4月上旬にオープン予定  PR TIMES",
-            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9tT2lDdWJWVVg1OEN5ak1YNFlYTmtyZWYzcU9SeTYwRE9MTjRkYzdjY1ltSXVITGpFcUppVW1Rc2xmWDZIT3hWVF9VczQxcm1Yam55Qkd4WFNpbndpbG5LaGJXekFSQ1lUeTdR?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?w=400&auto=format&fit=crop&q=80"
+            "id": "news-807b0ffaada1c5667b3bd8aba139058e",
+            "title": "空手の天才児、愛知県豊川市で発見 現在は脱サラしてキッチンカー",
+            "source": "山陽新聞",
+            "published_at": "2026-12-27T05:26:53+09:00",
+            "category": "市政・行政",
+            "area": "三河",
+            "summary": "空手の天才児、愛知県豊川市で発見 現在は脱サラしてキッチンカー  山陽新聞",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBweVNWVEc0MWh5eDlGaW5DZ3ZQUWd5VXBxczNHRXJLUHFBLWVvYWRaSUY4X1dEdDZVMXJ3NGdjWFRjNHVCUld2eDJpcHc2WjVZZmc?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-56db5692a0ca74ce86ece0af6ca85f6f",
-            "title": "愛知でまたスプレー強盗か 帰宅途中の男性負傷、男2人が何も取らず逃走",
-            "source": "産経ニュース",
-            "published_at": "2026-12-26T11:07:31+09:00",
-            "category": "一般ニュース",
-            "area": "愛知",
-            "summary": "愛知でまたスプレー強盗か 帰宅途中の男性負傷、男2人が何も取らず逃走  産経ニュース",
-            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBYSHJPdnh4T2lfa0R2NHgyYzB6S1FNem85RnBhRmJOWXBZZUpXUTdCZkx6NlZ2VjdLY2VQYUNmTFFjNU1RaVlBUmd6QTlIdjI1QmN4XzRFZTVBMHllMHJLTEphVjM1dFpOZFEyb1o5QjNXYWExTUE?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=400&auto=format&fit=crop&q=80"
+            "id": "news-55e5efbbc608169cdd36b59ac5a3d511",
+            "title": "愛知県瀬戸市長選に落合洋文さんが出馬意向 名古屋文理大教授",
+            "source": "中日新聞Web",
+            "published_at": "2026-12-27T05:10:05+09:00",
+            "category": "市政・行政",
+            "area": "名古屋",
+            "summary": "愛知県瀬戸市長選に落合洋文さんが出馬意向 名古屋文理大教授  中日新聞Web",
+            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE11SjVtUERLWnMzcVVfakY1OGx3SEdQX21aZndVWDB5N215UUM5OHBpMVBBNzQ0UHJDeWo3S19mZi0zRmdYcjhBaGNBdG9xV1AyM0tqcA?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-f1b5f65ee4b7afc65734609ae2472f5e",
+            "id": "news-46ee8cf736a2d391256876210f8e5da1",
+            "title": "【愛知県】国の制度に先駆け実現した「妊孕性（妊よう性）温存治療費助成」",
+            "source": "選挙ドットコム",
+            "published_at": "2026-12-27T09:49:19+09:00",
+            "category": "市政・行政",
+            "area": "愛知",
+            "summary": "【愛知県】国の制度に先駆け実現した「妊孕性（妊よう性）温存治療費助成」  選挙ドットコム",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCbEJGLXh0RXZLc3B0a2I4THdHWklNQjM3aHhiVVRlNzFuYy04X0o4dUNTcjJVdF9PVGM0QlpEV0xnUURuLU96ejRQN3ZDTlB6MXRBbEVlMXVVNUtoTmZ3?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-dfe7c583365ce7df779222aaa7559274",
+            "title": "市議×県議×行政で本気の議論。豊田市発の「新しい鳥獣被害対策モデル」を目指して",
+            "source": "公明党",
+            "published_at": "2026-12-27T00:15:13+09:00",
+            "category": "市政・行政",
+            "area": "三河",
+            "summary": "市議×県議×行政で本気の議論。豊田市発の「新しい鳥獣被害対策モデル」を目指して  公明党",
+            "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNbFotTGpRalFLUUpLUElMcTlCYjd1Qkx2OHhqSV9LYl9sZ3ZVT2lBLXdUdWx6bHpQaFdaWl9hRzR6bl83a1lBbUhmQk81T1R1aDhJUkQ1b0RSSmlSMlcyS0tBODBkcDVwdUhBWEQzMjlRUVBXdVZyLTZvcWZnVnVBejRmdmNEZTdfb0x0SnMtVF90azdZbU9VTDVHS2puSHdwQlVOOTVUZXF2eGVyeEt5YXYyV2cyc0l2ZmJQVk5DMFk0NllEYWhfTTZsZzBGem1ObEtWMVhUVlJBdU5taHpMT0dSQWVhelc5Vmh6a2RaUEdIWHZyTFVmaDd4M3ZuTXY1TzctXzR1T3Zfd0NlUUpZSFVwTy1xNW9YNUhXczcxbEhnY2g4QjFVUUtBUE5FNGZPOVJlelN1dDBqcWNoaVBFcWJEMGNkb0xFcm9HYUZUYWdwU2NqaDZqZVNzTGo?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-5fd93e0893738a5017296ffd7ef4ba71",
             "title": "【愛知県】12/27の天気予報（FNNプライムオンライン（フジテレビ系））",
             "source": "Yahoo!ニュース",
-            "published_at": "2026-12-26T19:30:50+09:00",
+            "published_at": "2026-12-27T05:10:43+09:00",
             "category": "市政・行政",
             "area": "愛知",
             "summary": "【愛知県】12/27の天気予報（FNNプライムオンライン（フジテレビ系））  Yahoo!ニュース",
-            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE51YzUzVDVWOXRGalJyWDRTX1VuOUhhY1c4UFBLWW5kUHp2WlA5bkU3T18yV2lHdXliNDFSNEpFTUxhdWRTampPS1RjRVJjVVlYeS1iajdOb3N6WXRjZjBVNGd2d3V0TmZiWTFobGVMMFJPZF95LWh5NTZrYVU1WTg?oc=5",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBoWV92VWlVNjYtRnZnNkJGQk5jSEpGbThmSEl5N0tkX0hfZ1VVOFdBRzYzQ1hodEROTnJIQ29fX1RoYmZud0pTR2o1TUhnWDB6NTM1ZDVXeGVhTzB5a29XbjBremN3VkdsNTh3VzRmRmw1SWU1RVJwdEZILWs0eWs?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-ef83c1785dd5537f4ec1237220621379",
+            "title": "愛知県の過去の雨雲レーダー(2026年12月26日)",
+            "source": "tenki.jp",
+            "published_at": "2026-12-27T00:22:04+09:00",
+            "category": "市政・行政",
+            "area": "愛知",
+            "summary": "愛知県の過去の雨雲レーダー(2026年12月26日)  tenki.jp",
+            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBzeEloNEZkRjZlUjhlTHB2cEVoa1pFNkU2VURuZUczRHA0NEJuNmNzMDZXME5pcTR1RW1iMEswQlFucWtkQllNdV9vYUFIdzFsa1RfcXdoVQ?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-6684cd281171ca46238099685911efbf",
+            "title": "愛知県知事選挙について、国民民主党愛知県連は「自主投票」とすることを決定！",
+            "source": "選挙ドットコム",
+            "published_at": "2026-12-27T08:14:16+09:00",
+            "category": "市政・行政",
+            "area": "愛知",
+            "summary": "愛知県知事選挙について、国民民主党愛知県連は「自主投票」とすることを決定！  選挙ドットコム",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE54dFc1ZTNtSm1YNTUzdlFkaWducWxzbnRHVDNtaFNDWVFXXzJHUGlKSnc5eEdFa2taVDluSFVSOWMzYkg1V0ZZNUpNTzdXZzNEQTFEdU95RlpRTnV2TTQw?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
@@ -298,25 +331,14 @@
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-380c1d1991c4f0d623e7eebb81f83099",
-            "title": "愛知知事選、減税・野口氏「県民税5%減税」など81項目の政策発表 [愛知県]",
-            "source": "朝日新聞",
-            "published_at": "2026-12-26T20:00:00+09:00",
+            "id": "news-04bd5e705f568deabff3cd09540e315b",
+            "title": "前回は現職・大村知事を推薦…来年2月の愛知県知事選挙 国民民主党県連が候補者一本化せず「自主投票」を決定",
+            "source": "Yahoo!ニュース",
+            "published_at": "2026-12-26T19:15:45+09:00",
             "category": "市政・行政",
             "area": "愛知",
-            "summary": "愛知知事選、減税・野口氏「県民税5%減税」など81項目の政策発表 [愛知県]  朝日新聞",
-            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZWVUtMjJodmpzbUE0LWxFeWppU084WDRsUlZDUnRNNWFXal9RMmJkc1RVMnJTdzlrRG1vY0V3QUZOOGpoTE9fUUpNS1pMbU9pV1JuYm8zbDNrMTB2YVpSZDhWcVdGYVE?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-1b7e0afaf395b8a6455a0cef4394fbb9",
-            "title": "来年2月の愛知県知事選挙「減税日本」の野口昌一路氏が公約発表 “県民税5％減税”や“知事給与800万円”など",
-            "source": "FNNプライムオンライン",
-            "published_at": "2026-12-26T18:21:02+09:00",
-            "category": "市政・行政",
-            "area": "愛知",
-            "summary": "来年2月の愛知県知事選挙「減税日本」の野口昌一路氏が公約発表 “県民税5％減税”や“知事給与800万円”など  FNNプライムオンライン",
-            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB0cUdCSTNfSXB2czRwb1pld2hkVkN1VEp1aTFXYjZTM0g1dlNWbU9CWUdoZ3VmT0J1bG9LNU9TVzE2UEphSVZIV2hJMFI0QQ?oc=5",
+            "summary": "前回は現職・大村知事を推薦…来年2月の愛知県知事選挙 国民民主党県連が候補者一本化せず「自主投票」を決定  Yahoo!ニュース",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE03cnVJNHhFa2ppakgtUHhkNXhyS0hhdVYyQ1NNTm5RSUw0QmRtM0NhcHhDUWNHSi05aW5paDJ1U04ycnhRbFQwa2RFVmNhMm1xYUtabGZQRXBaM3I1OTZyYUhxclc1Sl9wcUpsc2NJdHBsSkd1M2Foa3g3elRXRW8?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         }
     ]
