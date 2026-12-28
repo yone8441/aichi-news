@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-28T20:05:27+09:00",
+    "last_updated": "2026-12-29T03:46:02+09:00",
     "update_session": "夕刊便（17:00配信）",
     "weather": {
         "location": "愛知県（西部・東部）",
@@ -9,7 +9,7 @@
         "temp_min": 1,
         "rain_prob": "20%"
     },
-    "total_count": 30,
+    "total_count": 20,
     "articles": [
         {
             "id": "toyohashi-city-8e46280c79c51e333b01061384692fcc",
@@ -78,105 +78,6 @@
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-b9bfed5afddcbd60be763bd73d808eee",
-            "title": "【豊橋市】12/28 最低-1℃、冷え込み、昼間はやや風がある晴れの予想【朝版】",
-            "source": "Yahoo!ニュース",
-            "published_at": "2026-12-28T05:28:56+09:00",
-            "category": "市政・行政",
-            "area": "豊橋",
-            "summary": "【豊橋市】12/28 最低-1℃、冷え込み、昼間はやや風がある晴れの予想【朝版】  Yahoo!ニュース",
-            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zb3pzRkVTaDRPVElQbHd0YXZKWkozSEx0Y05JUXFid2JoaHowNlFzOVA2b2VXYi1Ld1U1Uk5PNzhtYjJkSWZEbFl6TF9yTzM5Vm44VVhHTkV1QzBxSWJDc0wyY205VFNXaU1qVUNnX0EzTjhINWxiZlBhdFVESWc?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-53069d715d109db1a3b0f6d28508e082",
-            "title": "画像20 / 29＞「ブラックサンダー」史上初の工場見学施設が愛知県豊橋市に誕生！大人気菓子の魅力が詰まった有楽製菓の工場見学を体験してきた",
-            "source": "ウォーカープラス",
-            "published_at": "2026-12-28T15:43:05+09:00",
-            "category": "ビジネス",
-            "area": "豊橋",
-            "summary": "画像20 / 29＞「ブラックサンダー」史上初の工場見学施設が愛知県豊橋市に誕生！大人気菓子の魅力が詰まった有楽製菓の工場見学を体験してきた  ウォーカープラス",
-            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9HbmFBMjZVWTdXMENUUVM5X083Y3QySXVoeHdjWlhpaEhId1l0STRZdG1GLVZkbXpjcmVqYlRSSl9HMWtKMnNKTXRIQnROTXNRd0p0M1AwQW1CUnhWcWZ0dWZQcklBdlhmM2ZvUGFn?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-59a08b44cbe5b468073defb6a881f639",
-            "title": "【回顧2026】豊橋市 – 東日新聞",
-            "source": "東日新聞",
-            "published_at": "2026-12-28T00:01:42+09:00",
-            "category": "市政・行政",
-            "area": "豊橋",
-            "summary": "【回顧2026】豊橋市 – 東日新聞  東日新聞",
-            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAxc0s4eVo0U3JoV3JjbDdmTkFQYV92aXVKVFdrczViMGFGN01OMDVnNlgwXy1fYk1Bc2xVVExjakN6eEVObFdjQUlqUm9HdzV5RU1UeGI5bmptbmRrNUE?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-6751fec291ef1e83af077b153e5b81ba",
-            "title": "新着情報“アルファードZ”2025年式ブラック入荷しました！",
-            "source": "中古車のガリバー",
-            "published_at": "2026-12-28T17:11:42+09:00",
-            "category": "一般ニュース",
-            "area": "豊橋",
-            "summary": "新着情報“アルファードZ”2025年式ブラック入荷しました！  中古車のガリバー",
-            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZa2UyQ0xwV2ZpZ3VHZTJYd1dsbmFqVUJma3lRQ2ZLc2F5Rnhad204WE4tb2otVm9Wbk0yOXNyLXVNYTVqdC11cmp2OUFJa1hLcVlUX1FMQTZnY2dZYzBtYW9EanV5OWJaU0FiYWhHczJLNlZ1Q01XcUY2SFJnVUE?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-d1530fe5b6df0a9765b614e965c0d4ec",
-            "title": "全国カレンダーコンテストで豊橋のエクスラージが特別賞",
-            "source": "東愛知新聞",
-            "published_at": "2026-12-28T12:02:03+09:00",
-            "category": "一般ニュース",
-            "area": "豊橋",
-            "summary": "全国カレンダーコンテストで豊橋のエクスラージが特別賞  東愛知新聞",
-            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5PTVNsdjBfQXdmUzBLQlVuQlRNOTB4VHFzNHJPal9XS2ttd1o3b2R0XzBzZ3JHckdvdTVIUGw5RDVxN3V2NTMxaW9uUkZzOWRNZk53OVI2alVmRVRD?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-a17682784d8947185aa7b95cb18cbeb5",
-            "title": "羊にまつわる化石いっぱい 豊橋市で2027年1月17日まで干支の企画展",
-            "source": "中日新聞Web",
-            "published_at": "2026-12-27T05:05:00+09:00",
-            "category": "市政・行政",
-            "area": "豊橋",
-            "summary": "羊にまつわる化石いっぱい 豊橋市で2027年1月17日まで干支の企画展  中日新聞Web",
-            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Nenc3T3FVTHJKWE1Vam9tc0I4U2RjaVYyeWw2WjlGWURzeXk0R3FPWmtvdHljRGVIam9jZTJqRzJhQ0R4eXY5a0F2dVNwZ1JGNTVqRw?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-f40a0fd5331f5254fc7bb0291d8d36ae",
-            "title": "【豊橋市】東三河初の取り組み！ビジネスホテル「コンフォートホテル豊橋」で福祉避難所の開設・運営訓練を実施",
-            "source": "地域ニュースサイト号外NET",
-            "published_at": "2026-12-27T22:30:16+09:00",
-            "category": "ビジネス",
-            "area": "豊橋",
-            "summary": "【豊橋市】東三河初の取り組み！ビジネスホテル「コンフォートホテル豊橋」で福祉避難所の開設・運営訓練を実施  地域ニュースサイト号外NET",
-            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB1b00tOTJuXzhtdVpsSVM0SllmVEpKY2VXd0E0YUtlbWRUZjBSMUt5MDAtSENGUlJvOWUxZlQ1TnZxQmNISTVGZVhMMTA0Z1pTZnJySkZZazlHOHhaVjBDNmRUQzBlM3M?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-cce35c3a80a7f2b15f02544cbc77e45d",
-            "title": "かわらいらしい正月飾りの展示 江戸時代の資料を基に復元した門松も 愛知・豊橋市",
-            "source": "日テレNEWS NNN",
-            "published_at": "2026-12-27T00:44:02+09:00",
-            "category": "市政・行政",
-            "area": "豊橋",
-            "summary": "かわらいらしい正月飾りの展示 江戸時代の資料を基に復元した門松も 愛知・豊橋市  日テレNEWS NNN",
-            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNHdZVDZfaEZuVjRDZVhDeGZnUm1aWFlyVUlJR2ltZEZFbW5sUnBreW1CazFaWGZXYzlHSmVtMGJjdFRUWUc5MzV3QWhCWFdnUUNWekJXVnZyaVB4YTJNcGp1bjBQYlJRYW9rSU1iZVAwVHRoRVA0VVRmdVN5WEdzOUptbw?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-ec564dfaaad98bd8136d91397149b407",
-            "title": "愛知県の雨雲レーダー(実況) / リアルタイムの雨雲",
-            "source": "tenki.jp",
-            "published_at": "2026-12-27T12:32:25+09:00",
-            "category": "市政・行政",
-            "area": "豊橋",
-            "summary": "愛知県の雨雲レーダー(実況) / リアルタイムの雨雲  tenki.jp",
-            "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5PYVJuejFxTG5sdURfd2JLWnU1QnhfWXhHZGd4QUppRXRfZVZKb1F0Q2VCS25JWGhJT0JZcFo0VTFydw?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
-        },
-        {
             "id": "news-f684bcb3f1848faa98c44ec172cdf678",
             "title": "愛知県の今日のアメダスの記録(12月28日)",
             "source": "tenki.jp",
@@ -199,17 +100,6 @@
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-5e8bacdb7d08106abdaf7d1b3782e8de",
-            "title": "メジャー3rdシングル「ラブ！ディスコティック」発売記念リリースイベント 愛知県：イオンモール熱田 東平面駐車場 屋外特設ステージのお知らせ",
-            "source": "UNIVERSAL MUSIC JAPAN",
-            "published_at": "2026-12-28T19:21:29+09:00",
-            "category": "観光・イベント",
-            "area": "名古屋",
-            "summary": "メジャー3rdシングル「ラブ！ディスコティック」発売記念リリースイベント 愛知県：イオンモール熱田 東平面駐車場 屋外特設ステージのお知らせ  UNIVERSAL MUSIC JA...",
-            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE81UTFFWEYtOTQyZjN4TXQtcHRVcktJRFNhVXVrV0tEdmxXWW83WnlMWFpsSmdRamtaRmNQSjg0Ri1qRk8teXhIQmRmYjJ0M3RrRWFXcGlqSVpvbno1OXdFTlM1ZE1xOTdBR3Rn?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?w=400&auto=format&fit=crop&q=80"
-        },
-        {
             "id": "news-ebef0073f6828c6c9b9414ee3d4c5c67",
             "title": "愛知県の中学生と地域交流",
             "source": "岐阜県公式ホームページ",
@@ -221,25 +111,36 @@
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-387d82164666fd8303d7174b0feacd1d",
-            "title": "給食費の着服やカラ出張も・・・ 愛知県西尾市の小学校事務職員を懲戒免職（2026年12月28日掲載）｜中京テレビNEWS NNN",
-            "source": "日テレNEWS NNN",
-            "published_at": "2026-12-28T17:09:02+09:00",
-            "category": "市政・行政",
-            "area": "三河",
-            "summary": "給食費の着服やカラ出張も・・・ 愛知県西尾市の小学校事務職員を懲戒免職（2026年12月28日掲載）｜中京テレビNEWS NNN  日テレNEWS NNN",
-            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9WeERvUHpZYjRkd055WGU4Ujh1UXZ2LVZyb2lzUFNoTjNDTy1lbzgzWEp3aU5mRkRTNHVRVE41aGh1cE9hOTFfX1hqNzdGSUdwcWs0aVQ1bER4aXVEcXZzTm9KN21fUmhKQzdFVmU5bmJCcWV6RjV0UGE4aVVWc2M?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+            "id": "news-496f62230d8bd157d3a5f8645ec4ae61",
+            "title": "米アップル専門家招きアプリ開発講義と助言 愛知県が1月に無料講座（朝日新聞）",
+            "source": "Yahoo!ニュース",
+            "published_at": "2026-12-28T20:30:00+09:00",
+            "category": "ビジネス",
+            "area": "愛知",
+            "summary": "米アップル専門家招きアプリ開発講義と助言 愛知県が1月に無料講座（朝日新聞）  Yahoo!ニュース",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5yS3NFLXE5NE0yS21vLVFMdWpwbmtxQ1QzXzl1TDZ2dmNnOUNfVkdQcUZzSi1wclFZdzktMzdpRHMzb1NVOXl6Q2pOZV9ZY1N1VnN0RW83TV92ckw2VlBnbXFpUVZxamxPZTZELVdpZjVIV3dOUjZzdlU5QXoxS00?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-7605d787d7950f06920a740fbe9dce37",
-            "title": "【愛知県】12/29の天気予報（FNNプライムオンライン（フジテレビ系））",
-            "source": "Yahoo!ニュース",
-            "published_at": "2026-12-28T19:30:53+09:00",
+            "id": "news-5e8bacdb7d08106abdaf7d1b3782e8de",
+            "title": "メジャー3rdシングル「ラブ！ディスコティック」発売記念リリースイベント 愛知県：イオンモール熱田 東平面駐車場 屋外特設ステージのお知らせ",
+            "source": "UNIVERSAL MUSIC JAPAN",
+            "published_at": "2026-12-28T19:21:29+09:00",
+            "category": "観光・イベント",
+            "area": "名古屋",
+            "summary": "メジャー3rdシングル「ラブ！ディスコティック」発売記念リリースイベント 愛知県：イオンモール熱田 東平面駐車場 屋外特設ステージのお知らせ  UNIVERSAL MUSIC JA...",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE81UTFFWEYtOTQyZjN4TXQtcHRVcktJRFNhVXVrV0tEdmxXWW83WnlMWFpsSmdRamtaRmNQSjg0Ri1qRk8teXhIQmRmYjJ0M3RrRWFXcGlqSVpvbno1OXdFTlM1ZE1xOTdBR3Rn?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-15f848bee4aa16e8a1edfaa3fe1b7893",
+            "title": "愛知県半田市、未就学児から本格音楽体験…150人無料招待",
+            "source": "リセマム",
+            "published_at": "2026-12-28T13:15:03+09:00",
             "category": "市政・行政",
-            "area": "愛知",
-            "summary": "【愛知県】12/29の天気予報（FNNプライムオンライン（フジテレビ系））  Yahoo!ニュース",
-            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9iRFJLUUJNd1dvRGNKMkhyNG1MM2x0MEpDYTRlRld0NS1sTXd2VmN3T2VHdFZqZFdySmRBR19PRzZOWkljaHpmUUJRYVdkSGQ3ZC1kUlNubUMwSkx5LTJGMVdMbDhVUmw3aDJWajdDSTAyWDJ4c29idkZjN1BfRW8?oc=5",
+            "area": "尾張",
+            "summary": "愛知県半田市、未就学児から本格音楽体験…150人無料招待  リセマム",
+            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5GSnlvQnduLVMtMVNmaUVKVXpmbjhPV3JBZVpORUVSUUhfTjNiVUxpaTU3MVNKdjZPcTBnUTZnbG01MmZyN04zenc3czN5MnlzYWJQN2tocGZaSW5u?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
@@ -254,25 +155,36 @@
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-15f848bee4aa16e8a1edfaa3fe1b7893",
-            "title": "愛知県半田市、未就学児から本格音楽体験…150人無料招待",
-            "source": "リセマム",
-            "published_at": "2026-12-28T13:15:03+09:00",
+            "id": "news-c971e62332a02c1e217d0b63b617231d",
+            "title": "グリーンランド ―地球最後の希望― 常滑(愛知県)の上映映画館・上映スケジュール",
+            "source": "MOVIE WALKER PRESS",
+            "published_at": "2026-12-28T23:51:06+09:00",
             "category": "市政・行政",
             "area": "尾張",
-            "summary": "愛知県半田市、未就学児から本格音楽体験…150人無料招待  リセマム",
-            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5GSnlvQnduLVMtMVNmaUVKVXpmbjhPV3JBZVpORUVSUUhfTjNiVUxpaTU3MVNKdjZPcTBnUTZnbG01MmZyN04zenc3czN5MnlzYWJQN2tocGZaSW5u?oc=5",
+            "summary": "グリーンランド ―地球最後の希望― 常滑(愛知県)の上映映画館・上映スケジュール  MOVIE WALKER PRESS",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE92d0JMNHhqYjRVWWp5XzJ2T0VUcDRXNHZQTHNrMno0X1ZOdjNKQ0FLTXdpdmdWa0lGNkhXOUsyalhmNWdyYTFEbGtQSnQ3YnBIY2RFMTBtRV9waDY4ZGRUSQ?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-b83d46c1f2d9ed7ddba8c0ad81da8d1e",
-            "title": "【愛知県】ナウシカの世界観表現、ジブリパーク第3期構想",
+            "id": "news-79ad3ba137d0edf3f146e0d871c78bca",
+            "title": "愛知・長久手市のジブリパーク、「風の谷のナウシカ」表現の屋内施設整備",
             "source": "建設通信新聞Digital",
-            "published_at": "2026-12-28T16:05:24+09:00",
+            "published_at": "2026-12-28T21:44:43+09:00",
+            "category": "一般ニュース",
+            "area": "尾張",
+            "summary": "愛知・長久手市のジブリパーク、「風の谷のナウシカ」表現の屋内施設整備  建設通信新聞Digital",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jRWtDUUhXSXpSTUdsYjM5cEtKSEVfTTd2eTZxSkJEbjlTN0dEZUlBeHNxX2NSREJhdGZaY1VMcC1tVzdsTTBIREVvclk5ODkwcE41SDZB?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-c8fef33c85221dc2a938f95dbf3b1605",
+            "title": "給食費の着服などで2000万円以上を不正に受け取る…小学校の事務職員を懲戒免職 愛知県",
+            "source": "名古屋テレビ【メ～テレ】",
+            "published_at": "2026-12-28T14:45:00+09:00",
             "category": "市政・行政",
-            "area": "愛知",
-            "summary": "【愛知県】ナウシカの世界観表現、ジブリパーク第3期構想  建設通信新聞Digital",
-            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE80MXVrWHFiUE1MX2x4ZVQ3NVM1MGx5MWV4U0xTdGxnMWltcF9VeEE2U3hMRVRjVVN1T1E1NWJ6NTBTMXZKNUlpMlMwLWN2ZG9TVDRqeGNoZw?oc=5",
+            "area": "名古屋",
+            "summary": "給食費の着服などで2000万円以上を不正に受け取る…小学校の事務職員を懲戒免職 愛知県  名古屋テレビ【メ～テレ】",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8tN1ZDUnNZOXNQR1lRTS1wVHFXdWVQSGl2ZEpSdnBPLW5pUDVSd0h5aFd3LU5aQ0RtLVE5Tkd1UnhHbjl0RmFZX25YZ2pVUXVkMlHSAWRBVV95cUxNRUxhWGV3QTQwY0tWQ3UzSmNSZXE0SDU5R2w1a2pWRXlLcDZIa3JQZHd6MWYtdi1CLVpid3B6UlZWM2E4QzRIRHpWX3h2bUlUWlRWNEJMTkh6NWdHYmZCcXN3S1dy?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
@@ -287,59 +199,37 @@
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-14042e7cd2a97f6bd662d0c735ff745c",
-            "title": "年末年始スペシャルキャンペーン開催！「りそなグループ B.LEAGUE ALL-STAR GAME WEEKEND 2027 IN AICHI-NAGOYA」の観戦チケットをプレゼント",
-            "source": "www.bleague.jp",
-            "published_at": "2026-12-28T17:43:25+09:00",
-            "category": "観光・イベント",
-            "area": "愛知",
-            "summary": "年末年始スペシャルキャンペーン開催！「りそなグループ B.LEAGUE ALL-STAR GAME WEEKEND 2027 IN AICHI-NAGOYA」の観戦チケットをプレゼ...",
-            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9fdUdnMHdickw2aWlFZnJlQjdJaDFqaXZodnM4dVp0eUVRT2c2dEo1QndhaVRmM2ZSR2tySmZqbkFfenJFekVwMjN1WXBXN0docURKS2Y3VVgtMlRpRi12WlpR?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-bf59350164a57178f9f39ec3596c3d45",
-            "title": "愛知県／ジブリパーク第３期構想の概要公表／２７年度に技術協力者選定",
-            "source": "日刊建設工業新聞",
-            "published_at": "2026-12-28T06:03:17+09:00",
-            "category": "市政・行政",
-            "area": "愛知",
-            "summary": "愛知県／ジブリパーク第３期構想の概要公表／２７年度に技術協力者選定  日刊建設工業新聞",
-            "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBTaGpBYVEzeHp5SXdieEY2bFJhTTB4MDA5TU1FVVNad1lDRDFkbWJZTE1KZVFyRnpQQlBJdklQUnBWMmVuVmNr?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-ce55351a5a1ffd1888dc09ebfc931d66",
-            "title": "給食費など約2400万円を着服・不正受給 小学校事務職員を懲戒免職 株式運用に充てる 愛知・西尾市（CBCテレビ）",
-            "source": "Yahoo!ニュース",
-            "published_at": "2026-12-28T14:26:14+09:00",
-            "category": "ビジネス",
-            "area": "三河",
-            "summary": "給食費など約2400万円を着服・不正受給 小学校事務職員を懲戒免職 株式運用に充てる 愛知・西尾市（CBCテレビ）  Yahoo!ニュース",
-            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pbzZQMy1vOHVvVnFrdlp6TXljb0tOMFpaZzlkR2d1dnNPdDhaUzdiYmh1TnI4OWJscEZRa2I2bGZIV3ZmMWZ2ci00cHBlVE1IendMd2pSSG8zMmN0cmZHQ01qMTg4TjRvNUM0dXpidm55b2tONXRMQ0VteWFSdEk?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-85c0a17c8a722acf0e18dcc59574dfe1",
-            "title": "新城(愛知県)の過去のアメダス(2026年12月27日)",
+            "id": "news-06326d177ba4c093bbf39c0953ba10c3",
+            "title": "愛知県の過去の雨雲レーダー(2026年12月28日)",
             "source": "tenki.jp",
-            "published_at": "2026-12-28T15:30:12+09:00",
+            "published_at": "2026-12-29T00:22:03+09:00",
             "category": "市政・行政",
-            "area": "三河",
-            "summary": "新城(愛知県)の過去のアメダス(2026年12月27日)  tenki.jp",
-            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qM2s2cXlNSnA2S1ktbkFpUXhfQ0lDcTVKQkZnNGpaMEJZN2c5VTZZMnlDY3p5OWRGSnpLTWN0ZmVXZktYMzVGcmltcmNsVTlVNVJVODJwZ045NmxMSDczOS1kck5HZw?oc=5",
+            "area": "愛知",
+            "summary": "愛知県の過去の雨雲レーダー(2026年12月28日)  tenki.jp",
+            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9TV0hBYVI3Vkp3X0dkSEl3MTY3VXFxaGdpaVIxOGdxRjZsZGN5bnY4a3VjeWJCMHB1d2EwMnd3cDloVkJDcEh0WENwUjVVb2lQVHYtZENfbw?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-3f46d0797166773bf40de91851672b12",
-            "title": "「りそなグループ B.LEAGUE ALL-STAR GAME WEEKEND 2027 IN AICHI-NAGOYA B祭 FAN ZONE」選手出演情報ならびに「B祭 FAN ZONE STAGE supported by サントリージン翠（SUI）」ステージイベント内容のお知らせ",
-            "source": "www.bleague.jp",
-            "published_at": "2026-12-28T15:47:10+09:00",
-            "category": "観光・イベント",
+            "id": "news-7605d787d7950f06920a740fbe9dce37",
+            "title": "【愛知県】12/29の天気予報（FNNプライムオンライン（フジテレビ系））",
+            "source": "Yahoo!ニュース",
+            "published_at": "2026-12-28T19:30:53+09:00",
+            "category": "市政・行政",
             "area": "愛知",
-            "summary": "「りそなグループ B.LEAGUE ALL-STAR GAME WEEKEND 2027 IN AICHI-NAGOYA B祭 FAN ZONE」選手出演情報ならびに「B祭 FAN...",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52OHg2Slpmc0ZXZnptSnMxbmcxc3ZrZ085M1FFbHZHTERrQXc1UXc1TTB6SkRSVV9fTGd4VjkwTFFyNDJRYVI3MWd3NzRUdVlheG56b0d4WWllTXc?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?w=400&auto=format&fit=crop&q=80"
+            "summary": "【愛知県】12/29の天気予報（FNNプライムオンライン（フジテレビ系））  Yahoo!ニュース",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9iRFJLUUJNd1dvRGNKMkhyNG1MM2x0MEpDYTRlRld0NS1sTXd2VmN3T2VHdFZqZFdySmRBR19PRzZOWkljaHpmUUJRYVdkSGQ3ZC1kUlNubUMwSkx5LTJGMVdMbDhVUmw3aDJWajdDSTAyWDJ4c29idkZjN1BfRW8?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-8afdf143c8984d51cb9c8d40f63b67cc",
+            "title": "愛知県の雨雲レーダー(過去)",
+            "source": "tenki.jp",
+            "published_at": "2026-12-28T20:05:28+09:00",
+            "category": "市政・行政",
+            "area": "愛知",
+            "summary": "愛知県の雨雲レーダー(過去)  tenki.jp",
+            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5pbjJxV2FNdFE5akcyUUJqQlhDVEdJVDdNMnBfNGFod2p2MXhJeEJFdUsyU1YybnJzS0Q1ZlRTdjZfWEFFNFNOWnRwMG5DUQ?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         }
     ]
 }
