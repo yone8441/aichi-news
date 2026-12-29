@@ -1,15 +1,15 @@
 {
-    "last_updated": "2026-12-29T13:10:04+09:00",
-    "update_session": "昼刊便（12:00配信）",
+    "last_updated": "2026-12-29T19:41:31+09:00",
+    "update_session": "夕刊便（17:00配信）",
     "weather": {
         "location": "愛知県（西部・東部）",
-        "condition": "くもり　時々　晴れ　所により　夜のはじめ頃　まで　雨　で　雷を伴う",
+        "condition": "くもり　夜のはじめ頃　晴れ　所により　雨　で　雷を伴う",
         "icon": "🌧️",
         "temp_max": 10,
-        "temp_min": 10,
+        "temp_min": 2,
         "rain_prob": "0%"
     },
-    "total_count": 26,
+    "total_count": 27,
     "articles": [
         {
             "id": "toyohashi-city-8e46280c79c51e333b01061384692fcc",
@@ -78,26 +78,26 @@
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-13eeb541cb9ac6a20788e3da3e96371e",
-            "title": "「女性殺害し埋めた」供述 遺棄容疑で男逮捕へ 愛知の山で遺体発見",
+            "id": "news-cfe9023fe7ebe06ca0abb738aca28e87",
+            "title": "愛知の山中に女性とみられる遺体 男性を死体遺棄容疑で逮捕へ（毎日新聞）",
             "source": "Yahoo!ニュース",
-            "published_at": "2026-12-29T07:51:43+09:00",
+            "published_at": "2026-12-29T12:42:21+09:00",
             "category": "社会",
             "area": "豊橋",
-            "summary": "「女性殺害し埋めた」供述 遺棄容疑で男逮捕へ 愛知の山で遺体発見  Yahoo!ニュース",
-            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Fa0NRalF2YU5reDJXY0UyVGpIQjAzNVpSZjBCWGpBdXBENUtleVJydFQ5U3dIbnZSOXRXb29xdlVhUGNBV3RyN1I2dVBqdDVi?oc=5",
+            "summary": "愛知の山中に女性とみられる遺体 男性を死体遺棄容疑で逮捕へ（毎日新聞）  Yahoo!ニュース",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1vdlJac2JVeWU5QlNpazZxbXlCNUpHM3FfZW1mcmJSMG5maHZZeXNVYXp4U2xXRjZsc3A4NGlaM3RZTVJDcEFLeWFNOTNobXBPU1NzTUFiSS1XRDYwSVVWdnNNdG1nY0M4TUI1cEw5UE1RNk1NbDJZZDhRNjNoZ0E?oc=5",
             "image_url": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-e53b314751da593b8ea6cfc8e7df3c74",
-            "title": "偏見を持たず自分の目で見て次世代へ交流のバトンを 豊橋地区日本中国友好協会設立40周年の節目に",
-            "source": "東愛知新聞",
-            "published_at": "2026-12-29T10:39:40+09:00",
-            "category": "一般ニュース",
+            "id": "news-d5f8cf2a2a0a52f3dfda0eceb4559ae2",
+            "title": "「女性殺害し埋めた」供述 遺棄容疑で男逮捕へ 愛知の山で遺体発見 [愛知県]",
+            "source": "朝日新聞",
+            "published_at": "2026-12-29T05:00:00+09:00",
+            "category": "社会",
             "area": "豊橋",
-            "summary": "偏見を持たず自分の目で見て次世代へ交流のバトンを 豊橋地区日本中国友好協会設立40周年の節目に  東愛知新聞",
-            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE53Tzg5S3k5UUdsbTVjeTlwYzk2N19LazlPQVlDVHRrNkJWdUpNV2Mxcjh6Wnl1c3FzYnRtWC1ILXZqczVXdEcyRkRKbjJTVkhNSkN4SEpWSGFnNTJN?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=400&auto=format&fit=crop&q=80"
+            "summary": "「女性殺害し埋めた」供述 遺棄容疑で男逮捕へ 愛知の山で遺体発見 [愛知県]  朝日新聞",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zT0k3TnB2S3BheGFSVXV6dWFCQlB4VTBOZ0NOMlBOdWJOZlhYV2xKUlAya0dvTlM5WkxjVkJrVnFqblp4MGQtTmZMZkxCNnNOSlpPeG9SVDJRM0c0MlR1NFlrQWRNMkE?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=400&auto=format&fit=crop&q=80"
         },
         {
             "id": "news-64dce8188a5ffd35f5d7314351d15468",
@@ -111,32 +111,10 @@
             "image_url": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-59a08b44cbe5b468073defb6a881f639",
-            "title": "【回顧2026】豊橋市 – 東日新聞",
-            "source": "東日新聞",
-            "published_at": "2026-12-28T00:01:42+09:00",
-            "category": "市政・行政",
-            "area": "豊橋",
-            "summary": "【回顧2026】豊橋市 – 東日新聞  東日新聞",
-            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAxc0s4eVo0U3JoV3JjbDdmTkFQYV92aXVKVFdrczViMGFGN01OMDVnNlgwXy1fYk1Bc2xVVExjakN6eEVObFdjQUlqUm9HdzV5RU1UeGI5bmptbmRrNUE?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-8afdf143c8984d51cb9c8d40f63b67cc",
-            "title": "愛知県の雨雲レーダー(過去)",
-            "source": "tenki.jp",
-            "published_at": "2026-12-28T20:05:28+09:00",
-            "category": "市政・行政",
-            "area": "豊橋",
-            "summary": "愛知県の雨雲レーダー(過去)  tenki.jp",
-            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5pbjJxV2FNdFE5akcyUUJqQlhDVEdJVDdNMnBfNGFod2p2MXhJeEJFdUsyU1YybnJzS0Q1ZlRTdjZfWEFFNFNOWnRwMG5DUQ?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
-        },
-        {
             "id": "news-53069d715d109db1a3b0f6d28508e082",
             "title": "画像20 / 29＞「ブラックサンダー」史上初の工場見学施設が愛知県豊橋市に誕生！大人気菓子の魅力が詰まった有楽製菓の工場見学を体験してきた",
             "source": "ウォーカープラス",
-            "published_at": "2026-12-28T15:43:05+09:00",
+            "published_at": "2026-12-29T16:40:37+09:00",
             "category": "ビジネス",
             "area": "豊橋",
             "summary": "画像20 / 29＞「ブラックサンダー」史上初の工場見学施設が愛知県豊橋市に誕生！大人気菓子の魅力が詰まった有楽製菓の工場見学を体験してきた  ウォーカープラス",
@@ -147,7 +125,7 @@
             "id": "news-c8d5fea509b9a3b0c30e63eebf58635b",
             "title": "豊橋の安久美神戸神明社で干支の絵馬付き破魔矢づくり 額殿では鬼と天狗面の展示も始まる",
             "source": "東愛知新聞",
-            "published_at": "2026-12-29T12:02:29+09:00",
+            "published_at": "2026-12-29T16:51:50+09:00",
             "category": "一般ニュース",
             "area": "豊橋",
             "summary": "豊橋の安久美神戸神明社で干支の絵馬付き破魔矢づくり 額殿では鬼と天狗面の展示も始まる  東愛知新聞",
@@ -155,36 +133,91 @@
             "image_url": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-3a4d8cb88b7cf6cdb74510e8e85d2b73",
-            "title": "「めちゃくちゃ美味しい」で年を越そう！豊橋魚市場のヤマツ水産卸「歳末お客様感謝デー」12月31日まで開催中 マグロもカニも飛騨牛も、すべて市場価格で大放出",
-            "source": "イザ！",
-            "published_at": "2026-12-29T07:29:58+09:00",
-            "category": "観光・イベント",
+            "id": "news-13a409f074b806e324022fa69855e22d",
+            "title": "【豊橋市】年末年始（2026年〜2027年）の救急・夜間診療まとめ。発熱相談コールセンターや休日夜間急病診療所の利用方法を確認しておきましょう",
+            "source": "地域ニュースサイト号外NET",
+            "published_at": "2026-12-29T18:00:03+09:00",
+            "category": "市政・行政",
             "area": "豊橋",
-            "summary": "「めちゃくちゃ美味しい」で年を越そう！豊橋魚市場のヤマツ水産卸「歳末お客様感謝デー」12月31日まで開催中 マグロもカニも飛騨牛も、すべて市場価格で大放出  イザ！",
-            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1nbXQwRzJPT2JUaGc0STFmMlE0NjdBZVA2TlltY2djS25JWFZKdTc4cGRJaFdlRTFpa0o1aUdnVG9zcWRoUXdQRHVEcGFXcmRBblJNamRZUG5sV2Y5SHFrVTJabkdTMEpiVG9UTVp4XzFTbDRKNk5VY0VB?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1533105079780-92b9be482077?w=400&auto=format&fit=crop&q=80"
+            "summary": "【豊橋市】年末年始（2026年〜2027年）の救急・夜間診療まとめ。発熱相談コールセンターや休日夜間急病診療所の利用方法を確認しておきましょう  地域ニュースサイト号外NET",
+            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5FYTNiXzVLaFZISmxjZktRaElJTFlZd1VqZTRZWjRzOUgzdkFGLWl0QUhfdXhpTHluQVVYRzNBQzVLVXRaWHM3cEgzUm9QX0lBcWdMY3B5X1dfNEpBNWlVYVVDNUtVd0d2cHBwRXVObzdKZUk?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-6751fec291ef1e83af077b153e5b81ba",
-            "title": "新着情報“アルファードZ”2025年式ブラック入荷しました！",
-            "source": "中古車のガリバー",
-            "published_at": "2026-12-28T17:11:42+09:00",
-            "category": "一般ニュース",
+            "id": "news-9e995ca654b24e69991b20e6406c89ce",
+            "title": "愛知・岡崎市の山中に“女性遺体”交際相手とみられる男を逮捕へ（2026年12月28日掲載）｜日テレNEWS NNN",
+            "source": "日テレNEWS NNN",
+            "published_at": "2026-12-29T12:21:03+09:00",
+            "category": "社会",
             "area": "豊橋",
-            "summary": "新着情報“アルファードZ”2025年式ブラック入荷しました！  中古車のガリバー",
-            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZa2UyQ0xwV2ZpZ3VHZTJYd1dsbmFqVUJma3lRQ2ZLc2F5Rnhad204WE4tb2otVm9Wbk0yOXNyLXVNYTVqdC11cmp2OUFJa1hLcVlUX1FMQTZnY2dZYzBtYW9EanV5OWJaU0FiYWhHczJLNlZ1Q01XcUY2SFJnVUE?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=400&auto=format&fit=crop&q=80"
+            "summary": "愛知・岡崎市の山中に“女性遺体”交際相手とみられる男を逮捕へ（2026年12月28日掲載）｜日テレNEWS NNN  日テレNEWS NNN",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBubm1zLTIta0NTbnR4UmF4bVpTRHowcDZKcHhhYXFyR2ptZXo3OFJYWVZxclh6dlUtV3NEaWFiOURCZjJITGRvaGpJb29pajltX1NqeTE5SDFjVURFSmNHbno1aEpYS3hTZDZ2eW1BV01LMkE3YzUyVThHNWQ?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-810baa7874625069bf870d274643d6f2",
-            "title": "愛知県の過去のアメダス実況(2026年12月28日)(気温)",
+            "id": "news-c79760400451697d385fe9b1d777c643",
+            "title": "愛知・豊橋市でスプレー暴行 名古屋模倣か - 最新の社会ニュース【随時更新】 (ニュース) | 無料動画・見逃し配信を見るなら",
+            "source": "ABEMA",
+            "published_at": "2026-12-29T17:58:55+09:00",
+            "category": "市政・行政",
+            "area": "豊橋",
+            "summary": "愛知・豊橋市でスプレー暴行 名古屋模倣か - 最新の社会ニュース【随時更新】 (ニュース) | 無料動画・見逃し配信を見るなら  ABEMA",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HY1hWekExaFgwYU1nZUJENkFlZUlBaDRNVm9NdnkyZ2k2Y29JdVlmRVozSXRPY01IOUxxTWRkNVlJRUhUTDk5NGtTVGppMjVKekZOT3dXTEwybE0?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-59a08b44cbe5b468073defb6a881f639",
+            "title": "【回顧2026】豊橋市",
+            "source": "東日新聞",
+            "published_at": "2026-12-28T00:01:42+09:00",
+            "category": "市政・行政",
+            "area": "豊橋",
+            "summary": "【回顧2026】豊橋市  東日新聞",
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAxc0s4eVo0U3JoV3JjbDdmTkFQYV92aXVKVFdrczViMGFGN01OMDVnNlgwXy1fYk1Bc2xVVExjakN6eEVObFdjQUlqUm9HdzV5RU1UeGI5bmptbmRrNUE?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-f684bcb3f1848faa98c44ec172cdf678",
+            "title": "愛知県の今日のアメダスの記録(12月29日)",
             "source": "tenki.jp",
-            "published_at": "2026-12-29T06:30:10+09:00",
+            "published_at": "2026-12-29T14:50:37+09:00",
             "category": "市政・行政",
             "area": "愛知",
-            "summary": "愛知県の過去のアメダス実況(2026年12月28日)(気温)  tenki.jp",
-            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBncmprcXppN2hibkh2MGJIM3p1UEpveTVLc2xlZC05YTAxek1YdjZ2OWRMdUZCQkxCS0syNExJSXNITW1sTmk4VjhYTnk3b0xKNXVmaVJOU1U?oc=5",
+            "summary": "愛知県の今日のアメダスの記録(12月29日)  tenki.jp",
+            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAydElQeHdwWVdTYXpHdDg1SURoSEdfblVwTm5yN0hjcjI0eUYwc2o0dWdsalpfd3NCMXQ3NG50RGxWbE9JYU1TNEM1R3FHdw?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-c2e1ff4f725943dba82af258d4a376e1",
+            "title": "「女性を殺害し埋めた」と供述の男を死体遺棄の疑いで逮捕へ 愛知県岡崎市の山中で遺体発見 （メ〜テレ（名古屋テレビ））",
+            "source": "Yahoo!ニュース",
+            "published_at": "2026-12-29T12:12:01+09:00",
+            "category": "社会",
+            "area": "名古屋",
+            "summary": "「女性を殺害し埋めた」と供述の男を死体遺棄の疑いで逮捕へ 愛知県岡崎市の山中で遺体発見 （メ〜テレ（名古屋テレビ））  Yahoo!ニュース",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TV0ZvTUo3WkEzU2dCMnZ0OVdCSThFaHEyM2FVeHJzYVl5c2RoWVdveTRiS3AxQzR2ZmYybGg4UGtta3RSQWtDalZfbzBrSHdmQ2RWai15MmxHZnI5WjlieDdvMDFqbEJ6dmxrMGR0cnF0OW5tRUEzcE1ZenI4ek0?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-0d61bdf3bee729b1499606faae7c6ae4",
+            "title": "【6458】奥 八十八（おく）【愛知県】",
+            "source": "47NEWS",
+            "published_at": "2026-12-29T15:56:10+09:00",
+            "category": "市政・行政",
+            "area": "愛知",
+            "summary": "【6458】奥 八十八（おく）【愛知県】  47NEWS",
+            "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1OSUJQWHRrWjh0T2tJbEV3N0hCc045RkFyRE9RUDlGZjFmN3NtX0FQd0l0dGN5ZkRKVERjQWNCVXVKYUNnaC1HOV9qbw?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-7095c435c432ec002b2591abbf479f69",
+            "title": "【全国高校サッカー選手権大会】長崎総合科学大学附属高校 豊川（愛知県代表）に２－０で勝利！",
+            "source": "TBS NEWS DIG",
+            "published_at": "2026-12-29T17:53:00+09:00",
+            "category": "市政・行政",
+            "area": "三河",
+            "summary": "【全国高校サッカー選手権大会】長崎総合科学大学附属高校 豊川（愛知県代表）に２－０で勝利！  TBS NEWS DIG",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Eb21NRkVjZjBvRUNnc2VkandmaGd3OFBhaDc4bnYtbjV6SG9LWDFFb0ZYMEswTW9WWlJRUG5vQkVtYWd2UWljZnBWWVlBbmFBcXlVQjlDRThFUQ?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
@@ -199,6 +232,17 @@
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
+            "id": "news-30cdf8395dd84e30633ece97f7865e91",
+            "title": "山中に20代女性の遺体を遺棄か 交際相手の40歳男を逮捕へ 愛知県岡崎市",
+            "source": "産経ニュース",
+            "published_at": "2026-12-29T12:25:12+09:00",
+            "category": "社会",
+            "area": "三河",
+            "summary": "山中に20代女性の遺体を遺棄か 交際相手の40歳男を逮捕へ 愛知県岡崎市  産経ニュース",
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54ZUZhak9IakVhLUZxM0xzVTk3aFU2Q2N5dTlVTWFnaFo4bnlJN25aNUxTcWhHV2ZyY0F6RVA4MGxEbE1HcnVrSVFuTGZtSzViUGI1VWw1dVNXbXVmR250M3piWGsxcW00OWhnRGd0Rldqd2J4VXc?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=400&auto=format&fit=crop&q=80"
+        },
+        {
             "id": "news-2a35a6346740460d88b7cc1f913659c9",
             "title": "知事からのメッセージ（2026年12月28日）",
             "source": "愛知県公式Webサイト",
@@ -210,26 +254,15 @@
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-e0bb22425445ff401e9413a90e856870",
-            "title": "「女性を殺害し埋めた」と供述の男を死体遺棄の疑いで逮捕へ　愛知県岡崎市の山中で遺体発見",
-            "source": "名古屋テレビ【メ～テレ】",
-            "published_at": "2026-12-29T12:13:00+09:00",
-            "category": "社会",
-            "area": "名古屋",
-            "summary": "「女性を殺害し埋めた」と供述の男を死体遺棄の疑いで逮捕へ　愛知県岡崎市の山中で遺体発見　  名古屋テレビ【メ～テレ】",
-            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFByVWNhQkZqUHlnZHJqTVhHNTREM0M4dlJ4Tk16VGFTLXpBc1g4VjJhdHVjeHM4UFZCc2pCYXlaMG53enBEUFotVVh5bm9xY2VZWlHSAWRBVV95cUxQdlVOX25rT0xZeXpUYk5TblhvUF9ucWdQRmI5Q1owY3FydzBqOWNwdElsZXJoMElkNFIyVUNqNDRjbW9iWDhod0RJQTN1YUxrOXROSDRPLUpaZHA3QzMtNW1QcXV4?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-3933db5d32ca785bb15278fcf0ec84bb",
-            "title": "「女性を殺害し、遺体を埋めた」 恐喝未遂容疑で逮捕の男（40）を死体遺棄容疑で再逮捕へ 愛知・岡崎市の山中から女性の遺体",
-            "source": "Yahoo!ニュース",
-            "published_at": "2026-12-29T11:17:13+09:00",
-            "category": "社会",
-            "area": "三河",
-            "summary": "「女性を殺害し、遺体を埋めた」 恐喝未遂容疑で逮捕の男（40）を死体遺棄容疑で再逮捕へ 愛知・岡崎市の山中から女性の遺体  Yahoo!ニュース",
-            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xV3NlUVQyS291bEJlSXFSRm5OUzhLX0lTVEdfdDMzX1RTOVNkdFlVbS1MRWZ3QzVSTE9NZG5HaW9wVnVORVR2WW1lbjloOHdJNENRTlRqRHkwYkpnUVNnVzJfdHpPWTRjRFRLdHZHTU9INUx4MGdfRmw0NGhqQkE?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=400&auto=format&fit=crop&q=80"
+            "id": "news-1070934167f3784f4e1bc1a21692000a",
+            "title": "【愛知県】12/30の天気予報",
+            "source": "FNNプライムオンライン",
+            "published_at": "2026-12-29T19:30:00+09:00",
+            "category": "市政・行政",
+            "area": "愛知",
+            "summary": "【愛知県】12/30の天気予報  FNNプライムオンライン",
+            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBHcV9SYzNPWm5oWElteEdVUkVicXJmVVUzalIyblJqNFk0NWVOTC1wbF9mRDRESEFpaEs2MHdfbGZXVGtJYTl3ZzJwdEczUQ?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
             "id": "news-e2132d7acddd26aa584845d6af51dc13",
@@ -243,58 +276,36 @@
             "image_url": "https://images.unsplash.com/photo-1517649763962-0c623266ddc0?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-c96f10743ce929140c52e990b6014fb0",
-            "title": "愛知県の小学校職員が総務事務システムに架空登録、旅費約624万円を不正受給 着服など総額約2,431万円",
-            "source": "合同会社ロケットボーイズ",
-            "published_at": "2026-12-29T09:00:00+09:00",
+            "id": "news-790df3228c0558baeb8180a6018a3800",
+            "title": "愛知県の過去のアメダス実況(2026年12月28日)(降水量)",
+            "source": "tenki.jp",
+            "published_at": "2026-12-29T12:30:11+09:00",
             "category": "市政・行政",
             "area": "愛知",
-            "summary": "愛知県の小学校職員が総務事務システムに架空登録、旅費約624万円を不正受給 着服など総額約2,431万円  合同会社ロケットボーイズ",
-            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNb2h1Tm82NkdqcS1PNkRJYUJ5aFZqeU5udmpZdkFSZm5uWDlLeTFMMWtPVXJkLU1qOXNfQzlzeXdJdWdMcV9pNGgtM1BibVFfazBzcDBUYW90ZmhDTVJqUmtQVWtJQ3RIdU5DRGJnX1MzNXZHMlY2cEdFRnc3RHJwUW5QTldqYjg0YXAwQ0ZtZFFReVlHbThzMllUVGxqZkUwZTdXcmxJUF9tUQ?oc=5",
+            "summary": "愛知県の過去のアメダス実況(2026年12月28日)(降水量)  tenki.jp",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE96bFB0cVdXdEc4bmFoOFBrZzdlMkJKRmhKM3ZvUWsyaXpCeV9ZR1dMbE0zMWFpTjU1VnotTkJJdTI1NXZCdE1kdHFTYnBqOVRrblBfMDlORVhBdDBqa1ZGblh6SjNVR1k?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-79ad3ba137d0edf3f146e0d871c78bca",
-            "title": "愛知・長久手市のジブリパーク、「風の谷のナウシカ」表現の屋内施設整備",
-            "source": "建設通信新聞Digital",
-            "published_at": "2026-12-29T10:21:33+09:00",
-            "category": "一般ニュース",
-            "area": "尾張",
-            "summary": "愛知・長久手市のジブリパーク、「風の谷のナウシカ」表現の屋内施設整備  建設通信新聞Digital",
-            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jRWtDUUhXSXpSTUdsYjM5cEtKSEVfTTd2eTZxSkJEbjlTN0dEZUlBeHNxX2NSREJhdGZaY1VMcC1tVzdsTTBIREVvclk5ODkwcE41SDZB?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-9e995ca654b24e69991b20e6406c89ce",
-            "title": "愛知・岡崎市の山中に“女性遺体”交際相手とみられる男を逮捕へ（2026年12月28日掲載）",
-            "source": "日テレNEWS NNN",
-            "published_at": "2026-12-29T12:21:03+09:00",
+            "id": "news-3933db5d32ca785bb15278fcf0ec84bb",
+            "title": "「女性を殺害し、遺体を埋めた」 恐喝未遂容疑で逮捕の男（40）を死体遺棄容疑で再逮捕へ 愛知・岡崎市の山中から女性の遺体",
+            "source": "Yahoo!ニュース",
+            "published_at": "2026-12-29T11:17:13+09:00",
             "category": "社会",
             "area": "三河",
-            "summary": "愛知・岡崎市の山中に“女性遺体”交際相手とみられる男を逮捕へ（2026年12月28日掲載）  日テレNEWS NNN",
-            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBubm1zLTIta0NTbnR4UmF4bVpTRHowcDZKcHhhYXFyR2ptZXo3OFJYWVZxclh6dlUtV3NEaWFiOURCZjJITGRvaGpJb29pajltX1NqeTE5SDFjVURFSmNHbno1aEpYS3hTZDZ2eW1BV01LMkE3YzUyVThHNWQ?oc=5",
+            "summary": "「女性を殺害し、遺体を埋めた」 恐喝未遂容疑で逮捕の男（40）を死体遺棄容疑で再逮捕へ 愛知・岡崎市の山中から女性の遺体  Yahoo!ニュース",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xV3NlUVQyS291bEJlSXFSRm5OUzhLX0lTVEdfdDMzX1RTOVNkdFlVbS1MRWZ3QzVSTE9NZG5HaW9wVnVORVR2WW1lbjloOHdJNENRTlRqRHkwYkpnUVNnVzJfdHpPWTRjRFRLdHZHTU9INUx4MGdfRmw0NGhqQkE?oc=5",
             "image_url": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-2dbd1bb40035e02c51ee2237a9713788",
-            "title": "【愛知県】12/29の天気予報（FNNプライムオンライン（フジテレビ系））",
-            "source": "Yahoo!ニュース",
-            "published_at": "2026-12-29T05:10:33+09:00",
+            "id": "news-6e20e29e492b13f63fd46f87bfd002c5",
+            "title": "西三河のサグラダ・ファミリア？ 工事が続く名鉄知立駅【愛知県知立市栄二丁目60番地】：ニュース",
+            "source": "中日BIZナビ",
+            "published_at": "2026-12-29T15:17:27+09:00",
             "category": "市政・行政",
-            "area": "愛知",
-            "summary": "【愛知県】12/29の天気予報（FNNプライムオンライン（フジテレビ系））  Yahoo!ニュース",
-            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KRFV4NFBnNm0wQ3dQR2JnSFdEdnlRNTYtcTgyaE94ZDB5TVZ2Umg1Ql9OU3dJc2xNV2FGSHJmVXNlTHdvWHR5cVpSNDVTOWpHbVBKVkFONE1id0JJRzFwZU1SRUhvcU53SU5tb3pUWjl2cHAwU2ZwcHB4U25hczA?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-f684bcb3f1848faa98c44ec172cdf678",
-            "title": "愛知県の今日のアメダスの記録(12月28日)",
-            "source": "tenki.jp",
-            "published_at": "2026-12-28T18:55:29+09:00",
-            "category": "市政・行政",
-            "area": "愛知",
-            "summary": "愛知県の今日のアメダスの記録(12月28日)  tenki.jp",
-            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAydElQeHdwWVdTYXpHdDg1SURoSEdfblVwTm5yN0hjcjI0eUYwc2o0dWdsalpfd3NCMXQ3NG50RGxWbE9JYU1TNEM1R3FHdw?oc=5",
+            "area": "名古屋",
+            "summary": "西三河のサグラダ・ファミリア？ 工事が続く名鉄知立駅【愛知県知立市栄二丁目60番地】：ニュース  中日BIZナビ",
+            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9NSWtzdHVKcTRCN21HSEMydEJxcDF6RmhTZTA3REtDTEJ0S1VMVnUzQXhBMDNJTklaRmJTY1N3Q3ZPU3g5bHcyQ25DR2JfaVdTSkwzaXFHcUxFNjA3VGc4TXpCaGU?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         }
     ]
