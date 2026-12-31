@@ -1,15 +1,15 @@
 {
-    "last_updated": "2026-12-31T00:53:50+09:00",
-    "update_session": "夕刊便（17:00配信）",
+    "last_updated": "2026-12-31T11:21:37+09:00",
+    "update_session": "昼刊便（12:00配信）",
     "weather": {
         "location": "愛知県（西部・東部）",
-        "condition": "晴れ　夜　くもり",
-        "icon": "☀️",
-        "temp_max": 9,
-        "temp_min": 2,
-        "rain_prob": "90%"
+        "condition": "くもり　夕方　から　雨",
+        "icon": "🌧️",
+        "temp_max": 7,
+        "temp_min": 7,
+        "rain_prob": "20%"
     },
-    "total_count": 16,
+    "total_count": 30,
     "articles": [
         {
             "id": "toyohashi-city-6af36d0fbddefaccc6a6f4c85349b811",
@@ -78,25 +78,58 @@
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-ec564dfaaad98bd8136d91397149b407",
-            "title": "愛知県の雨雲レーダー(実況) / リアルタイムの雨雲",
-            "source": "tenki.jp",
-            "published_at": "2026-12-30T19:06:21+09:00",
+            "id": "news-6a52cf876911cf68d221c71f07fd4fd8",
+            "title": "愛知・豊橋市の鳥インフル 「監視強化区域」解除：地域ニュース",
+            "source": "読売新聞",
+            "published_at": "2026-12-31T09:40:00+09:00",
             "category": "市政・行政",
             "area": "豊橋",
-            "summary": "愛知県の雨雲レーダー(実況) / リアルタイムの雨雲  tenki.jp",
-            "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5PYVJuejFxTG5sdURfd2JLWnU1QnhfWXhHZGd4QUppRXRfZVZKb1F0Q2VCS25JWGhJT0JZcFo0VTFydw?oc=5",
+            "summary": "愛知・豊橋市の鳥インフル 「監視強化区域」解除：地域ニュース  読売新聞",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBoMHVfeWNlRjhYWTdrb1lENmY1TlRsejU2T2l3b3JUMDAybUtlME5QeGh1RFloNHVFa2JKUVVqSkZzTUxGVkZud1VabTVzZ3V1U2JPZFU0RFlMNWJmazU3cUcxd2k5cGhaWnE4dWdfZ3c?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-e53b314751da593b8ea6cfc8e7df3c74",
-            "title": "偏見持たず自分の目で見て次世代へ 豊橋地区日中友好協会が設立40周年",
+            "id": "news-9e312b2902f642a49003c6f4f06dda08",
+            "title": "【豊橋市】地域の餅つき🎍",
+            "source": "選挙ドットコム",
+            "published_at": "2026-12-31T07:59:44+09:00",
+            "category": "市政・行政",
+            "area": "豊橋",
+            "summary": "【豊橋市】地域の餅つき🎍  選挙ドットコム",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5tdExwV212MlFxVmpCbWFQYWk5M0VGY1Vmb0tlWGdKZFZXOWN5c21KSHJIMUYxWFYxSmlCOFJ1Mk42bE9DaHNrNW1GV2FsSlNSQjd2SFJmUXpRektTUlBn?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-bbeab35f994a552381b3000d8dac1f52",
+            "title": "愛知・豊橋市自然史博物館で「干支展 ヒツジ」を開催中！野外恐竜ランドの恐竜は年末恒例の大掃除でピカピカに",
+            "source": "STRAIGHT PRESS",
+            "published_at": "2026-12-30T20:59:03+09:00",
+            "category": "観光・イベント",
+            "area": "豊橋",
+            "summary": "愛知・豊橋市自然史博物館で「干支展 ヒツジ」を開催中！野外恐竜ランドの恐竜は年末恒例の大掃除でピカピカに  STRAIGHT PRESS",
+            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9YMk1OWkMycnpVRWhXMjQ3VUJ2VHNzSUZPV0tmM1hXakdsMFJRSW91ZEhUSVduUFJxanJQbHBqeEpreHNsakVOM2s3MWc2TUtOWnZ3?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1533105079780-92b9be482077?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-53069d715d109db1a3b0f6d28508e082",
+            "title": "画像20 / 29＞「ブラックサンダー」史上初の工場見学施設が愛知県豊橋市に誕生！大人気菓子の魅力が詰まった有楽製菓の工場見学を体験してきた",
+            "source": "ウォーカープラス",
+            "published_at": "2026-12-31T05:17:02+09:00",
+            "category": "ビジネス",
+            "area": "豊橋",
+            "summary": "画像20 / 29＞「ブラックサンダー」史上初の工場見学施設が愛知県豊橋市に誕生！大人気菓子の魅力が詰まった有楽製菓の工場見学を体験してきた  ウォーカープラス",
+            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9HbmFBMjZVWTdXMENUUVM5X083Y3QySXVoeHdjWlhpaEhId1l0STRZdG1GLVZkbXpjcmVqYlRSSl9HMWtKMnNKTXRIQnROTXNRd0p0M1AwQW1CUnhWcWZ0dWZQcklBdlhmM2ZvUGFn?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-44c8cb894d2e4d0e008e719a6f11ffc3",
+            "title": "【能登半島地震】初詣スポットに笑顔戻る 穴水大宮で手水舎再建 豊橋の屋根修理業者ら支援",
             "source": "東愛知新聞",
-            "published_at": "2026-12-30T11:46:57+09:00",
+            "published_at": "2026-12-31T07:05:42+09:00",
             "category": "一般ニュース",
             "area": "豊橋",
-            "summary": "偏見持たず自分の目で見て次世代へ 豊橋地区日中友好協会が設立40周年  東愛知新聞",
-            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE53Tzg5S3k5UUdsbTVjeTlwYzk2N19LazlPQVlDVHRrNkJWdUpNV2Mxcjh6Wnl1c3FzYnRtWC1ILXZqczVXdEcyRkRKbjJTVkhNSkN4SEpWSGFnNTJN?oc=5",
+            "summary": "【能登半島地震】初詣スポットに笑顔戻る 穴水大宮で手水舎再建 豊橋の屋根修理業者ら支援  東愛知新聞",
+            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE04YjZDT3dBU0FjUWZzZjVXaW9LRHR6Uk5jZ0k2aXZLR2dLWUpxX2pjSVk0QmE1OHdrOU4wTXVPTmdoWGJLS2lUakdSMTg5MW5RWDMyUlhVZGxBOTdJ?oc=5",
             "image_url": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=400&auto=format&fit=crop&q=80"
         },
         {
@@ -111,28 +144,6 @@
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-b9a923a01c23d9f6c0580eaea9b57818",
-            "title": "県庁所在地になれそうな「愛知県の市町村」ランキング！ 2位は「豊橋市」、1位は？（ねとらぼ）",
-            "source": "Yahoo!ニュース",
-            "published_at": "2026-12-30T08:30:00+09:00",
-            "category": "市政・行政",
-            "area": "豊橋",
-            "summary": "県庁所在地になれそうな「愛知県の市町村」ランキング！ 2位は「豊橋市」、1位は？（ねとらぼ）  Yahoo!ニュース",
-            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5IRVhwQ1hlOE9DZXlHRmZfWmxsaHRvbVNtWWNMTVAyYmhIUElGWmxLWlU4aXBRcVIwYnNhM25OLTM0YnFZaEwxcnBOcTItemdWWFl6b3E1LURuYVBreUlQVWtlemNuRVRJUGVXNTh3OHVGdGNpM3RrTGEzQUNZUDA?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-e54d77fb816b624818fce84a73df29c2",
-            "title": "愛知・豊橋市自然史博物館で「干支展 ヒツジ」を開催中！野外恐竜ランドの恐竜は年末恒例の大掃除でピカピカに",
-            "source": "ガジェット通信",
-            "published_at": "2026-12-30T20:30:00+09:00",
-            "category": "観光・イベント",
-            "area": "豊橋",
-            "summary": "愛知・豊橋市自然史博物館で「干支展 ヒツジ」を開催中！野外恐竜ランドの恐竜は年末恒例の大掃除でピカピカに  ガジェット通信",
-            "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE03M1VJWlhaOUpKb2VLeUtlR0ZvMkNmbVpZWWlJYU83Z2dZTHZKcTBRaHBWaEFoekVGalhxam8tRkVwSk9mbTY4bnNCQQ?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1533105079780-92b9be482077?w=400&auto=format&fit=crop&q=80"
-        },
-        {
             "id": "news-56e58bdbb384bbff5b57fa90bf61ac8a",
             "title": "豊橋の２事例、全ての制限終了 – 東日新聞",
             "source": "東日新聞",
@@ -144,25 +155,14 @@
             "image_url": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-d5f8cf2a2a0a52f3dfda0eceb4559ae2",
-            "title": "「女性殺害し埋めた」供述 遺棄容疑で男逮捕へ 愛知の山で遺体発見 [愛知県]",
-            "source": "朝日新聞",
-            "published_at": "2026-12-29T05:00:00+09:00",
-            "category": "社会",
-            "area": "豊橋",
-            "summary": "「女性殺害し埋めた」供述 遺棄容疑で男逮捕へ 愛知の山で遺体発見 [愛知県]  朝日新聞",
-            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zT0k3TnB2S3BheGFSVXV6dWFCQlB4VTBOZ0NOMlBOdWJOZlhYV2xKUlAya0dvTlM5WkxjVkJrVnFqblp4MGQtTmZMZkxCNnNOSlpPeG9SVDJRM0c0MlR1NFlrQWRNMkE?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-4d07ec1168eff16bf5fb9d59c5ac202b",
-            "title": "国内最大のMEGA ドン・キホーテが愛知県豊橋市に誕生！",
-            "source": "ウォーカープラス",
-            "published_at": "2026-12-30T13:49:35+09:00",
+            "id": "news-b9a923a01c23d9f6c0580eaea9b57818",
+            "title": "県庁所在地になれそうな「愛知県の市町村」ランキング！ 2位は「豊橋市」、1位は？（ねとらぼ）",
+            "source": "Yahoo!ニュース",
+            "published_at": "2026-12-30T08:30:00+09:00",
             "category": "市政・行政",
             "area": "豊橋",
-            "summary": "国内最大のMEGA ドン・キホーテが愛知県豊橋市に誕生！  ウォーカープラス",
-            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBiV2loTkRreVdoZFZwQnBxY09rZW9aR0xoQWFmV3VFYmE5aWw4TUFvN0hoMWpBbHltY3o1WFhhVHZUdWFJb3ptMzBPU0ZMNGZtdGkwcE1QNENVRzZWZEliS3p4am5pWG9OcWpBeDlZUmk5ZHdSRHBPYnRQaw?oc=5",
+            "summary": "県庁所在地になれそうな「愛知県の市町村」ランキング！ 2位は「豊橋市」、1位は？（ねとらぼ）  Yahoo!ニュース",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5IRVhwQ1hlOE9DZXlHRmZfWmxsaHRvbVNtWWNMTVAyYmhIUElGWmxLWlU4aXBRcVIwYnNhM25OLTM0YnFZaEwxcnBOcTItemdWWFl6b3E1LURuYVBreUlQVWtlemNuRVRJUGVXNTh3OHVGdGNpM3RrTGEzQUNZUDA?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
@@ -177,15 +177,169 @@
             "image_url": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-64dce8188a5ffd35f5d7314351d15468",
-            "title": "愛知の山中に女性遺体 遺棄容疑で男逮捕へ",
-            "source": "中日新聞Web",
-            "published_at": "2026-12-29T05:10:05+09:00",
-            "category": "社会",
+            "id": "news-ec564dfaaad98bd8136d91397149b407",
+            "title": "愛知県の雨雲レーダー(実況) / リアルタイムの雨雲",
+            "source": "tenki.jp",
+            "published_at": "2026-12-30T08:43:28+09:00",
+            "category": "市政・行政",
             "area": "豊橋",
-            "summary": "愛知の山中に女性遺体 遺棄容疑で男逮捕へ  中日新聞Web",
-            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5HVGNaVENlaHNlak9nUlFOQXJLb0FWbTNSSjRtVG1lUlUtRDV2ZC1wR0ZiZmxhTFIyN0ZCbFF0RzEzcFpkQTVuTV95eTAyZEJFTElyaQ?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=400&auto=format&fit=crop&q=80"
+            "summary": "愛知県の雨雲レーダー(実況) / リアルタイムの雨雲  tenki.jp",
+            "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5PYVJuejFxTG5sdURfd2JLWnU1QnhfWXhHZGd4QUppRXRfZVZKb1F0Q2VCS25JWGhJT0JZcFo0VTFydw?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-d6034196d753062689849aaa5c47716c",
+            "title": "愛知県の「ハンバーグの名店」であなたの好きなお店はどこ？ 「挽き肉のトリコ 栄店」「Beef Junkie」などを紹介！（ねとらぼ）",
+            "source": "Yahoo!ニュース",
+            "published_at": "2026-12-31T10:10:00+09:00",
+            "category": "市政・行政",
+            "area": "名古屋",
+            "summary": "愛知県の「ハンバーグの名店」であなたの好きなお店はどこ？ 「挽き肉のトリコ 栄店」「Beef Junkie」などを紹介！（ねとらぼ）  Yahoo!ニュース",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5jRE54d1NnYjM5WnVzZUdfcXNvNnRWZG9nRFR4Wld1SkxBbTVZbU9FaG05aE9DbVRYMXVwSHJDb2RESGltcXRSc2tGR3hnSTI1VERsQzVRQkRaNEloN3NzYnpqVEJRWDcyQ29VQng5WGlsN1pWaHVfMmRrbW5wQjQ?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-698edac0c9760999a885a0ec4078f123",
+            "title": "愛知県の過去のアメダス実況(2026年12月30日)(気温)",
+            "source": "tenki.jp",
+            "published_at": "2026-12-31T03:30:03+09:00",
+            "category": "市政・行政",
+            "area": "愛知",
+            "summary": "愛知県の過去のアメダス実況(2026年12月30日)(気温)  tenki.jp",
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBzbkdJdkMxQmstOUFuU3dydFV2YmRiU1ZHaGxVTzBaclJOVlFna1ZoS0FHNktwbEhKbzlpeUxHOFVnQkh3WTdmUjdjalp1Y2dmMGMxYkFJbUc?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-4cd6ccaecf70ea3b692a9483eac362ad",
+            "title": "【紅白歌合戦】＝LOVEが初出場、愛知県出身の佐々木舞香さんに当時知る関係者ら祝福 「時間かかっても認められた」",
+            "source": "東愛知新聞",
+            "published_at": "2026-12-31T08:06:36+09:00",
+            "category": "市政・行政",
+            "area": "愛知",
+            "summary": "【紅白歌合戦】＝LOVEが初出場、愛知県出身の佐々木舞香さんに当時知る関係者ら祝福 「時間かかっても認められた」  東愛知新聞",
+            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBkRGpDbDY2QlZ6bGVnbnR6X0lSYWwwWTdzMjZuNHRlcnY0d0V1TFo2TlQza0pJSHBFSEp6TnF6bUVuYVFnMTVmQV9jNGp1MEF2dUxNeThtdG9WbFNw?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-6f77d7bb9b6492cc9a91cfbe44ed49af",
+            "title": "蜘蛛女のキス 豊川(愛知県)の上映映画館・上映スケジュール",
+            "source": "MOVIE WALKER PRESS",
+            "published_at": "2026-12-31T08:04:54+09:00",
+            "category": "市政・行政",
+            "area": "三河",
+            "summary": "蜘蛛女のキス 豊川(愛知県)の上映映画館・上映スケジュール  MOVIE WALKER PRESS",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE55VkNKZTFETWtiSEFRRDRNS1VrXzlPcnVVWDJtOWFhcGJNY3hoNXI4SmRZNWkwYzhqZnkzWFIzRUpzQVFyT2NiQkJNVm92SVNVRGpLUWNzRERzQTd6QTFBag?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-06a10915b25e4b39fbfd230a0bbf4f08",
+            "title": "愛知県知多市で震度５強 Ｍ５・７、けが２０人以上 | 全国のニュース",
+            "source": "福井新聞社",
+            "published_at": "2026-12-31T05:56:52+09:00",
+            "category": "市政・行政",
+            "area": "尾張",
+            "summary": "愛知県知多市で震度５強 Ｍ５・７、けが２０人以上 | 全国のニュース  福井新聞社",
+            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85REpzdEp4YkZTUHpCOWgxakJIeDU4OTQ0ZUtzbHgzWUtVMkRRcllyR2NQYndiSEhEdEZGRFlBbGpFQXVHM2VlM1hMMkJuaGJpS0hFRGtIT0Uwc1BtcHVaaVU0VWw2d3FiUFhHOQ?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-3ac0e825ec8f4bf9a1d371091aaf7ad6",
+            "title": "人口集中地区でドローン物流実用化を 愛知県、豊川市役所周辺で実証実験：ニュース",
+            "source": "中日BIZナビ",
+            "published_at": "2026-12-31T03:51:37+09:00",
+            "category": "市政・行政",
+            "area": "三河",
+            "summary": "人口集中地区でドローン物流実用化を 愛知県、豊川市役所周辺で実証実験：ニュース  中日BIZナビ",
+            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ISHd5WmdCS2RFYjBMNDRpNWVkT21EY0JLYV96Z0pNSkNFclZnM09kMFAzUHRQRldjbGdvejhPeWU2SUdMUFBZMFIwWE5aWHVpYkpXWHlQSXgxMW5sX3pQNmY5RjQ?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-3f8119255f7231a8ab97971bc6287725",
+            "title": "【愛知】2027年1月1日～3日｜お正月開催の無料イベント7選 新春祭＆餅つきも！",
+            "source": "いこーよニュース",
+            "published_at": "2026-12-31T06:31:54+09:00",
+            "category": "観光・イベント",
+            "area": "愛知",
+            "summary": "【愛知】2027年1月1日～3日｜お正月開催の無料イベント7選 新春祭＆餅つきも！  いこーよニュース",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRcTZQaUFjOG5RN3NIeS00WkV1TlpucGVlZ1ZZT0tOSzN0dmZNRUdLcGViSVZqeFRTZUxBcXlNUU5wTExpZTBhanlTZ05FaTM3VVE?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-71ada12e3d06f97ea6f8ac0746248e70",
+            "title": "副首都、27年夏にも申請へ 愛知、名古屋市と準備加速 - www.chukei",
+            "source": "news.co.jp",
+            "published_at": "2026-12-31T05:00:00+09:00",
+            "category": "一般ニュース",
+            "area": "名古屋",
+            "summary": "副首都、27年夏にも申請へ 愛知、名古屋市と準備加速  www.chukei-news.co.jp",
+            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB1VXloUnI3NGJTY2UydDRSNm1TMDhwSHRpc0N2cFNNa2hrSEc0R0l2aHM5dUxuUnB5QUFsQkg2Z2RQTndVeFRoNDVmek82amRXbFBSbWFDQkZVOWtMUGVsSG0wZHJ6Y2FqQ3Q3cnJLWkM5bnM?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-d09ab1d12f56fccaed4f3832df6b08ad",
+            "title": "空手の天才児、愛知県豊川市で発見 現在は脱サラしてキッチンカー",
+            "source": "山陽新聞",
+            "published_at": "2026-12-31T01:14:04+09:00",
+            "category": "市政・行政",
+            "area": "三河",
+            "summary": "空手の天才児、愛知県豊川市で発見 現在は脱サラしてキッチンカー  山陽新聞",
+            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5KZ09QZEVQSEdoMVlaWWdOX1RVZWszYVpfMXlocVZESjlrU2Vaa0FVU2NkNkQ0RHQ4aEU3dXMxd1ZXSmc0SDNpUlA3MWZJZ0EtaGl4dlZ3ZFhNdGRwcndWdHdja0NaT29jZWQ0OUZsQmZ5aTdu?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-e8680738f3e67ad86d7d1a9e10741fd9",
+            "title": "来年2月の愛知県知事選挙 共産党などでつくる団体が社会福祉法人理事の小早川弘江氏（72）に出馬を要請する方針",
+            "source": "TBS NEWS DIG",
+            "published_at": "2026-12-30T22:10:55+09:00",
+            "category": "市政・行政",
+            "area": "愛知",
+            "summary": "来年2月の愛知県知事選挙 共産党などでつくる団体が社会福祉法人理事の小早川弘江氏（72）に出馬を要請する方針  TBS NEWS DIG",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9oel92aW5hbDR6Smt1S0piNmk1UVRFU0oyVFl5cU9zRVowZks2RlNfZTF3MDQ4WXBWdXhKSF9GWHpEVzlkUjBsQXI0ZTJBN0pKSVF2bWFVZU9hMFN5ZmFj?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-f40836aa034d6801e52cd49be30144f6",
+            "title": "【愛知県】12/31の天気予報（FNNプライムオンライン（フジテレビ系））",
+            "source": "Yahoo!ニュース",
+            "published_at": "2026-12-31T05:10:45+09:00",
+            "category": "市政・行政",
+            "area": "愛知",
+            "summary": "【愛知県】12/31の天気予報（FNNプライムオンライン（フジテレビ系））  Yahoo!ニュース",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1HUm1DLVJHVXU5Nk04RDA4a25RbTN0TFo2Mnk3cHpzcFpKVXh5XzVlalNIbTh5SHNVNkN4UFZWWDU0NTJMd1VxNTBKN1pHUnlXZFZSaGtWdFZ4cElpcHotUTJmQWtkcm1GSEdSaklzcnN3bVB1MmxEMUJoN0tmNk0?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-b1d4fd284e9b271b0877f288f3b93280",
+            "title": "三河の上下水道一本化へ 矢作川・豊川流域の広域連携協議会設立",
+            "source": "東愛知新聞",
+            "published_at": "2026-12-31T11:00:21+09:00",
+            "category": "一般ニュース",
+            "area": "三河",
+            "summary": "三河の上下水道一本化へ 矢作川・豊川流域の広域連携協議会設立  東愛知新聞",
+            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1xb3FLVXFoNTBuOHNVdWdlX1JXRksxME5MMTEwZXpfMWVBQmJRbEpqMjRHUzN6N0VTd3dyOHJFRVFpZjE5UTBaWUlzcDg4YkFVNDhhU0pPS1kwVld5?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-7ce63e4c579af479b69593a14bdea0e2",
+            "title": "衆院選を自民圧勝に導いた高市旋風、統一地方選にも届くか 愛知県議「風は吹いていない」",
+            "source": "中日新聞Web",
+            "published_at": "2026-12-31T05:10:00+09:00",
+            "category": "市政・行政",
+            "area": "愛知",
+            "summary": "衆院選を自民圧勝に導いた高市旋風、統一地方選にも届くか 愛知県議「風は吹いていない」  中日新聞Web",
+            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9oaDhhZVdwMzMyeWVSN2xjOTRwLW13cFRac2Q1eC1WQjhjWFdjNnpKUHk2ZkswaGI1UFRjYUZuTWc0djdLazNTVFhxX2J5eDZlRnpJWQ?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-45af6110239f5b318240949723105508",
+            "title": "【バドミントン】愛知県出身の17歳・松本紗季、ニューヒロインの大会に 決勝は左膝負傷で棄権…竹光唯至監督「体に負担がかかっていたと思う」（中日スポーツ）",
+            "source": "Yahoo!ニュース",
+            "published_at": "2026-12-30T18:57:52+09:00",
+            "category": "市政・行政",
+            "area": "愛知",
+            "summary": "【バドミントン】愛知県出身の17歳・松本紗季、ニューヒロインの大会に 決勝は左膝負傷で棄権…竹光唯至監督「体に負担がかかっていたと思う」（中日スポーツ）  Yahoo!ニュース",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0X085OXBZSjZzWFBwaVdpSU5VV1o3V3gwRVAyZ0U4a2tIZ29STmZMZFhmMC1pQXJlWHV0WENkb1NYRWVVLXdxWXVhVEh2LWVxcG9Cc3BpLWR1R2VfT0VMcllaX0kwSHBJN1BacVdWSzlzdWhLeVRpMjJ6RG1fZ0k?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         }
     ]
 }
