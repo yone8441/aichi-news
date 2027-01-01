@@ -1,5 +1,5 @@
 {
-    "last_updated": "2027-01-01T19:52:14+09:00",
+    "last_updated": "2027-01-02T01:28:53+09:00",
     "update_session": "夕刊便（17:00配信）",
     "weather": {
         "location": "愛知県（西部・東部）",
@@ -9,7 +9,7 @@
         "temp_min": 1,
         "rain_prob": "10%"
     },
-    "total_count": 29,
+    "total_count": 30,
     "articles": [
         {
             "id": "toyohashi-city-6af36d0fbddefaccc6a6f4c85349b811",
@@ -100,15 +100,15 @@
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-53069d715d109db1a3b0f6d28508e082",
-            "title": "画像20 / 29＞「ブラックサンダー」史上初の工場見学施設が愛知県豊橋市に誕生！大人気菓子の魅力が詰まった有楽製菓の工場見学を体験してきた",
+            "id": "news-4d07ec1168eff16bf5fb9d59c5ac202b",
+            "title": "国内最大のMEGA ドン・キホーテが愛知県豊橋市に誕生！",
             "source": "ウォーカープラス",
-            "published_at": "2027-01-01T17:05:02+09:00",
-            "category": "ビジネス",
+            "published_at": "2027-01-01T22:12:27+09:00",
+            "category": "市政・行政",
             "area": "豊橋",
-            "summary": "画像20 / 29＞「ブラックサンダー」史上初の工場見学施設が愛知県豊橋市に誕生！大人気菓子の魅力が詰まった有楽製菓の工場見学を体験してきた  ウォーカープラス",
-            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9HbmFBMjZVWTdXMENUUVM5X083Y3QySXVoeHdjWlhpaEhId1l0STRZdG1GLVZkbXpjcmVqYlRSSl9HMWtKMnNKTXRIQnROTXNRd0p0M1AwQW1CUnhWcWZ0dWZQcklBdlhmM2ZvUGFn?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=400&auto=format&fit=crop&q=80"
+            "summary": "国内最大のMEGA ドン・キホーテが愛知県豊橋市に誕生！  ウォーカープラス",
+            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBiV2loTkRreVdoZFZwQnBxY09rZW9aR0xoQWFmV3VFYmE5aWw4TUFvN0hoMWpBbHltY3o1WFhhVHZUdWFJb3ptMzBPU0ZMNGZtdGkwcE1QNENVRzZWZEliS3p4am5pWG9OcWpBeDlZUmk5ZHdSRHBPYnRQaw?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
             "id": "news-030b28454be155dbfa9c77feb3a23b90",
@@ -122,17 +122,6 @@
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-86e10bc03e08fae4710b9f67aa0e5e44",
-            "title": "【豊橋市】「びっくりドンキー」のモーニングがスタートしました！",
-            "source": "地域ニュースサイト号外NET",
-            "published_at": "2026-12-31T22:00:24+09:00",
-            "category": "市政・行政",
-            "area": "豊橋",
-            "summary": "【豊橋市】「びっくりドンキー」のモーニングがスタートしました！  地域ニュースサイト号外NET",
-            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHOUx1S0Z4dTI0clRSWjJmOWJIUFdyRTUzbTVFZEFHQ3p1ZFZkRU1QdGNiakd0VlJqMTZVRnNrWHkzQVZiaGdyTWJFcTZEemozdXYzbDJCODlPRWxqeF80bktldUNtMS1RVHBTanJON3I?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
-        },
-        {
             "id": "news-714226be9ee45f3700ca5ff5c8409fe7",
             "title": "除夜の鐘より12時間早い「おおみそかの鐘」 豊橋市の普門寺",
             "source": "中日新聞Web",
@@ -141,6 +130,17 @@
             "area": "豊橋",
             "summary": "除夜の鐘より12時間早い「おおみそかの鐘」 豊橋市の普門寺  中日新聞Web",
             "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ScjVlYXdCTGZ0WlRDTXVwOFdVXzRzc082RGg2eHkxUTROWkprbEhKcGt1ZHBCNE5OVGZub2F3WXZNSTU0cUpFQ011VWVmSHVfT01KQQ?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-86e10bc03e08fae4710b9f67aa0e5e44",
+            "title": "【豊橋市】「びっくりドンキー」のモーニングがスタートしました！",
+            "source": "地域ニュースサイト号外NET",
+            "published_at": "2026-12-31T22:00:24+09:00",
+            "category": "市政・行政",
+            "area": "豊橋",
+            "summary": "【豊橋市】「びっくりドンキー」のモーニングがスタートしました！  地域ニュースサイト号外NET",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHOUx1S0Z4dTI0clRSWjJmOWJIUFdyRTUzbTVFZEFHQ3p1ZFZkRU1QdGNiakd0VlJqMTZVRnNrWHkzQVZiaGdyTWJFcTZEemozdXYzbDJCODlPRWxqeF80bktldUNtMS1RVHBTanJON3I?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
@@ -166,14 +166,25 @@
             "image_url": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-f684bcb3f1848faa98c44ec172cdf678",
-            "title": "愛知県の今日のアメダスの記録(01月01日)",
+            "id": "news-2ce791cabe432b24b81b94def878014a",
+            "title": "「良い音。今年も1年ありがとう」昼間の“除夜の鐘” 夜は参道が暗く危ないため12時間以上早く 約320人が参拝 愛知・豊橋市の寺",
+            "source": "TBS NEWS DIG",
+            "published_at": "2026-12-31T16:54:28+09:00",
+            "category": "市政・行政",
+            "area": "豊橋",
+            "summary": "「良い音。今年も1年ありがとう」昼間の“除夜の鐘” 夜は参道が暗く危ないため12時間以上早く 約320人が参拝 愛知・豊橋市の寺  TBS NEWS DIG",
+            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6MnM0ekpGaFNJd1ZGSFAzdnFDWDMtUEhXcFo1Z3BJZkZwQ2VvVDJwaDBEUXdNWUNyQXVZeUdPQms4WVFNWGdGd25FM3hQZGl5eHpwX0ZjQQ?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-6d45e0d8eacd5d8184c7e9523c3b5254",
+            "title": "愛知県の過去の天気(雨雲レーダー・2027年01月)",
             "source": "tenki.jp",
-            "published_at": "2027-01-01T11:34:02+09:00",
+            "published_at": "2027-01-02T00:31:25+09:00",
             "category": "市政・行政",
             "area": "愛知",
-            "summary": "愛知県の今日のアメダスの記録(01月01日)  tenki.jp",
-            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAydElQeHdwWVdTYXpHdDg1SURoSEdfblVwTm5yN0hjcjI0eUYwc2o0dWdsalpfd3NCMXQ3NG50RGxWbE9JYU1TNEM1R3FHdw?oc=5",
+            "summary": "愛知県の過去の天気(雨雲レーダー・2027年01月)  tenki.jp",
+            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9KUFBwal9YcTFpOUFVN2VLV1VhN3B0WEE0LWxuZ3RmcG9UVnoyTFc4T3o0Ml91aVhDdVJwak8tZTV0eEhVVlZaMlQ3NFhiLXdIdWt3?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
@@ -188,15 +199,37 @@
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-a37966a86163f394efd19e59153b67ff",
-            "title": "愛知県⼀宮市に東海地方最⼤級の男性専⽤サウナ施設「スーパーサウナ⼀宮」2026年9⽉8⽇オープン（ウォーカープラス）",
+            "id": "news-03e72d36222f4b4a7ce9afdb5ac85480",
+            "title": "【愛知県】1/2の天気予報（FNNプライムオンライン（フジテレビ系））",
             "source": "Yahoo!ニュース",
-            "published_at": "2027-01-01T17:00:00+09:00",
-            "category": "観光・イベント",
+            "published_at": "2027-01-01T19:30:51+09:00",
+            "category": "市政・行政",
             "area": "愛知",
-            "summary": "愛知県⼀宮市に東海地方最⼤級の男性専⽤サウナ施設「スーパーサウナ⼀宮」2026年9⽉8⽇オープン（ウォーカープラス）  Yahoo!ニュース",
-            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TZEhVbk91T3l4UVF2QkhGeDNBRGllQXVMOThwSDdHcmx4aTYyOU9kRzdCUVgxV040dndBaHQxTW00Y2k5T2Iwamg5clMzcEp0aExXRFJlUHhHazBTRXlTRFZjNUVMMVhGb1dEanNYbXpJYTVZQ1hINkh4cHpNRlk?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?w=400&auto=format&fit=crop&q=80"
+            "summary": "【愛知県】1/2の天気予報（FNNプライムオンライン（フジテレビ系））  Yahoo!ニュース",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5NUGtGdjZnSkVjWk1yM2p2Umxhb1N4dzFmZXlXcldmb3RNODkteDh3cFdsNW04Y2lFaWhDc05NYVMzVTQyazhGUWdKVjlTVnp4bTFla3VTeTZyWFVnMGkxem9KS0xYRmpURzdRRUx3UGpNVmtfbVp5MEpaQmVOSTA?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-6b480d6f16fb651c07aae13fbfe19245",
+            "title": "愛知県のウイスキーガイド｜おすすめ銘柄・限定のお土産・蒸溜所マップと見学情報",
+            "source": "https://www.barrel365.com/",
+            "published_at": "2027-01-02T00:25:10+09:00",
+            "category": "市政・行政",
+            "area": "愛知",
+            "summary": "愛知県のウイスキーガイド｜おすすめ銘柄・限定のお土産・蒸溜所マップと見学情報  https://www.barrel365.com/",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBGcFZnVzJSd3pON2ZGQ0h5X2JlTWMtRUpzTTNTUEVHTV93SngzU20xNnJvRXNKVC1RNWc2SG4wekNJUkZ6RGJucnJhQm0zc3R1?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-c971e62332a02c1e217d0b63b617231d",
+            "title": "グリーンランド ―地球最後の希望― 常滑(愛知県)の上映映画館・上映スケジュール",
+            "source": "MOVIE WALKER PRESS",
+            "published_at": "2027-01-01T21:53:15+09:00",
+            "category": "市政・行政",
+            "area": "尾張",
+            "summary": "グリーンランド ―地球最後の希望― 常滑(愛知県)の上映映画館・上映スケジュール  MOVIE WALKER PRESS",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE92d0JMNHhqYjRVWWp5XzJ2T0VUcDRXNHZQTHNrMno0X1ZOdjNKQ0FLTXdpdmdWa0lGNkhXOUsyalhmNWdyYTFEbGtQSnQ3YnBIY2RFMTBtRV9waDY4ZGRUSQ?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
             "id": "news-75a42707f7e9c75584ecec532f0185fe",
@@ -210,37 +243,15 @@
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-6b480d6f16fb651c07aae13fbfe19245",
-            "title": "愛知県のウイスキーガイド｜おすすめ銘柄・限定のお土産・蒸溜所マップと見学情報",
-            "source": "https://www.barrel365.com/",
-            "published_at": "2027-01-01T18:23:59+09:00",
+            "id": "news-f3b346e6a1f85f3d691a8a9ba2c10b75",
+            "title": "愛知県の過去の雨雲レーダー(2027年01月01日)",
+            "source": "tenki.jp",
+            "published_at": "2027-01-02T00:22:04+09:00",
             "category": "市政・行政",
             "area": "愛知",
-            "summary": "愛知県のウイスキーガイド｜おすすめ銘柄・限定のお土産・蒸溜所マップと見学情報  https://www.barrel365.com/",
-            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBGcFZnVzJSd3pON2ZGQ0h5X2JlTWMtRUpzTTNTUEVHTV93SngzU20xNnJvRXNKVC1RNWc2SG4wekNJUkZ6RGJucnJhQm0zc3R1?oc=5",
+            "summary": "愛知県の過去の雨雲レーダー(2027年01月01日)  tenki.jp",
+            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9BZnNZRTRlcUk0SVVIU1dDVWUzamlRYU9feXplZ08zLVlGY1JibTBYSnZZV25OX0dBZTlZTzMzUnY4WlJZWkVUeDF1UEtkX0hpeW9DbmVYTQ?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-9ed1b0c72b66e8b901d299e75b92f64c",
-            "title": "自民党本部、愛知県知事選で新人の萱野稔人・津田塾大教授支持へ…県連は大村知事支援で事実上の分裂",
-            "source": "読売新聞",
-            "published_at": "2027-01-01T00:07:00+09:00",
-            "category": "市政・行政",
-            "area": "愛知",
-            "summary": "自民党本部、愛知県知事選で新人の萱野稔人・津田塾大教授支持へ…県連は大村知事支援で事実上の分裂  読売新聞",
-            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5GanpSYTN4ZEFmZDNKNUVvc1B4dFZHLUtFM1FQdklKckhUYlozbUsxQlVVN0lSLVJpOTcyeHEwTmxTSm1FamdJd2hfZHM0TmpSVmNWYVVTQVRSTlNEUjVxeENEaHBWUQ?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-4cd6ccaecf70ea3b692a9483eac362ad",
-            "title": "【紅白歌合戦】「＝LOVE」初出場 佐々木舞香さんに東三河からエール「時間がかかっても認められた」",
-            "source": "東愛知新聞",
-            "published_at": "2027-01-01T18:48:35+09:00",
-            "category": "一般ニュース",
-            "area": "三河",
-            "summary": "【紅白歌合戦】「＝LOVE」初出場 佐々木舞香さんに東三河からエール「時間がかかっても認められた」  東愛知新聞",
-            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBkRGpDbDY2QlZ6bGVnbnR6X0lSYWwwWTdzMjZuNHRlcnY0d0V1TFo2TlQza0pJSHBFSEp6TnF6bUVuYVFnMTVmQV9jNGp1MEF2dUxNeThtdG9WbFNw?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=400&auto=format&fit=crop&q=80"
         },
         {
             "id": "news-6b2fefa8d985078e400ccec00937585f",
@@ -265,58 +276,25 @@
             "image_url": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-ae5b1f954b877522f756e1f64f58326f",
-            "title": "愛知県の過去のアメダス実況(2026年12月31日)(気温)",
-            "source": "tenki.jp",
-            "published_at": "2027-01-01T15:30:02+09:00",
-            "category": "市政・行政",
+            "id": "news-d52dc5d26868e872446af6d2630d65dd",
+            "title": "【 大雪情報 】北陸で最大100センチの雪予想 北海道では「数年に一度の猛ふぶき」のおそれ Uターンの交通にも影響か【今後の大雪と雨のシミュレーション・1日午後10時40分更新】 | 新潟のニュース・天気｜BSN NEWS｜BSN新潟放送 (3ページ)",
+            "source": "TBS NEWS DIG",
+            "published_at": "2027-01-01T22:53:00+09:00",
+            "category": "暮らし・交通",
             "area": "愛知",
-            "summary": "愛知県の過去のアメダス実況(2026年12月31日)(気温)  tenki.jp",
-            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Hb1pMOURzY3RrMlR0cDBVX0NCeEk2VGQzXzdWbDJxMk14MDVwbC1kdmh5N1U5LUZqUzd3Q3RFYjlHcVRmTlg5elpUSXdIUzFtRlhIa016VVk?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+            "summary": "【 大雪情報 】北陸で最大100センチの雪予想 北海道では「数年に一度の猛ふぶき」のおそれ Uターンの交通にも影響か【今後の大雪と雨のシミュレーション・1日午後10時40分更新】 ...",
+            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBSaVZEcXpCSkY4VDVTZi1jR1Jxa0FvMEpiX3owM3VGSFp1TkFCZGxqWDBISzFoWDNaX0h1VVhJa2ZZSWNOY0tfdW5PaEJVb3I5YTBOSHdtcUVFYmk3eHJoQklwRQ?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1517649763962-0c623266ddc0?w=400&auto=format&fit=crop&q=80"
         },
         {
-            "id": "news-1e068097b7b8e2f7d8d97112d81e33b9",
-            "title": "「愛知県の醤油ラーメンの名店」あなたが一番好きな店はどこ？ 老舗醤油メーカーのたまり醤油を使った濃厚な中華そばが味わえるお店などを紹介！（ねとらぼ）",
-            "source": "Yahoo!ニュース",
-            "published_at": "2027-01-01T17:00:00+09:00",
+            "id": "news-3172871fad13f6c130689918cd319646",
+            "title": "＜画像5 / 7＞愛知県・大村秀章知事、映画でも話題の「銀魂」のコスプレを披露！",
+            "source": "ウォーカープラス",
+            "published_at": "2027-01-01T22:12:56+09:00",
             "category": "市政・行政",
             "area": "愛知",
-            "summary": "「愛知県の醤油ラーメンの名店」あなたが一番好きな店はどこ？ 老舗醤油メーカーのたまり醤油を使った濃厚な中華そばが味わえるお店などを紹介！（ねとらぼ）  Yahoo!ニュース",
-            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9oTllhRmlMaWUxLXY1a2FaNVprLTB2Yy1jUmRHb0d4aFJyNUM2bno5VUFPX3J1N0tLMENvQ25ObzRyVVVFS2F6dmZ3Qm9fLTdreTdIU1ZRWXBwczRFODZHVVc5dF9Wa1ZlN1dSbVFBeHlka2NYWFNUamRPUERsX0U?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-a2f469920c97f9d5806588413ae7e314",
-            "title": "森林下層部の環境 ドローンで把握 愛知県と京大発の新興企業が実証実験：ニュース",
-            "source": "中日BIZナビ",
-            "published_at": "2027-01-01T13:29:56+09:00",
-            "category": "ビジネス",
-            "area": "愛知",
-            "summary": "森林下層部の環境 ドローンで把握 愛知県と京大発の新興企業が実証実験：ニュース  中日BIZナビ",
-            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZMlZ3ZXV4ZmhWQTlHZVFwZ3FHS3lFUldoZlRveUN2cFJrc3dzWXRpcXl2WFhUT2FTY2FURG1leWRNU3o2TTFUS0RuVUlHNkNzUXpENkNjZ3BJR2x2RGl6X3Ftblc?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-03e72d36222f4b4a7ce9afdb5ac85480",
-            "title": "【愛知県】1/2の天気予報（FNNプライムオンライン（フジテレビ系））",
-            "source": "Yahoo!ニュース",
-            "published_at": "2027-01-01T19:30:51+09:00",
-            "category": "市政・行政",
-            "area": "愛知",
-            "summary": "【愛知県】1/2の天気予報（FNNプライムオンライン（フジテレビ系））  Yahoo!ニュース",
-            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5NUGtGdjZnSkVjWk1yM2p2Umxhb1N4dzFmZXlXcldmb3RNODkteDh3cFdsNW04Y2lFaWhDc05NYVMzVTQyazhGUWdKVjlTVnp4bTFla3VTeTZyWFVnMGkxem9KS0xYRmpURzdRRUx3UGpNVmtfbVp5MEpaQmVOSTA?oc=5",
-            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
-        },
-        {
-            "id": "news-28775c84707dafcbfd432237bffc66b2",
-            "title": "愛知県知事選挙、1月21日の告示へ固まりつつある構図 現新6人が立候補を表明、実績か刷新か",
-            "source": "中日新聞Web",
-            "published_at": "2027-01-01T05:10:00+09:00",
-            "category": "市政・行政",
-            "area": "愛知",
-            "summary": "愛知県知事選挙、1月21日の告示へ固まりつつある構図 現新6人が立候補を表明、実績か刷新か  中日新聞Web",
-            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1kWWZuQVR4SnRIWGs5WndNU1NsRDB0OUpobnlRZEJtOGRBeDZYbjZnNFBmdXgzdlNJWGlyeG1TeUdtR0JzLXBFZm92V2J5ZHllX0VHNA?oc=5",
+            "summary": "＜画像5 / 7＞愛知県・大村秀章知事、映画でも話題の「銀魂」のコスプレを披露！  ウォーカープラス",
+            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15NS15RkM5VzJMTnVxb3JZV09FNG90U1YyeEhxN251V2I2MUJteGNDVnc4X25KTG82bjZ5LURWY0RUdDJ1czdqN0tsbjZERFRPZWFpN0lXczN2dFczVU94aTFoSGZ2SzA0TUY3dUtUQ0VzZG9OeTdLZEc3RQ?oc=5",
             "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         },
         {
@@ -329,6 +307,39 @@
             "summary": "東海地方あさってまで大雪のおそれ 岐阜はあさって午前中まで 愛知・三重はあす明け方まで注意・警戒 高速道路では午後6時以降予防的通行止めの可能性（CBCテレビ）  Yahoo!ニュ...",
             "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QbzYtUVUzaHVjNEhLUEx1bldQdFg2VHpwTHZnV0xWU3F1Z2hwSHdta1FtQWhlQl9NYXNyRlgwNDhnQWhlbXYxRld6OFNvZGk1cmtHalM0ejR2bHBOdDNBVXI5UTBrOUJBczNiY1dyZWFhclo1R0w1dGY2TkdpRGs?oc=5",
             "image_url": "https://images.unsplash.com/photo-1517649763962-0c623266ddc0?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-6f77d7bb9b6492cc9a91cfbe44ed49af",
+            "title": "蜘蛛女のキス 豊川(愛知県)の上映映画館・上映スケジュール",
+            "source": "MOVIE WALKER PRESS",
+            "published_at": "2027-01-01T20:05:32+09:00",
+            "category": "市政・行政",
+            "area": "三河",
+            "summary": "蜘蛛女のキス 豊川(愛知県)の上映映画館・上映スケジュール  MOVIE WALKER PRESS",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE55VkNKZTFETWtiSEFRRDRNS1VrXzlPcnVVWDJtOWFhcGJNY3hoNXI4SmRZNWkwYzhqZnkzWFIzRUpzQVFyT2NiQkJNVm92SVNVRGpLUWNzRERzQTd6QTFBag?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-f684bcb3f1848faa98c44ec172cdf678",
+            "title": "愛知県の今日のアメダスの記録(01月01日)",
+            "source": "tenki.jp",
+            "published_at": "2027-01-01T11:34:02+09:00",
+            "category": "市政・行政",
+            "area": "愛知",
+            "summary": "愛知県の今日のアメダスの記録(01月01日)  tenki.jp",
+            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAydElQeHdwWVdTYXpHdDg1SURoSEdfblVwTm5yN0hjcjI0eUYwc2o0dWdsalpfd3NCMXQ3NG50RGxWbE9JYU1TNEM1R3FHdw?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
+        },
+        {
+            "id": "news-1e068097b7b8e2f7d8d97112d81e33b9",
+            "title": "「愛知県の醤油ラーメンの名店」あなたが一番好きな店はどこ？ 老舗醤油メーカーのたまり醤油を使った濃厚な中華そばが味わえるお店などを紹介！（ねとらぼ）",
+            "source": "Yahoo!ニュース",
+            "published_at": "2027-01-01T17:00:00+09:00",
+            "category": "市政・行政",
+            "area": "愛知",
+            "summary": "「愛知県の醤油ラーメンの名店」あなたが一番好きな店はどこ？ 老舗醤油メーカーのたまり醤油を使った濃厚な中華そばが味わえるお店などを紹介！（ねとらぼ）  Yahoo!ニュース",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9oTllhRmlMaWUxLXY1a2FaNVprLTB2Yy1jUmRHb0d4aFJyNUM2bno5VUFPX3J1N0tLMENvQ25ObzRyVVVFS2F6dmZ3Qm9fLTdreTdIU1ZRWXBwczRFODZHVVc5dF9Wa1ZlN1dSbVFBeHlka2NYWFNUamRPUERsX0U?oc=5",
+            "image_url": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=400&auto=format&fit=crop&q=80"
         }
     ]
 }
